@@ -1,0 +1,632 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Even-Length Cycles Through Length 36 and Per-Length Finiteness for a Second-Order Collatz Map"
+  description: >-
+    For c in {+1, -1}, define T_c(x_{n-1}, x_n) = (x_n, odd(2x_n + x_{n-1} + c)) on positive odd pairs. This pure-kernel Lean 4.35 + Mathlib formalization proves all 5/5 main results (138 compared theorems, 0 sorry, 0 native_decide, standard axioms only): (1) the ring independent-set trace formula tr(Q) = I_L(k) over I(C_L) (|I(C_L)| = L_L, 2^ceil(L/2) | tr(Q)) and unimodular criterion (I_L(k) = 2^S gives a unique positive odd cycle of T_{+1} for even L >= 2 and T_{-1} for odd L >= 3); (2) sign law D > 0, 2^S > 3^L, per-length finiteness, and S <= L + L_L - 1 for T_{+1}, plus D < 0 for T_{-1}; (3) infinitely many primitive 5-cycles (D = -121) for T_{-1}; (4) complete unimodular classification for even L <= 12 (0 cycles for L <= 10; twins (768,247, 3,121,313) and (1,102,001, 4,297,121) at L = 12, S = 20); and (5) 333 disjoint primitive unimodular cycles across even L = 12..36 (least term 1,460,685,166,063,904,419 at L = 36, S = 59). Conjecture 6 remains open. Unrefereed. Archive: https://mathdiscoveries.org/results/c04-loops-of-every-even-length
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.NT", "math.DS"]
+  msc2020: ["11B37", "37P99", "11Y55", "68V20"]
+
+sources:
+  - title: "Even-Length Cycles Through Length 36 and Per-Length Finiteness for a Second-Order Collatz Map"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/c04-loops-of-every-even-length"
+    type: paper
+    location: "https://mathdiscoveries.org/results/c04-loops-of-every-even-length"
+    relationship: formalizes
+    author_endorsement: participated
+    note: >-
+      Companion version 3 preprint. Covers all 5/5 proved main results and all 5/5 abstract
+      claims unconditionally in pure-kernel Lean 4 (138 compared theorems in this repository;
+      192/192 audited public declarations in the companion verification archive). Conjecture 6
+      (existence of a primitive T_{+1} cycle for every even L >= 12 and eventual periodicity
+      of all positive odd orbits) remains explicitly open; historical dual-code C/GMP all-D
+      search caps S_max for L = 14..22 and mirror odd-length counts are reported separately
+      from the Lean-proved theorems. Generated and checked by AI systems. No human
+      mathematician has yet refereed the proof.
+
+status:
+  scope: >-
+    All 138 compared theorems in comparator.json (and all C04EvenLoops modules in this
+    repository) compile cleanly under leanprover/lean4:v4.35.0 with Mathlib, zero sorry,
+    zero native_decide, and only standard axioms [propext, Classical.choice, Quot.sound];
+    all 192/192 public declarations of the companion manuscript snapshot are axiom-audited
+    in the downloadable verification archive at mathdiscoveries.org. sorry_count does not
+    count the sorry bodies of the statements in Challenge.lean, which Solution.lean proves.
+    Conjecture 6 remains open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "AI systems produced the proofs and Lean 4.35 formalization; an independent cross-family OpenAI audit verified statement fidelity against the Google formalizer across all 5 proved main results, the abstract inventory, and the companion manuscript."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first pure-kernel formalization with cycle-graph independent-set trace expansion, Cayley-Hamilton positivity, real 2x2 Perron-Frobenius sign law, Bolzano-Weierstrass per-length finiteness, carry lemma cap, monotone-pruned DFS reflection for even L <= 12, and chunked verification of all 333 loops through L = 36."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on any of the 5 proved main results or 5 abstract claims (Conjecture 6 remains explicitly open; historical C/GMP all-D search caps S_max at L = 14..22 and mirror odd counts are reported separately in Section 4 of the companion preprint)."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems"
+  notes: >-
+    All 5/5 Lean-proved main results passed an independent blind read-only cross-family OpenAI
+    statement-fidelity audit (against the Google formalizer) covering every theorem, proposition,
+    abstract claim, and the full 192-declaration axiom transcript, plus Palomar Comparator
+    verification across all 138 compared theorems. No human mathematician has yet refereed the
+    proof.
+
+alignment:
+  namespace: "C04EvenLoopsChallenge"
+  statements:
+    - source: "v2_zero"
+      lean: "C04EvenLoopsChallenge.v2_zero"
+      module: "Solution"
+      status: proved
+    - source: "v2_of_odd"
+      lean: "C04EvenLoopsChallenge.v2_of_odd"
+      module: "Solution"
+      status: proved
+    - source: "v2_two_mul"
+      lean: "C04EvenLoopsChallenge.v2_two_mul"
+      module: "Solution"
+      status: proved
+    - source: "v2_two_pow_mul"
+      lean: "C04EvenLoopsChallenge.v2_two_pow_mul"
+      module: "Solution"
+      status: proved
+    - source: "two_pow_v2_dvd"
+      lean: "C04EvenLoopsChallenge.two_pow_v2_dvd"
+      module: "Solution"
+      status: proved
+    - source: "two_pow_v2_mul_oddPart"
+      lean: "C04EvenLoopsChallenge.two_pow_v2_mul_oddPart"
+      module: "Solution"
+      status: proved
+    - source: "oddPart_mod_two"
+      lean: "C04EvenLoopsChallenge.oddPart_mod_two"
+      module: "Solution"
+      status: proved
+    - source: "oddPart_pos"
+      lean: "C04EvenLoopsChallenge.oddPart_pos"
+      module: "Solution"
+      status: proved
+    - source: "v2_and_oddPart_eq_of_mul_odd"
+      lean: "C04EvenLoopsChallenge.v2_and_oddPart_eq_of_mul_odd"
+      module: "Solution"
+      status: proved
+    - source: "v2_pos_of_even"
+      lean: "C04EvenLoopsChallenge.v2_pos_of_even"
+      module: "Solution"
+      status: proved
+    - source: "stepNumOf_pos_and_even"
+      lean: "C04EvenLoopsChallenge.stepNumOf_pos_and_even"
+      module: "Solution"
+      status: proved
+    - source: "stepNumOf_cast_int"
+      lean: "C04EvenLoopsChallenge.stepNumOf_cast_int"
+      module: "Solution"
+      status: proved
+    - source: "stepExpOf_pos"
+      lean: "C04EvenLoopsChallenge.stepExpOf_pos"
+      module: "Solution"
+      status: proved
+    - source: "isOddPair_stepOf"
+      lean: "C04EvenLoopsChallenge.isOddPair_stepOf"
+      module: "Solution"
+      status: proved
+    - source: "isOddPair_stepOf_iterate"
+      lean: "C04EvenLoopsChallenge.isOddPair_stepOf_iterate"
+      module: "Solution"
+      status: proved
+    - source: "stepOf_eq_pair"
+      lean: "C04EvenLoopsChallenge.stepOf_eq_pair"
+      module: "Solution"
+      status: proved
+    - source: "two_pow_stepExpOf_mul_next"
+      lean: "C04EvenLoopsChallenge.two_pow_stepExpOf_mul_next"
+      module: "Solution"
+      status: proved
+    - source: "stepOf_and_exp_of_eq"
+      lean: "C04EvenLoopsChallenge.stepOf_and_exp_of_eq"
+      module: "Solution"
+      status: proved
+    - source: "halvingPatternOf_length"
+      lean: "C04EvenLoopsChallenge.halvingPatternOf_length"
+      module: "Solution"
+      status: proved
+    - source: "halvingPatternOf_getElem"
+      lean: "C04EvenLoopsChallenge.halvingPatternOf_getElem"
+      module: "Solution"
+      status: proved
+    - source: "halvingPatternOf_valid"
+      lean: "C04EvenLoopsChallenge.halvingPatternOf_valid"
+      module: "Solution"
+      status: proved
+    - source: "matQ_nil"
+      lean: "C04EvenLoopsChallenge.matQ_nil"
+      module: "Solution"
+      status: proved
+    - source: "matQ_cons"
+      lean: "C04EvenLoopsChallenge.matQ_cons"
+      module: "Solution"
+      status: proved
+    - source: "matQ_append"
+      lean: "C04EvenLoopsChallenge.matQ_append"
+      module: "Solution"
+      status: proved
+    - source: "matQ_singleton"
+      lean: "C04EvenLoopsChallenge.matQ_singleton"
+      module: "Solution"
+      status: proved
+    - source: "matQ_concat"
+      lean: "C04EvenLoopsChallenge.matQ_concat"
+      module: "Solution"
+      status: proved
+    - source: "det_matN"
+      lean: "C04EvenLoopsChallenge.det_matN"
+      module: "Solution"
+      status: proved
+    - source: "det_matQ"
+      lean: "C04EvenLoopsChallenge.det_matQ"
+      module: "Solution"
+      status: proved
+    - source: "isUnimodular_iff_denomD"
+      lean: "C04EvenLoopsChallenge.isUnimodular_iff_denomD"
+      module: "Solution"
+      status: proved
+    - source: "lucas_eq_fib_add"
+      lean: "C04EvenLoopsChallenge.lucas_eq_fib_add"
+      module: "Solution"
+      status: proved
+    - source: "two_mul_card_le_of_isIndepSetCycle"
+      lean: "C04EvenLoopsChallenge.two_mul_card_le_of_isIndepSetCycle"
+      module: "Solution"
+      status: proved
+    - source: "trace_matQ_eq_indepSetSum"
+      lean: "C04EvenLoopsChallenge.trace_matQ_eq_indepSetSum"
+      module: "Solution"
+      status: proved
+    - source: "two_pow_div_indepSetSum"
+      lean: "C04EvenLoopsChallenge.two_pow_div_indepSetSum"
+      module: "Solution"
+      status: proved
+    - source: "two_pow_div_trace_matQ"
+      lean: "C04EvenLoopsChallenge.two_pow_div_trace_matQ"
+      module: "Solution"
+      status: proved
+    - source: "length_le_sum_of_valid"
+      lean: "C04EvenLoopsChallenge.length_le_sum_of_valid"
+      module: "Solution"
+      status: proved
+    - source: "denomD_mod_two_pow"
+      lean: "C04EvenLoopsChallenge.denomD_mod_two_pow"
+      module: "Solution"
+      status: proved
+    - source: "trace_matQ_rotate"
+      lean: "C04EvenLoopsChallenge.trace_matQ_rotate"
+      module: "Solution"
+      status: proved
+    - source: "denomD_rotate"
+      lean: "C04EvenLoopsChallenge.denomD_rotate"
+      module: "Solution"
+      status: proved
+    - source: "isUnimodular_rotate"
+      lean: "C04EvenLoopsChallenge.isUnimodular_rotate"
+      module: "Solution"
+      status: proved
+    - source: "indepSetSum_reverse"
+      lean: "C04EvenLoopsChallenge.indepSetSum_reverse"
+      module: "Solution"
+      status: proved
+    - source: "trace_matQ_reverse"
+      lean: "C04EvenLoopsChallenge.trace_matQ_reverse"
+      module: "Solution"
+      status: proved
+    - source: "denomD_reverse"
+      lean: "C04EvenLoopsChallenge.denomD_reverse"
+      module: "Solution"
+      status: proved
+    - source: "isUnimodular_reverse"
+      lean: "C04EvenLoopsChallenge.isUnimodular_reverse"
+      module: "Solution"
+      status: proved
+    - source: "matN_four_swap"
+      lean: "C04EvenLoopsChallenge.matN_four_swap"
+      module: "Solution"
+      status: proved
+    - source: "card_indepSetsPath"
+      lean: "C04EvenLoopsChallenge.card_indepSetsPath"
+      module: "Solution"
+      status: proved
+    - source: "card_indepSetsCycle_eq_lucas"
+      lean: "C04EvenLoopsChallenge.card_indepSetsCycle_eq_lucas"
+      module: "Solution"
+      status: proved
+    - source: "matQQ_eq_map_int"
+      lean: "C04EvenLoopsChallenge.matQQ_eq_map_int"
+      module: "Solution"
+      status: proved
+    - source: "trace_matQQ"
+      lean: "C04EvenLoopsChallenge.trace_matQQ"
+      module: "Solution"
+      status: proved
+    - source: "det_matQQ"
+      lean: "C04EvenLoopsChallenge.det_matQQ"
+      module: "Solution"
+      status: proved
+    - source: "matP_nil"
+      lean: "C04EvenLoopsChallenge.matP_nil"
+      module: "Solution"
+      status: proved
+    - source: "matP_cons"
+      lean: "C04EvenLoopsChallenge.matP_cons"
+      module: "Solution"
+      status: proved
+    - source: "trace_matP"
+      lean: "C04EvenLoopsChallenge.trace_matP"
+      module: "Solution"
+      status: proved
+    - source: "det_matP"
+      lean: "C04EvenLoopsChallenge.det_matP"
+      module: "Solution"
+      status: proved
+    - source: "det_one_sub_matP"
+      lean: "C04EvenLoopsChallenge.det_one_sub_matP"
+      module: "Solution"
+      status: proved
+    - source: "forwardStepQ_apply"
+      lean: "C04EvenLoopsChallenge.forwardStepQ_apply"
+      module: "Solution"
+      status: proved
+    - source: "forwardWalkQ_eq_affine"
+      lean: "C04EvenLoopsChallenge.forwardWalkQ_eq_affine"
+      module: "Solution"
+      status: proved
+    - source: "matQQ_nonneg"
+      lean: "C04EvenLoopsChallenge.matQQ_nonneg"
+      module: "Solution"
+      status: proved
+    - source: "matQQ_pos"
+      lean: "C04EvenLoopsChallenge.matQQ_pos"
+      module: "Solution"
+      status: proved
+    - source: "matP_pos"
+      lean: "C04EvenLoopsChallenge.matP_pos"
+      module: "Solution"
+      status: proved
+    - source: "transVecQ_nonneg"
+      lean: "C04EvenLoopsChallenge.transVecQ_nonneg"
+      module: "Solution"
+      status: proved
+    - source: "transVecQ_pos"
+      lean: "C04EvenLoopsChallenge.transVecQ_pos"
+      module: "Solution"
+      status: proved
+    - source: "backwardStepZ_eq_affine"
+      lean: "C04EvenLoopsChallenge.backwardStepZ_eq_affine"
+      module: "Solution"
+      status: proved
+    - source: "backwardWalkZ_eq_affine"
+      lean: "C04EvenLoopsChallenge.backwardWalkZ_eq_affine"
+      module: "Solution"
+      status: proved
+    - source: "forwardStepQ_backwardStepZ"
+      lean: "C04EvenLoopsChallenge.forwardStepQ_backwardStepZ"
+      module: "Solution"
+      status: proved
+    - source: "forwardWalkQ_backwardWalkZ"
+      lean: "C04EvenLoopsChallenge.forwardWalkQ_backwardWalkZ"
+      module: "Solution"
+      status: proved
+    - source: "matM_mul_matP_single"
+      lean: "C04EvenLoopsChallenge.matM_mul_matP_single"
+      module: "Solution"
+      status: proved
+    - source: "matMProd_mul_matP"
+      lean: "C04EvenLoopsChallenge.matMProd_mul_matP"
+      module: "Solution"
+      status: proved
+    - source: "det_one_sub_matMProd_of_unimodular"
+      lean: "C04EvenLoopsChallenge.det_one_sub_matMProd_of_unimodular"
+      module: "Solution"
+      status: proved
+    - source: "one_sub_matP_mul_cayley_inv"
+      lean: "C04EvenLoopsChallenge.one_sub_matP_mul_cayley_inv"
+      module: "Solution"
+      status: proved
+    - source: "stepOf_iterate_eq_forwardWalkQ"
+      lean: "C04EvenLoopsChallenge.stepOf_iterate_eq_forwardWalkQ"
+      module: "Solution"
+      status: proved
+    - source: "cycle_fixed_point_forwardWalkQ"
+      lean: "C04EvenLoopsChallenge.cycle_fixed_point_forwardWalkQ"
+      module: "Solution"
+      status: proved
+    - source: "cycle_unique_of_denomD_ne_zero"
+      lean: "C04EvenLoopsChallenge.cycle_unique_of_denomD_ne_zero"
+      module: "Solution"
+      status: proved
+    - source: "backwardWalkZ_odd"
+      lean: "C04EvenLoopsChallenge.backwardWalkZ_odd"
+      module: "Solution"
+      status: proved
+    - source: "unimodular_criterion_even"
+      lean: "C04EvenLoopsChallenge.unimodular_criterion_even"
+      module: "Solution"
+      status: proved
+    - source: "unimodular_criterion_odd"
+      lean: "C04EvenLoopsChallenge.unimodular_criterion_odd"
+      module: "Solution"
+      status: proved
+    - source: "unimodular_odd_neg_rat_fixed_point"
+      lean: "C04EvenLoopsChallenge.unimodular_odd_neg_rat_fixed_point"
+      module: "Solution"
+      status: proved
+    - source: "unimodular_odd_no_pos_cycle"
+      lean: "C04EvenLoopsChallenge.unimodular_odd_no_pos_cycle"
+      module: "Solution"
+      status: proved
+    - source: "combinatorial_implies_even_loops"
+      lean: "C04EvenLoopsChallenge.combinatorial_implies_even_loops"
+      module: "Solution"
+      status: proved
+    - source: "even_loops_implies_infinite_cycles"
+      lean: "C04EvenLoopsChallenge.even_loops_implies_infinite_cycles"
+      module: "Solution"
+      status: proved
+    - source: "cycle_len_one_pos"
+      lean: "C04EvenLoopsChallenge.cycle_len_one_pos"
+      module: "Solution"
+      status: proved
+    - source: "cycle_len_one_neg"
+      lean: "C04EvenLoopsChallenge.cycle_len_one_neg"
+      module: "Solution"
+      status: proved
+    - source: "sign_law_pos"
+      lean: "C04EvenLoopsChallenge.sign_law_pos"
+      module: "Solution"
+      status: proved
+    - source: "sign_law_neg"
+      lean: "C04EvenLoopsChallenge.sign_law_neg"
+      module: "Solution"
+      status: proved
+    - source: "two_pow_sum_gt_three_pow"
+      lean: "C04EvenLoopsChallenge.two_pow_sum_gt_three_pow"
+      module: "Solution"
+      status: proved
+    - source: "finite_cycles_of_length"
+      lean: "C04EvenLoopsChallenge.finite_cycles_of_length"
+      module: "Solution"
+      status: proved
+    - source: "finite_primitive_cycles_of_length"
+      lean: "C04EvenLoopsChallenge.finite_primitive_cycles_of_length"
+      module: "Solution"
+      status: proved
+    - source: "carry_lemma_nat"
+      lean: "C04EvenLoopsChallenge.carry_lemma_nat"
+      module: "Solution"
+      status: proved
+    - source: "carry_lemma_int"
+      lean: "C04EvenLoopsChallenge.carry_lemma_int"
+      module: "Solution"
+      status: proved
+    - source: "unimodular_sum_le"
+      lean: "C04EvenLoopsChallenge.unimodular_sum_le"
+      module: "Solution"
+      status: proved
+    - source: "eleven_dvd_two_pow_add_seven"
+      lean: "C04EvenLoopsChallenge.eleven_dvd_two_pow_add_seven"
+      module: "Solution"
+      status: proved
+    - source: "eleven_mul_mirrorParam"
+      lean: "C04EvenLoopsChallenge.eleven_mul_mirrorParam"
+      module: "Solution"
+      status: proved
+    - source: "mirrorParam_mod_eight"
+      lean: "C04EvenLoopsChallenge.mirrorParam_mod_eight"
+      module: "Solution"
+      status: proved
+    - source: "mirrorParam_ge_five"
+      lean: "C04EvenLoopsChallenge.mirrorParam_ge_five"
+      module: "Solution"
+      status: proved
+    - source: "matQ_mirror_five"
+      lean: "C04EvenLoopsChallenge.matQ_mirror_five"
+      module: "Solution"
+      status: proved
+    - source: "trace_matQ_mirror_five"
+      lean: "C04EvenLoopsChallenge.trace_matQ_mirror_five"
+      module: "Solution"
+      status: proved
+    - source: "denomD_mirror_five"
+      lean: "C04EvenLoopsChallenge.denomD_mirror_five"
+      module: "Solution"
+      status: proved
+    - source: "mirror_five_cycle"
+      lean: "C04EvenLoopsChallenge.mirror_five_cycle"
+      module: "Solution"
+      status: proved
+    - source: "mirror_infinite_five_cycles"
+      lean: "C04EvenLoopsChallenge.mirror_infinite_five_cycles"
+      module: "Solution"
+      status: proved
+    - source: "small_loop_1"
+      lean: "C04EvenLoopsChallenge.small_loop_1"
+      module: "Solution"
+      status: proved
+    - source: "small_loop_2"
+      lean: "C04EvenLoopsChallenge.small_loop_2"
+      module: "Solution"
+      status: proved
+    - source: "small_loop_54"
+      lean: "C04EvenLoopsChallenge.small_loop_54"
+      module: "Solution"
+      status: proved
+    - source: "small_loop_29"
+      lean: "C04EvenLoopsChallenge.small_loop_29"
+      module: "Solution"
+      status: proved
+    - source: "worked_example_3_5"
+      lean: "C04EvenLoopsChallenge.worked_example_3_5"
+      module: "Solution"
+      status: proved
+    - source: "length2_rational_examples"
+      lean: "C04EvenLoopsChallenge.length2_rational_examples"
+      module: "Solution"
+      status: proved
+    - source: "smallest_12_cycle"
+      lean: "C04EvenLoopsChallenge.smallest_12_cycle"
+      module: "Solution"
+      status: proved
+    - source: "smallest_12_cycle_table"
+      lean: "C04EvenLoopsChallenge.smallest_12_cycle_table"
+      module: "Solution"
+      status: proved
+    - source: "smallest_12_cycle_linear_closure"
+      lean: "C04EvenLoopsChallenge.smallest_12_cycle_linear_closure"
+      module: "Solution"
+      status: proved
+    - source: "reversal_twin_12_cycle"
+      lean: "C04EvenLoopsChallenge.reversal_twin_12_cycle"
+      module: "Solution"
+      status: proved
+    - source: "indepSet_12_exact_sum"
+      lean: "C04EvenLoopsChallenge.indepSet_12_exact_sum"
+      module: "Solution"
+      status: proved
+    - source: "k12_exponent_mutations_break_D1"
+      lean: "C04EvenLoopsChallenge.k12_exponent_mutations_break_D1"
+      module: "Solution"
+      status: proved
+    - source: "k12_neighbor_perturbations_collapse"
+      lean: "C04EvenLoopsChallenge.k12_neighbor_perturbations_collapse"
+      module: "Solution"
+      status: proved
+    - source: "indepSetSum_mono"
+      lean: "C04EvenLoopsChallenge.indepSetSum_mono"
+      module: "Solution"
+      status: proved
+    - source: "unimodular_trace_lower_bound"
+      lean: "C04EvenLoopsChallenge.unimodular_trace_lower_bound"
+      module: "Solution"
+      status: proved
+    - source: "exists_rotate_last_max"
+      lean: "C04EvenLoopsChallenge.exists_rotate_last_max"
+      module: "Solution"
+      status: proved
+    - source: "no_unimodular_L2"
+      lean: "C04EvenLoopsChallenge.no_unimodular_L2"
+      module: "Solution"
+      status: proved
+    - source: "no_unimodular_L4"
+      lean: "C04EvenLoopsChallenge.no_unimodular_L4"
+      module: "Solution"
+      status: proved
+    - source: "no_unimodular_L6"
+      lean: "C04EvenLoopsChallenge.no_unimodular_L6"
+      module: "Solution"
+      status: proved
+    - source: "no_unimodular_L8"
+      lean: "C04EvenLoopsChallenge.no_unimodular_L8"
+      module: "Solution"
+      status: proved
+    - source: "no_unimodular_L10"
+      lean: "C04EvenLoopsChallenge.no_unimodular_L10"
+      module: "Solution"
+      status: proved
+    - source: "no_unimodular_even_le_10"
+      lean: "C04EvenLoopsChallenge.no_unimodular_even_le_10"
+      module: "Solution"
+      status: proved
+    - source: "unimodular_L12_classification"
+      lean: "C04EvenLoopsChallenge.unimodular_L12_classification"
+      module: "Solution"
+      status: proved
+    - source: "unimodular_cycles_L12_exact"
+      lean: "C04EvenLoopsChallenge.unimodular_cycles_L12_exact"
+      module: "Solution"
+      status: proved
+    - source: "step_iterate_mod_of_cycle"
+      lean: "C04EvenLoopsChallenge.step_iterate_mod_of_cycle"
+      module: "Solution"
+      status: proved
+    - source: "orbits_disjoint_of_ne_min_or_len"
+      lean: "C04EvenLoopsChallenge.orbits_disjoint_of_ne_min_or_len"
+      module: "Solution"
+      status: proved
+    - source: "exists_primitive_unimodular_cycle_even_12_to_36"
+      lean: "C04EvenLoopsChallenge.exists_primitive_unimodular_cycle_even_12_to_36"
+      module: "Solution"
+      status: proved
+    - source: "headline_L36_cycle"
+      lean: "C04EvenLoopsChallenge.headline_L36_cycle"
+      module: "Solution"
+      status: proved
+    - source: "length2_small_patterns_classification"
+      lean: "C04EvenLoopsChallenge.length2_small_patterns_classification"
+      module: "Solution"
+      status: proved
+    - source: "exists_333_pairwise_disjoint_unimodular_cycles"
+      lean: "C04EvenLoopsChallenge.exists_333_pairwise_disjoint_unimodular_cycles"
+      module: "Solution"
+      status: proved
+    - source: "sanity_oddPart_24"
+      lean: "C04EvenLoopsChallenge.sanity_oddPart_24"
+      module: "Solution"
+      status: proved
+    - source: "sanity_step_3_5"
+      lean: "C04EvenLoopsChallenge.sanity_step_3_5"
+      module: "Solution"
+      status: proved
+    - source: "sanity_lucas_12"
+      lean: "C04EvenLoopsChallenge.sanity_lucas_12"
+      module: "Solution"
+      status: proved
+    - source: "sanity_denomD_k12"
+      lean: "C04EvenLoopsChallenge.sanity_denomD_k12"
+      module: "Solution"
+      status: proved
+    - source: "main_four_small_loops"
+      lean: "C04EvenLoopsChallenge.main_four_small_loops"
+      module: "Solution"
+      status: proved
+    - source: "paper_thm1_criterion"
+      lean: "C04EvenLoopsChallenge.paper_thm1_criterion"
+      module: "Solution"
+      status: proved
+    - source: "paper_thm2_finiteness"
+      lean: "C04EvenLoopsChallenge.paper_thm2_finiteness"
+      module: "Solution"
+      status: proved
+    - source: "paper_prop3_mirror_contrast"
+      lean: "C04EvenLoopsChallenge.paper_prop3_mirror_contrast"
+      module: "Solution"
+      status: proved
+    - source: "paper_prop4_witness_12_and_census_le_12"
+      lean: "C04EvenLoopsChallenge.paper_prop4_witness_12_and_census_le_12"
+      module: "Solution"
+      status: proved
+    - source: "paper_prop5_census_36"
+      lean: "C04EvenLoopsChallenge.paper_prop5_census_36"
+      module: "Solution"
+      status: proved
