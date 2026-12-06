@@ -1,6 +1,6 @@
-name = "c04_loops_of_every_even_length"
+name = "C04EvenLoops"
 version = "0.1.0"
-defaultTargets = ["C04EvenLoops", "C04EvenLoops.PaperDraft3", "Challenge", "Solution"]
+defaultTargets = ["C04EvenLoops", "Challenge", "Solution"]
 
 [leanOptions]
 autoImplicit = false

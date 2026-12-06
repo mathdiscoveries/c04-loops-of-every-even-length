@@ -33,9 +33,9 @@ Flagship entrypoint re-exposing the 100% unconditional pure-kernel Lean 4 formal
    and **complete unconditional pure-kernel unimodular classification** for all even `L ≤ 12`
    (0 for `L ∈ {2, 4, 6, 8, 10}`, exact 2-orbit classification at `L = 12`).
 5. **Proposition 5 (`main_prop5_all_333_even_cycles_through_36`):**
-   All **333 pairwise orbit-disjoint primitive unimodular cycles** of `T_{+1}` across every
+   **333 archived pairwise orbit-disjoint primitive unimodular cycles** of `T_{+1}` across every
    even length `L ∈ {12, 14, ..., 36}` (including the `L = 36` witness with least term
-   `1,460,685,166,063,904,419` and `S = 59`, plus reversal closure across all 308 loops at
+   `1,460,685,166,063,904,419` and `S = 59`, plus reversal closure of the 308 archived cycles at
    `L = 12..22`).
 6. **Conjecture 6 (`C04EvenLoopsConjecture`, `C04CombinatorialConjecture`,
    `C04OrbitBoundednessConjecture`):**
@@ -129,7 +129,7 @@ theorem main_prop4_witness_12_and_census_le_12 :
    fun {_} hev h2 h10 {_} hlen hval => no_unimodular_even_le_10 hev h2 h10 hlen hval,
    fun {_} hcyc huni => unimodular_cycles_L12_exact hcyc huni⟩
 
-/-- **Main Proposition 5 (All 333 Distinct Even-Length Unimodular Cycles Through `L = 36`):**
+/-- **Main Proposition 5 (333 Archived Primitive Unimodular Cycles Through `L = 36`):**
 - All 333 archived entries in `loopsAll333` are verified primitive unimodular (`D = 1`) cycles
   of `T_{+1}` lying on pairwise disjoint orbits.
 - Every even length `L` with `12 ≤ L ≤ 36` admits a primitive unimodular `T_{+1}` cycle.

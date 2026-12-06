@@ -160,9 +160,9 @@ theorem paper_prop3_mirror_contrast :
 /-- **Paper Proposition 4 (Smallest Unimodular 12-Cycle and Complete Unimodular Census for Even `L ≤ 12`):**
 Exact 1-to-1 bundle matching Proposition 4 of Draft 3:
 - `(768247, 3121313)` primitive 12-cycle with pattern `k12`, `S = 20`, `L_12 = 322` independent
-  sets summing to `2^20 = 1,048,576`, `D = 1`, unique minimum term `768247`.
+  sets summing to `2^20 = 1,048,576`, `D = 1`, least term `768247`.
 - Exact Theorem 2(3) caps `L + L_L - 1 = 4, 10, 23, 54, 132, 333` for `L = 2, 4, 6, 8, 10, 12`.
-- Complete unimodular exclusion at even `L ∈ {2, 4, 6, 8, 10}`.
+- Complete valid unimodular pattern exclusion (`k ∈ ℤ_{≥ 1}^L`) at even `L ∈ {2, 4, 6, 8, 10}`.
 - Distinct reversal twin `(1102001, 4297121)` with pattern `k12Rev` and minimum term `1102001`.
 - Complete 2-orbit classification of all unimodular 12-cycles of `T_{+1}`. -/
 theorem paper_prop4_witness_12_and_census_le_12 :
@@ -278,7 +278,7 @@ Exact 1-to-1 bundle matching Proposition 5 of Draft 3:
   on pairwise disjoint orbits with `3^L < 2^S` and exact minimum element `w.a`.
 - Existence of a primitive unimodular (`D = 1`) cycle of `T_{+1}` at every even `12 ≤ L ≤ 36`.
 - Exact per-length verified lower-bound counts `[2, 6, 30, 52, 46, 172, 4, 3, 2, 1, 10, 4, 1]`,
-  exact per-length head witnesses, AND strict per-length lower bounds (`w.len = L ∧ min_L ≤ w.a`)
+  exact per-length head witnesses, AND attained per-length minima over the archived witnesses (`w.len = L ∧ min_L ≤ w.a`)
   across every archived cycle at `L = 12, 14, ..., 36`.
 - Headline `L = 36` witness `(1460685166063904419, 2328020849736368435)` with `k36`, `S = 59`,
   `D = 1`, `3^36 < 2^59`, and least term `1,460,685,166,063,904,419`.

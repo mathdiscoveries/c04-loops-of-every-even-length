@@ -2,11 +2,11 @@
   "creators": [
     {
       "name": "Hughes, Tyler B.",
-      "orcid": "https://orcid.org/0000-0001-6221-9014"
+      "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "Even-Length Cycles Through Length 36 and Per-Length Finiteness for a Second-Order Collatz Map (Lean 4 Formalization)",
-  "description": "Pure-kernel Lean 4.35 + Mathlib formalization covering all 5/5 proved main results (100%) and all 5/5 abstract claims (100%) (138 compared theorems in Challenge.lean / Solution.lean; 192/192 audited declarations in the companion verification archive, zero sorry, zero native_decide, standard axioms only): ring independent-set trace formula tr(Q) = I_L(k) and unimodular cycle criterion for T_{+1} (even L) and T_{-1} (odd L >= 3), global sign law (D > 0 and 2^S > 3^L for T_{+1}; D < 0 for T_{-1}), per-length finiteness for T_{+1}, explicit unimodular exponent bound S <= L + L_L - 1, infinite family of primitive 5-cycles (D = -121) for T_{-1}, complete pure-kernel unimodular classification for even L <= 12 (zero unimodular cycles for L <= 10; exactly two reversal-twin 12-cycles from (768,247, 3,121,313) and (1,102,001, 4,297,121) with S = 20 and 322 independent sets summing to 2^20), and 333 pairwise orbit-disjoint primitive unimodular cycles across every even length L = 12..36 (least term 1,460,685,166,063,904,419 at L = 36, S = 59). Conjecture 6 remains open. Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
+  "title": "Even-Length Cycles Through Length 36 and Per-Length Finiteness for a Second-Order Collatz Map",
+  "description": "Lean 4 + Mathlib formalization (c04-loops-of-every-even-length; zero sorry, zero native_decide, standard axioms only). AI-assisted proof and Lean 4 formalization. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/c04-loops-of-every-even-length",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -14,17 +14,20 @@
   "keywords": [
     "Lean 4",
     "formalized mathematics",
-    "second-order Collatz map",
-    "cycle equations",
-    "transfer matrices",
-    "Lucas numbers"
+    "theorem proving",
+    "combinatorics"
   ],
   "related_identifiers": [
     {
       "identifier": "https://mathdiscoveries.org/results/c04-loops-of-every-even-length",
       "relation": "isSupplementTo",
       "resource_type": "other"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/978-0-387-26677-0",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
-  "notes": "Unrefereed. Generated and checked by AI systems."
+  "notes": "Unrefereed AI-assisted Lean 4 formalization. No human mathematician has yet refereed the proof."
 }

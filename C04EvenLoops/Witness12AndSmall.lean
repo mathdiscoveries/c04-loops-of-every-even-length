@@ -10,7 +10,7 @@ public import C04EvenLoops.Finiteness
 import Mathlib.Tactic
 
 /-!
-# Verified Pure-Kernel Checkers, Four Small Loops, Smallest 12-Cycle, and Negative Controls
+# Verified Pure-Kernel Checkers, Four Small Loops, Smallest Unimodular 12-Cycle, and Negative Controls
 
 Pure-kernel (standard axioms only, default kernel options) verification of:
 
@@ -23,7 +23,7 @@ Pure-kernel (standard axioms only, default kernel options) verification of:
    - `(109, 615)` (`L = 54, S = 91, D = 16,638,719,030,521,076,910,129,153`)
    - `(2199, 6667)` (`L = 29, S = 48, D = 245,020,229,631`).
 3. **Worked examples (Section 2):**
-   - `(3, 5)` reaches `(1, 3)` in 5 preperiodic steps with exact trace `[3, 5, 7, 5, 9, 3, 1, 3, 1, 3]`.
+   - `(3, 5)` enters the two-cycle at `(3, 1)` on step 5 and reaches `(1, 3)` on step 6, with exact trace `[3, 5, 7, 5, 9, 3, 1, 3, 1, 3]`.
    - Length-2 rational solutions for `(1, 4) ↦ (17/11, 3/11)` and `(1, 2) ↦ (-5, -3)`,
      and exact classification of valid `T_{+1}` patterns in `{1, 2, 3, 4}^2` (`(1,3), (2,2), (3,1)`).
 4. **Smallest unimodular 12-cycle & 322-term independent-set sum (Proposition 4, part 1):**
@@ -401,14 +401,14 @@ def k12 : List ℕ := [1, 2, 2, 1, 1, 1, 2, 2, 2, 1, 4, 1]
 /-- Canonical halving pattern of its reversal twin `(1102001, 4297121)`. -/
 def k12Rev : List ℕ := [2, 2, 2, 1, 1, 1, 2, 2, 1, 1, 4, 1]
 
-/-- Exact 12-element state table of the smallest 12-cycle. -/
+/-- Exact 12-element state table of the smallest unimodular 12-cycle. -/
 def terms12 : List ℕ :=
   [768247, 3121313, 3505437, 2533047, 2142883, 3409407,
    4480849, 6185553, 4212989, 3652883, 2879689, 4706131]
 
-/-- **Proposition 4 (Smallest 12-Cycle Witness):**
+/-- **Proposition 4 (Smallest Unimodular 12-Cycle Witness):**
 `(768247, 3121313)` traces a primitive 12-cycle of `T_{+1}` with exact halving pattern `k12`,
-`S = 20`, `tr(Q) = 2^20 = 1,048,576`, `D = 1`, and unique minimum term `768247`. -/
+`S = 20`, `tr(Q) = 2^20 = 1,048,576`, `D = 1`, and least term `768247`. -/
 theorem smallest_12_cycle :
     IsPrimitiveCycle 12 (768247, 3121313) ∧
       halvingPatternOf true (768247, 3121313) 12 = k12 ∧
@@ -424,7 +424,7 @@ theorem smallest_12_cycle :
   have hD : denomD k12 = 1 := by rw [← denomDNat_eq]; decide
   exact ⟨hcyc, hpat, rfl, htr, huni, hD, hmin⟩
 
-/-- Full 12-step state table check for the smallest 12-cycle (`terms12`). -/
+/-- Full 12-step state table check for the smallest unimodular 12-cycle (`terms12`). -/
 theorem smallest_12_cycle_table :
     ∀ j : Fin 12, (step^[j.val] (768247, 3121313)).1 = terms12[j.val] := by
   have hall : (List.range 12).all (fun j =>

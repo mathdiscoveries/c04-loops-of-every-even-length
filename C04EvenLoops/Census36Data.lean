@@ -9,9 +9,9 @@ module
 # Verified 333-Loop Witness Table (`L = 12..36`) for `C04EvenLoops`
 
 Exact integer witness records from `docs/confirmed-strong-and-novel/c04-loops-of-every-even-length/patterns.txt`
-for all 333 distinct primitive unimodular (`D = 1`) cycles of `T_{+1}` across every even length
+for the 333 archived distinct primitive unimodular (`D = 1`) cycles of `T_{+1}` across every even length
 `L ∈ {12, 14, ..., 36}`, sorted within each length `L` by strictly increasing minimum element `a`,
-together with explicit reversal-partner indices and cyclic-shift offsets for the 308 loops at
+together with explicit reversal-partner indices and cyclic-shift offsets for the 308 archived cycles at
 `L ∈ {12, 14, 16, 18, 20, 22}`.
 -/
 
@@ -28,13 +28,13 @@ structure LoopWitness where
   ks : List Nat
 deriving DecidableEq, Repr
 
-/-- All 2 verified unimodular cycles of length `12` (sorted by minimum element `a`). -/
+/-- The 2 archived verified unimodular cycles of length `12` (sorted by minimum element `a`). -/
 def loops12 : List LoopWitness := [
   ⟨12, 20, 768247, 3121313, [1, 2, 2, 1, 1, 1, 2, 2, 2, 1, 4, 1]⟩,
   ⟨12, 20, 1102001, 4297121, [2, 2, 2, 1, 1, 1, 2, 2, 1, 1, 4, 1]⟩
 ]
 
-/-- All 6 verified unimodular cycles of length `14` (sorted by minimum element `a`). -/
+/-- The 6 archived verified unimodular cycles of length `14` (sorted by minimum element `a`). -/
 def loops14 : List LoopWitness := [
   ⟨14, 23, 7051559, 23421587, [1, 1, 1, 2, 2, 1, 2, 2, 2, 1, 1, 2, 4, 1]⟩,
   ⟨14, 25, 7341507, 98565211, [1, 1, 2, 1, 2, 1, 1, 3, 2, 1, 2, 1, 6, 1]⟩,
@@ -86,7 +86,7 @@ def loops16_3 : List LoopWitness := [
   ⟨16, 28, 245364659, 1683355749, [1, 2, 1, 2, 4, 1, 2, 1, 3, 1, 1, 1, 1, 1, 5, 1]⟩
 ]
 
-/-- All 30 verified unimodular cycles of length `16` (sorted by minimum element `a`). -/
+/-- The 30 archived verified unimodular cycles of length `16` (sorted by minimum element `a`). -/
 def loops16 : List LoopWitness :=
   loops16_1 ++ loops16_2 ++ loops16_3
 
@@ -166,7 +166,7 @@ def loops18_6 : List LoopWitness := [
   ⟨18, 34, 5342297495, 62805786049, [1, 2, 2, 1, 1, 1, 1, 3, 1, 1, 1, 1, 2, 7, 1, 1, 6, 1]⟩
 ]
 
-/-- All 52 verified unimodular cycles of length `18` (sorted by minimum element `a`). -/
+/-- The 52 archived verified unimodular cycles of length `18` (sorted by minimum element `a`). -/
 def loops18 : List LoopWitness :=
   loops18_1 ++ loops18_2 ++ loops18_3 ++ loops18_4 ++ loops18_5 ++ loops18_6
 
@@ -236,7 +236,7 @@ def loops20_5 : List LoopWitness := [
   ⟨20, 38, 52338459027, 2503852515745, [1, 3, 1, 1, 5, 2, 1, 1, 1, 1, 2, 4, 1, 1, 1, 1, 1, 1, 8, 1]⟩
 ]
 
-/-- All 46 verified unimodular cycles of length `20` (sorted by minimum element `a`). -/
+/-- The 46 archived verified unimodular cycles of length `20` (sorted by minimum element `a`). -/
 def loops20 : List LoopWitness :=
   loops20_1 ++ loops20_2 ++ loops20_3 ++ loops20_4 ++ loops20_5
 
@@ -484,11 +484,11 @@ def loops22_18 : List LoopWitness := [
   ⟨22, 41, 710517118723, 17349800670081, [1, 3, 1, 3, 1, 1, 2, 1, 1, 1, 1, 5, 2, 4, 1, 1, 1, 1, 1, 1, 7, 1]⟩
 ]
 
-/-- All 172 verified unimodular cycles of length `22` (sorted by minimum element `a`). -/
+/-- The 172 archived verified unimodular cycles of length `22` (sorted by minimum element `a`). -/
 def loops22 : List LoopWitness :=
   loops22_1 ++ loops22_2 ++ loops22_3 ++ loops22_4 ++ loops22_5 ++ loops22_6 ++ loops22_7 ++ loops22_8 ++ loops22_9 ++ loops22_10 ++ loops22_11 ++ loops22_12 ++ loops22_13 ++ loops22_14 ++ loops22_15 ++ loops22_16 ++ loops22_17 ++ loops22_18
 
-/-- All 4 verified unimodular cycles of length `24` (sorted by minimum element `a`). -/
+/-- The 4 archived verified unimodular cycles of length `24` (sorted by minimum element `a`). -/
 def loops24 : List LoopWitness := [
   ⟨24, 39, 918725920319, 1560465412951, [1, 1, 1, 1, 1, 2, 2, 2, 1, 1, 1, 3, 1, 1, 1, 1, 2, 3, 3, 2, 3, 2, 2, 1]⟩,
   ⟨24, 39, 1103534458437, 1922752379555, [2, 1, 1, 2, 1, 2, 2, 1, 1, 2, 2, 1, 1, 1, 1, 1, 2, 1, 2, 2, 2, 2, 4, 2]⟩,
@@ -496,25 +496,25 @@ def loops24 : List LoopWitness := [
   ⟨24, 39, 1602008862419, 2131149775303, [1, 1, 2, 2, 1, 2, 2, 1, 2, 1, 1, 2, 2, 1, 1, 2, 2, 2, 1, 1, 3, 1, 3, 2]⟩
 ]
 
-/-- All 3 verified unimodular cycles of length `26` (sorted by minimum element `a`). -/
+/-- The 3 archived verified unimodular cycles of length `26` (sorted by minimum element `a`). -/
 def loops26 : List LoopWitness := [
   ⟨26, 42, 10991570958047, 24003885220513, [1, 2, 2, 2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 2, 2, 2, 3, 2, 2, 3, 1]⟩,
   ⟨26, 43, 17405354828919, 68179665034917, [1, 3, 2, 2, 1, 1, 1, 2, 1, 2, 2, 1, 3, 1, 1, 1, 1, 1, 2, 2, 3, 2, 1, 1, 4, 1]⟩,
   ⟨26, 44, 24308241102899, 92606162300987, [1, 1, 2, 1, 1, 2, 3, 1, 2, 1, 1, 2, 1, 3, 2, 2, 1, 1, 1, 4, 1, 3, 1, 1, 4, 1]⟩
 ]
 
-/-- All 2 verified unimodular cycles of length `28` (sorted by minimum element `a`). -/
+/-- The 2 archived verified unimodular cycles of length `28` (sorted by minimum element `a`). -/
 def loops28 : List LoopWitness := [
   ⟨28, 46, 148176299432591, 249446805112727, [1, 1, 1, 1, 1, 4, 1, 1, 1, 1, 1, 2, 2, 3, 2, 1, 1, 1, 3, 3, 2, 1, 1, 2, 3, 2, 2, 1]⟩,
   ⟨28, 47, 364046217553203, 1394392031759909, [1, 2, 1, 2, 3, 1, 2, 2, 2, 1, 1, 3, 2, 1, 1, 1, 1, 1, 2, 1, 4, 1, 1, 3, 1, 1, 4, 1]⟩
 ]
 
-/-- All 1 verified unimodular cycles of length `30` (sorted by minimum element `a`). -/
+/-- The 1 archived verified unimodular cycles of length `30` (sorted by minimum element `a`). -/
 def loops30 : List LoopWitness := [
   ⟨30, 50, 2042530046742771, 7322870229350549, [1, 2, 1, 3, 2, 1, 1, 2, 2, 2, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 2, 4, 1, 1, 3, 1, 2, 2, 4, 1]⟩
 ]
 
-/-- All 10 verified unimodular cycles of length `32` (sorted by minimum element `a`). -/
+/-- The 10 archived verified unimodular cycles of length `32` (sorted by minimum element `a`). -/
 def loops32 : List LoopWitness := [
   ⟨32, 53, 8934629109185893, 34395471494016387, [2, 1, 1, 2, 1, 2, 1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 1, 3, 1, 2, 2, 1, 1, 3, 2, 3, 2, 1, 3, 2, 4, 1]⟩,
   ⟨32, 53, 9193974518054245, 35393868574502275, [2, 1, 1, 2, 1, 2, 1, 2, 1, 1, 1, 1, 1, 1, 2, 1, 1, 3, 1, 2, 2, 2, 3, 1, 1, 3, 2, 1, 3, 2, 4, 1]⟩,
@@ -528,7 +528,7 @@ def loops32 : List LoopWitness := [
   ⟨32, 53, 17848244129325603, 47476987206285197, [1, 2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 2, 2, 1, 3, 1, 3, 1, 1, 2, 3, 4, 3, 1, 1, 2, 1, 1, 3, 1, 3, 1]⟩
 ]
 
-/-- All 4 verified unimodular cycles of length `34` (sorted by minimum element `a`). -/
+/-- The 4 archived verified unimodular cycles of length `34` (sorted by minimum element `a`). -/
 def loops34 : List LoopWitness := [
   ⟨34, 56, 57655742904218627, 175705521978833277, [1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 1, 4, 2, 1, 3, 3, 3, 3, 4, 1]⟩,
   ⟨34, 56, 58973425901581315, 179721152810940797, [1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 1, 4, 3, 3, 1, 2, 3, 3, 4, 1]⟩,
@@ -536,12 +536,12 @@ def loops34 : List LoopWitness := [
   ⟨34, 56, 110452128947103775, 187716898169876959, [1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 1, 4, 3, 3, 1, 1, 1, 4, 3, 3, 2, 2, 1]⟩
 ]
 
-/-- All 1 verified unimodular cycles of length `36` (sorted by minimum element `a`). -/
+/-- The 1 archived verified unimodular cycles of length `36` (sorted by minimum element `a`). -/
 def loops36 : List LoopWitness := [
   ⟨36, 59, 1460685166063904419, 2328020849736368435, [1, 1, 2, 1, 2, 2, 2, 1, 1, 1, 1, 3, 1, 1, 2, 1, 1, 2, 1, 1, 1, 2, 2, 1, 1, 2, 3, 2, 1, 3, 1, 4, 3, 2, 2, 1]⟩
 ]
 
-/-- All 333 verified distinct primitive unimodular cycles of `T_{+1}` across even `L = 12..36`. -/
+/-- The 333 archived verified distinct primitive unimodular cycles of `T_{+1}` across even `L = 12..36`. -/
 def loopsAll333 : List LoopWitness :=
   loops12 ++
   loops14 ++

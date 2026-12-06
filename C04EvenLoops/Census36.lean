@@ -11,7 +11,7 @@ public import C04EvenLoops.Census36Data
 import Mathlib.Tactic
 
 /-!
-# Proposition 5: Pure-Kernel Verification of All 333 Even-Length Cycles (`L = 12..36`)
+# Proposition 5: Pure-Kernel Verification of 333 Archived Even-Length Cycles (`L = 12..36`)
 
 Verifies in **100% pure-kernel Lean 4** (standard axioms only, default kernel options):
 
@@ -21,7 +21,7 @@ Verifies in **100% pure-kernel Lean 4** (standard axioms only, default kernel op
    - Unimodular (`IsUnimodular ks`, `denomD ks = 1`) and Jensen floor `3 ^ L < 2 ^ S`,
    - Exact minimum orbit element `a` (`∀ j < L, a ≤ (step^[j] (a, b)).1`).
 2. **Global pairwise orbit disjointness (`all_333_loops_pairwise_disjoint`):**
-   - All 333 loops lie on pairwise disjoint orbits of `T_{+1}` (proved via strict lexicographic
+   - All 333 archived loops lie on pairwise disjoint orbits of `T_{+1}` (proved via strict lexicographic
      ordering on `(L, min_term)` and orbit invariance of minimal period and minimum term).
 3. **Existence for every even length `12 ≤ L ≤ 36` (`exists_primitive_unimodular_cycle_even_12_to_36`),**
    exact per-length verified counts `[2, 6, 30, 52, 46, 172, 4, 3, 2, 1, 10, 4, 1]`,
@@ -235,7 +235,7 @@ theorem isLexSorted_pairwise :
     · exact hlt12
     · exact witnessLexLt_trans hlt12 (ih'.1 u hmem)
 
-/-! ### 2. Pure-Kernel Verification of All 333 Loops (Chunked for Low Kernel Depth) -/
+/-! ### 2. Pure-Kernel Verification of the 333 Archived Loops (Chunked for Low Kernel Depth) -/
 
 /-- All 41 ≤10-element chunks partitioning `loopsAll333` in exact order. -/
 def chunksAll333 : List (List LoopWitness) :=
@@ -325,7 +325,7 @@ theorem all_333_loops_verified :
   refine ⟨loopsAll333_length, fun w hw => ?_⟩
   exact checkLoopWitness_sound (List.all_eq_true.mp check_loopsAll333_bool w hw)
 
-/-- All 333 verified loops in `loopsAll333` lie on pairwise disjoint orbits of `T_{+1}`. -/
+/-- All 333 archived verified loops in `loopsAll333` lie on pairwise disjoint orbits of `T_{+1}`. -/
 theorem all_333_loops_pairwise_disjoint :
     loopsAll333.Pairwise (fun w₁ w₂ => ¬ SameOrbit (w₁.a, w₁.b) (w₂.a, w₂.b)) := by
   have hchunks : checkLexChunks chunksAll333 = true := by decide
@@ -425,8 +425,9 @@ theorem loops22_length : loops22.length = 172 := by
   simp only [loops22, List.length_append]
   decide
 
-/-- Exact per-length verified loop counts `[2, 6, 30, 52, 46, 172, 4, 3, 2, 1, 10, 4, 1]`
-and exact per-length minimum elements matching Table 1 of Draft 1. -/
+/-- Exact per-length archived loop counts `[2, 6, 30, 52, 46, 172, 4, 3, 2, 1, 10, 4, 1]`
+and bucket head coordinates matching Table 1 (attained archive minima are proved in
+`paper_prop5_census_36`). -/
 theorem table1_verified_counts_and_mins :
     ([loops12.length, loops14.length, loops16.length, loops18.length, loops20.length,
       loops22.length, loops24.length, loops26.length, loops28.length, loops30.length,
@@ -450,7 +451,7 @@ theorem table1_verified_counts_and_mins :
     rw [h22]
     decide
 
-/-! ### 4. Reversal Closure for All 308 Exhaustive Loops (`L = 12..22`) -/
+/-! ### 4. Reversal Closure of the 308 Archived Cycles (`L = 12..22`) -/
 
 /-- Check explicit `(partnerIdx, rotShift)` reversal witnesses against a bucket `ws`. -/
 def checkRevPartnersAux (ws : List LoopWitness) : List LoopWitness → List (ℕ × ℕ) → Bool
@@ -568,7 +569,7 @@ private theorem check_rev22_16 : checkRev22Chunk loops22_16 revWitness22_16 = tr
 private theorem check_rev22_17 : checkRev22Chunk loops22_17 revWitness22_17 = true := by decide
 private theorem check_rev22_18 : checkRev22Chunk loops22_18 revWitness22_18 = true := by decide
 
-/-- **Proposition 5 (Reversal Closure for All 308 Loops at `L = 12..22`):**
+/-- **Proposition 5 (Reversal Closure of the 308 Archived Cycles at `L = 12..22`):**
 For every `L ∈ {12, 14, 16, 18, 20, 22}`, every archived unimodular loop `w ∈ loopsL` has its
 pattern reversal cyclically equivalent to a loop `u ∈ loopsL`. -/
 theorem reversal_closure_12_to_22 :
