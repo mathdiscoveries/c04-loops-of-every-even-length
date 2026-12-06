@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Even-Length Cycles Through Length 36 and Per-Length Finiteness for a Second-Order Collatz Map"
-  description: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only). Companion paper and verification archive: https://mathdiscoveries.org/results/c04-loops-of-every-even-length."
+  description: "Pure-kernel Lean 4 formalization of five structural and computational results for the second-order Collatz map T_{+1}(x_{n-1}, x_n) = odd(2x_n + x_{n-1} + 1) and its mirror map T_{-1}. The library proves a ring independent-set trace criterion showing that any primitive unimodular halving pattern with I_L(k) = 2^S yields a unique positive odd cycle (even L for T_{+1}, odd L >= 3 for T_{-1}), establishes the sign law D > 0, Jensen floor 2^S > 3^L, and per-length finiteness with explicit bound S <= L + L_L - 1, constructs an infinite family of primitive 5-cycles for T_{-1}, classifies all unimodular tuples through even length L <= 12 (showing two reversal-twin 12-cycles and none for L <= 10), and certifies 333 pairwise orbit-disjoint primitive unimodular cycles covering every even length 12 <= L <= 36. Existence of a primitive cycle for every even L >= 38 remains open. Companion paper and verification archive: https://mathdiscoveries.org/results/c04-loops-of-every-even-length."
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
