@@ -1,0 +1,30 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files prior to reader export. Each entry maps a modified reader file to its source digest and exact shipped bytes.",
+  "files": [
+    {
+      "path": "C04EvenLoops/receipt-draft3.json",
+      "source_sha256": "32dee8f1ae3af33ee1ee08e77e28010626b73bf667365d5bba890cd9bc0adc0b",
+      "source_lines": 227,
+      "reader_sha256": "6ea2d146b8dae5f04efe014c44b034341f5517f36a6d139c895665904d89c6d9",
+      "reader_lines": 223,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "af2ca528988c5a43c440ec5b165fbf7ae2f5e087f7c05d2f304ae0f827362525",
+      "source_lines": 24,
+      "reader_sha256": "27aaf76d98c90f30eed07489e2c65fb40454b4a8a01adc6676d35f914e4c8905",
+      "reader_lines": 26,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "lake-manifest.json",
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "source_lines": 96,
+      "reader_sha256": "787d199fb3d0a52c5b1b559697f6792917b2d644efa6c8d768c7ea441319d750",
+      "reader_lines": 117,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}
