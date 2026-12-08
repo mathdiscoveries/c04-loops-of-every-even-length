@@ -4,9 +4,9 @@
   "files": [
     {
       "path": "C04EvenLoops/receipt-draft3.json",
-      "source_sha256": "32dee8f1ae3af33ee1ee08e77e28010626b73bf667365d5bba890cd9bc0adc0b",
+      "source_sha256": "eb52598af2c074e2d12918fc9a3cf0dbfa3b797bc17958c65f4b42449e527730",
       "source_lines": 227,
-      "reader_sha256": "6ea2d146b8dae5f04efe014c44b034341f5517f36a6d139c895665904d89c6d9",
+      "reader_sha256": "796223572986afd6ac90f2300e5c7a961309e130d5aaf342eeac53c87a5801d3",
       "reader_lines": 223,
       "summary": "standalone reader metadata export"
     },

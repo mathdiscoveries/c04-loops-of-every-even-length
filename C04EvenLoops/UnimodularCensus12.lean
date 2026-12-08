@@ -23,10 +23,11 @@ Upgrades the entire complete unimodular search of Proposition 4 from external Py
    Combined with Theorem 2(3) (`S ≤ L + lucas L - 1`), yields unconditional classification
    theorems over ALL valid patterns `ks ∈ ℤ_{≥ 1}^L` (with no external cap assumption!):
    - `no_unimodular_L2`, `no_unimodular_L4`, `no_unimodular_L6`, `no_unimodular_L8`,
-     `no_unimodular_L10`, and `no_unimodular_even_le_10`: zero unimodular patterns at
-     even `L ∈ {2, 4, 6, 8, 10}`.
-   - `unimodular_L12_classification`: EVERY unimodular pattern of length `12` is a cyclic
-     rotation of either `k12 = [1, 2, 2, 1, 1, 1, 2, 2, 2, 1, 4, 1]` or its reversal twin
+     `no_unimodular_L10`, and `no_unimodular_even_le_10`: zero valid unimodular patterns
+     (`IsValidPattern`, strictly positive exponents `k_j ≥ 1`) at even `L ∈ {2, 4, 6, 8, 10}`.
+   - `unimodular_L12_classification`: EVERY valid unimodular pattern (`IsValidPattern`,
+     `k_j ≥ 1`) of length `12` is a cyclic rotation of either
+     `k12 = [1, 2, 2, 1, 1, 1, 2, 2, 2, 1, 4, 1]` or its reversal twin
      `k12Rev = [2, 2, 2, 1, 1, 1, 2, 2, 1, 1, 4, 1]`.
    - `unimodular_cycles_L12_exact`: there are **exactly two** unimodular 12-cycles of `T_{+1}`
      up to cyclic orbit shift: the cycles of `(768247, 3121313)` and `(1102001, 4297121)`.
@@ -645,8 +646,8 @@ theorem no_unimodular_L10 {ks : List ℕ} (hlen : ks.length = 10) (hval : IsVali
   simp at hmem
 
 /-- **Proposition 4 (Complete Exclusion for Even `L ≤ 10`):**
-There are ZERO unimodular patterns (and hence zero unimodular cycles of `T_{+1}`) at every
-even length `L ∈ {2, 4, 6, 8, 10}`. -/
+There are ZERO valid unimodular patterns (`IsValidPattern`, every exponent `k_j ≥ 1`, and hence
+zero unimodular cycles of `T_{+1}`) at every even length `L ∈ {2, 4, 6, 8, 10}`. -/
 theorem no_unimodular_even_le_10 {L : ℕ} (hev : Even L) (hL2 : 2 ≤ L) (hL10 : L ≤ 10)
     {ks : List ℕ} (hlen : ks.length = L) (hval : IsValidPattern ks) :
     ¬ IsUnimodular ks := by

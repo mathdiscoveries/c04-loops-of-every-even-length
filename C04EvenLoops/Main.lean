@@ -30,8 +30,8 @@ Flagship entrypoint re-exposing the 100% unconditional pure-kernel Lean 4 formal
 4. **Proposition 4 (`main_prop4_witness_12_and_census_le_12`, `main_four_small_loops`):**
    Four small loops (`L = 1, 2, 54, 29`), smallest unimodular 12-cycle `(768247, 3121313)`
    with exact 322-term independent-set sum `2^20 = 1,048,576`, reversal twin `(1102001, 4297121)`,
-   and **complete unconditional pure-kernel unimodular classification** for all even `L ≤ 12`
-   (0 for `L ∈ {2, 4, 6, 8, 10}`, exact 2-orbit classification at `L = 12`).
+   and **complete unconditional pure-kernel unimodular classification over valid patterns (`IsValidPattern`, every exponent `k_j ≥ 1`)** for all even `2 ≤ L ≤ 12`
+   (0 valid unimodular patterns for `L ∈ {2, 4, 6, 8, 10}`, exact 2-orbit classification at `L = 12`).
 5. **Proposition 5 (`main_prop5_all_333_even_cycles_through_36`):**
    **333 archived pairwise orbit-disjoint primitive unimodular cycles** of `T_{+1}` across every
    even length `L ∈ {12, 14, ..., 36}` (including the `L = 36` witness with least term
@@ -110,10 +110,11 @@ theorem main_four_small_loops :
       IsPrimitiveCycle 29 (2199, 6667) :=
   ⟨small_loop_1.1, small_loop_2.1, small_loop_54.1, small_loop_29.1⟩
 
-/-- **Main Proposition 4 (Smallest Unimodular 12-Cycle & Complete Unimodular Census for Even `L ≤ 12`):**
+/-- **Main Proposition 4 (Smallest Unimodular 12-Cycle & Complete Valid-Pattern Unimodular Census for Even `2 ≤ L ≤ 12`):**
 - `(768247, 3121313)` traces a primitive unimodular 12-cycle with `S = 20`, `322` independent
   sets summing to `2^20 = 1,048,576`, and distinct reversal twin `(1102001, 4297121)`.
-- Zero unimodular patterns exist at even `L ∈ {2, 4, 6, 8, 10}`.
+- Zero valid unimodular patterns (`IsValidPattern`, every exponent `k_j ≥ 1`) exist at even
+  `L ∈ {2, 4, 6, 8, 10}`.
 - Every unimodular 12-cycle of `T_{+1}` lies on the orbit of `(768247, 3121313)` or
   `(1102001, 4297121)`. -/
 theorem main_prop4_witness_12_and_census_le_12 :
