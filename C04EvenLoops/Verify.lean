@@ -213,3 +213,16 @@ compiler-trust axioms.
 #print axioms C04EvenLoops.main_four_small_loops
 #print axioms C04EvenLoops.main_prop4_witness_12_and_census_le_12
 #print axioms C04EvenLoops.main_prop5_all_333_even_cycles_through_36
+
+-- PaperDraft3.lean (11 public theorems)
+#print axioms C04EvenLoops.sanity_oddPart_24
+#print axioms C04EvenLoops.sanity_step_3_5
+#print axioms C04EvenLoops.sanity_lucas_12
+#print axioms C04EvenLoops.sanity_denomD_k12
+#print axioms C04EvenLoops.unimodular_odd_neg_rat_fixed_point
+#print axioms C04EvenLoops.paper_thm1_criterion
+#print axioms C04EvenLoops.paper_thm2_finiteness
+#print axioms C04EvenLoops.paper_prop3_mirror_contrast
+#print axioms C04EvenLoops.paper_prop4_witness_12_and_census_le_12
+#print axioms C04EvenLoops.loopsAll333_per_length_bounds
+#print axioms C04EvenLoops.paper_prop5_census_36

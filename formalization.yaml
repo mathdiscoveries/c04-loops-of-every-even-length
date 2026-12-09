@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Even-Length Cycles Through Length 36 and Per-Length Finiteness for a Second-Order Collatz Map"
-  description: "Pure-kernel Lean 4 formalization of five structural and computational results for the second-order Collatz map T_{+1}(x_{n-1}, x_n) = odd(2x_n + x_{n-1} + 1) and mirror map T_{-1}. It proves a ring independent-set trace criterion (any valid primitive unimodular halving pattern with I_L(k) = 2^S yields a unique positive odd cycle: even L for T_{+1}, odd L >= 3 for T_{-1}), establishes the sign law D > 0, Jensen floor 2^S > 3^L, per-length finiteness of T_{+1} cycles for every L >= 1, and separately the unimodular exponent cap S <= L + L_L - 1 for length L >= 2, constructs infinitely many primitive 5-cycles for T_{-1}, classifies all valid unimodular patterns (exponents k_j >= 1) across even 2 <= L <= 12 (none for L <= 10; two reversal-twin 12-cycles), and certifies 333 orbit-disjoint primitive unimodular cycles covering every even 12 <= L <= 36. Existence for even L >= 38 remains open. https://mathdiscoveries.org/results/c04-loops-of-every-even-length."
+  description: "Pure-kernel Lean 4 formalization of five structural and computational results for the second-order Collatz map T_{+1}(x_{n-1}, x_n) = odd(2x_n + x_{n-1} + 1) and mirror map T_{-1}. It proves a ring independent-set trace criterion (any valid primitive unimodular halving pattern with I_L(k) = 2^S yields a unique positive odd cycle: even L for T_{+1}, odd L >= 3 for T_{-1}, with strictly negative T_{+1} rational fixed point), establishes D > 0, 2^S > 3^L, per-length finiteness of T_{+1} cycles (L >= 1), and separately the unimodular exponent cap S <= L + L_L - 1 (L >= 2), constructs infinitely many primitive 5-cycles for T_{-1}, classifies all valid unimodular patterns (k_j >= 1) across even 2 <= L <= 12 (none for L <= 10; cyclic shifts of k12 and k12Rev at L = 12, giving two reversal-twin 12-cycles), and certifies 333 orbit-disjoint primitive unimodular cycles with attained per-length minima across even 12 <= L <= 36. Existence for even L >= 38 remains open. https://mathdiscoveries.org/results/c04-loops-of-every-even-length"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -37,7 +37,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Lean 4 + Mathlib formalization (Solution.lean and the C04EvenLoops/ proof library contain zero sorry, zero native_decide, and only standard axioms propext, Quot.sound, and Classical.choice; Challenge.lean intentionally holds 49 Palomar Comparator sorry statement placeholders)."
+  scope: "Lean 4 + Mathlib formalization (Solution.lean and the C04EvenLoops/ proof library contain zero sorry, zero native_decide, and only standard axioms propext, Quot.sound, and Classical.choice across all 193 audited public theorems and lemmas in Verify.lean and VerifyDraft3.lean; Challenge.lean intentionally holds 57 Palomar Comparator sorry statement placeholders)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -62,11 +62,21 @@ fidelity:
 review:
   status: unchecked
   reviewers: []
-  notes: "Locally checked via lake build and C04EvenLoops/Verify.lean (zero sorry in Solution.lean and C04EvenLoops/, with 49 intentional statement placeholders in Challenge.lean; zero native_decide; standard axioms propext, Quot.sound, and Classical.choice only). Independent Palomar Comparator checking of Solution.lean against Challenge.lean and automated editorial review take place in the Palomar submission pipeline after submission. No separate automated or human review is claimed beyond local mechanical Lean verification. No human mathematician has yet refereed the proof."
+  notes: "Locally checked via lake build, C04EvenLoops/Verify.lean, and C04EvenLoops/VerifyDraft3.lean (193 audited public theorems and lemmas with zero sorry in Solution.lean and C04EvenLoops/, 57 intentional statement placeholders in Challenge.lean; zero native_decide; standard axioms propext, Quot.sound, and Classical.choice only). Independent Palomar Comparator checking of Solution.lean against Challenge.lean and automated editorial review take place in the Palomar submission pipeline after submission. No separate automated or human review is claimed beyond local mechanical Lean verification. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "C04EvenLoops"
   theorems:
+    - name: "paper_thm1_criterion"
+      informal: "Paper Theorem 1 bundle `paper_thm1_criterion`: ring independent-set trace formula tr(Q) = I_L(k), |I(C_L)| = lucas L, 2^ceil(L/2) divisibility, shift/reversal invariance, and the unimodular cycle criterion for even L (unique primitive T_{+1} cycle) and odd L >= 3 (unique primitive T_{-1} cycle, strictly negative T_{+1} rational fixed point v 0 < 0 and v 1 < 0, and no positive odd T_{+1} cycle)."
+    - name: "paper_thm2_finiteness"
+      informal: "Paper Theorem 2 bundle `paper_thm2_finiteness`: sign law D > 0 and Jensen floor 3^L < 2^S for every T_{+1} cycle, D < 0 for every T_{-1} cycle, per-length finiteness of T_{+1} cycles for every L >= 1, and the unimodular exponent cap S <= L + lucas L - 1 for L >= 2."
+    - name: "paper_prop3_mirror_contrast"
+      informal: "Paper Proposition 3 bundle `paper_prop3_mirror_contrast`: explicit infinite family of primitive 5-cycles (2 * mirrorParam K - 1, 1) with pattern [1, 1, 1, 1, K] and D = -121 for T_{-1} (all K >= 11 with K % 10 = 1), proving {p | IsPrimitiveMirrorCycle 5 p}.Infinite."
+    - name: "paper_prop4_witness_12_and_census_le_12"
+      informal: "Paper Proposition 4 bundle `paper_prop4_witness_12_and_census_le_12`: smallest unimodular 12-cycle (768247, 3121313) with S = 20 and 322 independent sets summing to 2^20, exact caps L + L_L - 1 for even 2 <= L <= 12, exclusion of all valid unimodular patterns for even 2 <= L <= 10, distinct reversal twin (1102001, 4297121), and exact 2-orbit classification of unimodular 12-cycles."
+    - name: "paper_prop5_census_36"
+      informal: "Paper Proposition 5 bundle `paper_prop5_census_36`: 333 verified pairwise orbit-disjoint primitive unimodular cycles across every even 12 <= L <= 36, exact per-length counts, head witnesses, and attained per-length minima w.len = L and min_L <= w.a across all 333 witnesses, headline L = 36 cycle, and reversal-pair closure across all 308 cycles at L = 12..22."
     - name: "main_thm1_trace_formula"
       informal: "Formalized theorem `main_thm1_trace_formula` ({L : ℕ} (hL : 2 ≤ L) (k : Fin L → ℕ) (hk : ∀ j, 1 ≤ k j) : (matQ (List.ofFn k)).trace = (indepSetSum L k : ℤ) ∧ (indepSetsCycle L).card = lucas L ∧ 2 ^ ((L + 1) / 2) ∣ indepSetSum L k)."
     - name: "main_thm1_unimodular_criterion"
@@ -107,6 +117,8 @@ alignment:
       informal: "Formalized theorem `unimodular_criterion_even` ({ks : List ℕ} (hL : 2 ≤ ks.length) (hev : Even ks.length) (hval : IsValidPattern ks) (hprim : IsPrimitivePattern ks) (huni : IsUnimodular ks) : ∃! p : ℕ × ℕ, IsPrimitiveCycle ks.length p ∧ halvingPatternOf true p ks.length = ks)."
     - name: "unimodular_criterion_odd"
       informal: "Formalized theorem `unimodular_criterion_odd` ({ks : List ℕ} (hL : 3 ≤ ks.length) (hodd : Odd ks.length) (hval : IsValidPattern ks) (hprim : IsPrimitivePattern ks) (huni : IsUnimodular ks) : ∃! p : ℕ × ℕ, IsPrimitiveMirrorCycle ks.length p ∧ halvingPatternOf false p ks.length = ks)."
+    - name: "unimodular_odd_neg_rat_fixed_point"
+      informal: "Formalized theorem `unimodular_odd_neg_rat_fixed_point` ({ks : List ℕ} (hL : 3 ≤ ks.length) (hodd : Odd ks.length) (huni : IsUnimodular ks) {v : Fin 2 → ℚ} (hfix : forwardWalkQ ks 1 v = v) : v 0 < 0 ∧ v 1 < 0), proving that every rational fixed point of the T_{+1} forward affine walk for an odd-length unimodular pattern has strictly negative coordinates."
     - name: "unimodular_odd_no_pos_cycle"
       informal: "Formalized theorem `unimodular_odd_no_pos_cycle` ({ks : List ℕ} (hL : 3 ≤ ks.length) (hodd : Odd ks.length) (huni : IsUnimodular ks) {p : ℕ × ℕ} (hcyc : IsCycle ks.length p) : halvingPatternOf true p ks.length ≠ ks)."
     - name: "combinatorial_implies_even_loops"
@@ -149,8 +161,10 @@ alignment:
       informal: "Formalized theorem `indepSet_12_exact` (: (indepSetsCycle 12).card = 322 ∧ lucas 12 = 322 ∧ indepSetSum 12 k12Fn = 2 ^ 20 ∧ indepHist12 = ⟨322, 6, 47, 97, 71, 42, 44, 15, 2 ^ 20⟩ ∧ 6 * 2 ^ 8 + 47 * 2 ^ 9 + 97 * 2 ^ 10 + 71 * 2 ^ 11 + 42 * 2 ^ 12 + 44 * 2 ^ 13 + 15 * 2 ^ 14 = 2 ^ 20)."
     - name: "no_unimodular_even_le_10"
       informal: "Formalized theorem `no_unimodular_even_le_10` ({L : ℕ} (hev : Even L) (hL2 : 2 ≤ L) (hL10 : L ≤ 10) {ks : List ℕ} (hlen : ks.length = L) (hval : IsValidPattern ks) : ¬ IsUnimodular ks)."
+    - name: "unimodular_L12_classification"
+      informal: "Formalized theorem `unimodular_L12_classification` ({ks : List ℕ} (hlen : ks.length = 12) (hval : IsValidPattern ks) (huni : IsUnimodular ks) : IsCyclicShift ks k12 ∨ IsCyclicShift ks k12Rev), classifying all valid (k_j >= 1) unimodular patterns of length 12 (primitive and non-primitive) up to cyclic shift."
     - name: "unimodular_cycles_L12_exact"
-      informal: "Formalized theorem `unimodular_cycles_L12_exact` ({p : ℕ × ℕ} (hcyc : IsCycle 12 p) (huni : IsUnimodular (halvingPatternOf true p 12)) : (∃ r < 12, step^[r] p = (768247, 3121313)) ∨ (∃ r < 12, step^[r] p = (1102001, 4297121)))."
+      informal: "Formalized theorem `unimodular_cycles_L12_exact` ({p : ℕ × ℕ} (hcyc : IsCycle 12 p) (huni : IsUnimodular (halvingPatternOf true p 12)) : (∃ r < 12, step^[r] p = (768247, 3121313)) ∨ (∃ r < 12, step^[r] p = (1102001, 4297121))), classifying all unimodular 12-cycles of T_{+1} into two reversal-twin orbits."
     - name: "orbits_disjoint_of_ne_min_or_len"
       informal: "Formalized theorem `orbits_disjoint_of_ne_min_or_len` ({L₁ L₂ : ℕ} {p₁ p₂ : ℕ × ℕ} (h1 : IsPrimitiveCycle L₁ p₁) (hm1 : ∀ j < L₁, p₁.1 ≤ (step^[j] p₁).1) (h2 : IsPrimitiveCycle L₂ p₂) (hm2 : ∀ j < L₂, p₂.1 ≤ (step^[j] p₂).1) (hne : L₁ ≠ L₂ ∨ p₁.1 ≠ p₂.1) : ¬ SameOrbit p₁ p₂)."
     - name: "all_333_loops_verified"
@@ -162,6 +176,8 @@ alignment:
     - name: "headline_L36_cycle"
       informal: "Formalized theorem `headline_L36_cycle` (: IsPrimitiveCycle 36 (1460685166063904419, 2328020849736368435) ∧ halvingPatternOf true (1460685166063904419, 2328020849736368435) 36 = k36 ∧ k36.sum = 59 ∧ IsUnimodular k36 ∧ denomD k36 = 1 ∧ 3 ^ 36 < 2 ^ 59 ∧ (∀ j < 36, 1460685166063904419 ≤ (step^[j] (1460685166063904419, 2328020849736368435)).1))."
     - name: "table1_verified_counts_and_mins"
-      informal: "Formalized theorem `table1_verified_counts_and_mins` (: ([loops12.length, loops14.length, loops16.length, loops18.length, loops20.length, loops22.length, loops24.length, loops26.length, loops28.length, loops30.length, loops32.length, loops34.length, loops36.length] = [2, 6, 30, 52, 46, 172, 4, 3, 2, 1, 10, 4, 1]) ∧ ([loops12.head?.map (·.a), loops14.head?.map (·.a), loops16.head?.map (·.a), loops18.head?.map (·.a), loops20.head?.map (·.a), loops22.head?.map (·.a), loops24.head?.map (·.a), loops26.head?.map (·.a), loops28.head?.map (·.a), loops30.head?.map (·.a), loops32.head?.map (·.a), loops34.head?.map (·.a), loops36.head?.map (·.a)] = [some 768247, some 7051559, some 73102551, some 729551789, some 7177273775, some 62398364703, some 918725920319, some 10991570958047, some 148176299432591, some 2042530046742771, some 8934629109185893, some 57655742904218627, some 1460685166063904419]))."
+      informal: "Formalized theorem `table1_verified_counts_and_mins`: certifies the exact per-length archived witness counts [2, 6, 30, 52, 46, 172, 4, 3, 2, 1, 10, 4, 1] and head-entry least terms loopsL.head?.map (·.a) matching Table 1 across L = 12..36 (paired with `loopsAll333_per_length_bounds`, which proves those head entries are true per-length minima over every archived witness)."
+    - name: "loopsAll333_per_length_bounds"
+      informal: "Formalized theorem `loopsAll333_per_length_bounds`: proves for every even length L = 12, 14, ..., 36 and every archived witness w in loopsL that w.len = L and min_L <= w.a, establishing attained per-length minimality of Table 1's least elements across all 333 archived witnesses."
     - name: "reversal_closure_12_to_22"
       informal: "Formalized theorem `reversal_closure_12_to_22` (: (loops12.length + loops14.length + loops16.length + loops18.length + loops20.length + loops22.length = 308) ∧ (∀ w ∈ loops12, ∃ u ∈ loops12, IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ loops14, ∃ u ∈ loops14, IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ loops16, ∃ u ∈ loops16, IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ loops18, ∃ u ∈ loops18, IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ loops20, ∃ u ∈ loops20, IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ loops22, ∃ u ∈ loops22, IsCyclicShift w.ks.reverse u.ks))."

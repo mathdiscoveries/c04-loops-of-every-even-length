@@ -6,7 +6,7 @@
     }
   ],
   "title": "Even-Length Cycles Through Length 36 and Per-Length Finiteness for a Second-Order Collatz Map",
-  "description": "Lean 4 + Mathlib formalization (c04-loops-of-every-even-length; Solution.lean and the C04EvenLoops/ proof library contain zero sorry, zero native_decide, and only standard axioms propext, Quot.sound, and Classical.choice, while Challenge.lean holds 49 intentional Palomar Comparator statement placeholders). AI-assisted proof and Lean 4 formalization. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/c04-loops-of-every-even-length",
+  "description": "Lean 4 + Mathlib formalization (c04-loops-of-every-even-length; Solution.lean and the C04EvenLoops/ proof library contain zero sorry, zero native_decide, and only standard axioms propext, Quot.sound, and Classical.choice across all 193 audited public theorems and lemmas, while Challenge.lean holds 57 intentional Palomar Comparator statement placeholders). AI-assisted proof and Lean 4 formalization. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/c04-loops-of-every-even-length",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",

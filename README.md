@@ -13,7 +13,7 @@ Lean 4 + Mathlib formalization packaged for the Palomar Registry.
 lake build
 ```
 
-`lake build` compiles the default Lake targets (`Challenge`, `Solution`, and the Lean proof library). Optional audit modules (such as `Verify` or `Sanity`, when present) can be built individually with `lake build <Module>`, and independent `Challenge`/`Solution` equivalence checking runs via the external Palomar comparator against `comparator.json`.
+`lake build` compiles the default Lake targets (`Challenge`, `Solution`, and the Lean proof library `C04EvenLoops`, including `C04EvenLoops.PaperDraft3`). Optional audit modules (`C04EvenLoops.Verify` and `C04EvenLoops.VerifyDraft3`, each auditing all 193 public theorems and lemmas) can be built individually with `lake build <Module>`, and independent `Challenge`/`Solution` equivalence checking runs via the external Palomar comparator against the 57 compared theorems in `comparator.json`.
 
 ## Prior Work and Antecedents
 
@@ -23,4 +23,4 @@ lake build
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review take place in the Palomar submission pipeline after this package is submitted.
 
-Note: Checksums printed in the paper or companion dossier identify the audited source files; `READER_CHECKSUMS.json` maps each modified file to the reader copy supplied here.
+Note: Checksums printed in the paper or companion dossier identify the audited source files as of that document's build. `READER_CHECKSUMS.json` maps each shipped file whose bytes differ from those digests to the copy supplied here: `source_sha256` records reader-copy edits, and `dossier_sha256` records Lean files whose comments changed after the dossier was built while their Lean code stayed identical. Verification receipts are reissued on each recertification, so their digests can differ from the printed ones.

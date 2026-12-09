@@ -191,4 +191,5 @@
 'C04EvenLoops.paper_thm2_finiteness' depends on axioms: [propext, Classical.choice, Quot.sound]
 'C04EvenLoops.paper_prop3_mirror_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
 'C04EvenLoops.paper_prop4_witness_12_and_census_le_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'C04EvenLoops.loopsAll333_per_length_bounds' depends on axioms: [propext, Quot.sound]
 'C04EvenLoops.paper_prop5_census_36' depends on axioms: [propext, Classical.choice, Quot.sound]

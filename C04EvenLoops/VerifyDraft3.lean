@@ -12,8 +12,8 @@ public import C04EvenLoops.PaperDraft3
 
 Prints the Lean 4 kernel axioms used by 100% of public theorems across `C04EvenLoops`
 (`Defs`, `Criterion`, `Finiteness`, `MirrorContrast`, `Witness12AndSmall`,
-`UnimodularCensus12`, `Census36`, `Main`, and `PaperDraft3` — `182` core theorems + `10`
-Draft 3 alignment and sanity theorems = `192` audited declarations). A clean pure-kernel
+`UnimodularCensus12`, `Census36`, `Main`, and `PaperDraft3` — `182` core theorems + `11`
+Draft 3 alignment and sanity theorems = `193` audited public theorems and lemmas). A clean pure-kernel
 audit must show ONLY Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`) —
 never any non-standard or compiler-trust axioms.
 -/
@@ -216,7 +216,7 @@ never any non-standard or compiler-trust axioms.
 #print axioms C04EvenLoops.main_prop4_witness_12_and_census_le_12
 #print axioms C04EvenLoops.main_prop5_all_333_even_cycles_through_36
 
--- PaperDraft3.lean (10 public theorems)
+-- PaperDraft3.lean (11 public theorems)
 #print axioms C04EvenLoops.sanity_oddPart_24
 #print axioms C04EvenLoops.sanity_step_3_5
 #print axioms C04EvenLoops.sanity_lucas_12
@@ -226,4 +226,5 @@ never any non-standard or compiler-trust axioms.
 #print axioms C04EvenLoops.paper_thm2_finiteness
 #print axioms C04EvenLoops.paper_prop3_mirror_contrast
 #print axioms C04EvenLoops.paper_prop4_witness_12_and_census_le_12
+#print axioms C04EvenLoops.loopsAll333_per_length_bounds
 #print axioms C04EvenLoops.paper_prop5_census_36

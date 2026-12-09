@@ -14,3 +14,4 @@ public import C04EvenLoops.UnimodularCensus12
 public import C04EvenLoops.Census36Data
 public import C04EvenLoops.Census36
 public import C04EvenLoops.Main
+public import C04EvenLoops.PaperDraft3

@@ -5,7 +5,15 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import C04EvenLoops
+public import C04EvenLoops.Defs
+public import C04EvenLoops.Criterion
+public import C04EvenLoops.Finiteness
+public import C04EvenLoops.MirrorContrast
+public import C04EvenLoops.Witness12AndSmall
+public import C04EvenLoops.UnimodularCensus12
+public import C04EvenLoops.Census36Data
+public import C04EvenLoops.Census36
+public import C04EvenLoops.Main
 
 import Mathlib.Tactic
 
@@ -13,8 +21,8 @@ import Mathlib.Tactic
 # Draft 3 Headline Theorem Bundles for `C04EvenLoops`
 
 Pure-kernel, 100% additive 1-to-1 theorem bundles aligning Draft 3 Theorems 1--2 and
-Propositions 3--5 with the `C04EvenLoops` library (`182` core public theorems + `10`
-Draft 3 alignment and sanity theorems = `192` audited pure-kernel declarations, `0 sorry`,
+Propositions 3--5 with the `C04EvenLoops` library (`182` core public theorems + `11`
+Draft 3 alignment and sanity theorems = `193` audited public theorems and lemmas, `0 sorry`,
 `0 native_decide`, standard 3 axioms only). All upstream library modules (`Defs`, `Criterion`,
 `Finiteness`, `MirrorContrast`, `Witness12AndSmall`, `UnimodularCensus12`, `Census36Data`,
 `Census36`, `Main`) remain untouched.
@@ -220,7 +228,9 @@ private theorem checkLenAndMin_append {L minA : ℕ} {l₁ l₂ : List LoopWitne
   · exact h₁ w h
   · exact h₂ w h
 
-private theorem loopsAll333_per_length_bounds :
+/-- Every archived witness in `loops12..loops36` has exact length `L` and least element `w.a ≥ min_L`
+matching the Table 1 per-length minimum elements across all 333 verified cycles. -/
+theorem loopsAll333_per_length_bounds :
     (∀ w ∈ loops12, w.len = 12 ∧ 768247 ≤ w.a) ∧
     (∀ w ∈ loops14, w.len = 14 ∧ 7051559 ≤ w.a) ∧
     (∀ w ∈ loops16, w.len = 16 ∧ 73102551 ≤ w.a) ∧

@@ -1,223 +1,3358 @@
 {
   "status": "PASS",
-  "target": "C04EvenLoops",
   "verify_file": "C04EvenLoops/VerifyDraft3.lean",
-  "source_files": 12,
-  "declarations_verified": 192,
-  "allow_native_decide": false,
-  "axioms_stdout_sha256": "affadf6114f488f88961ab053de7fc3053497d38c3165fbe0d7f7159287e84df",
-  "axioms_out_sha256": "affadf6114f488f88961ab053de7fc3053497d38c3165fbe0d7f7159287e84df",
-  "verified_count": 192,
-  "sorry_count": 0,
-  "native_decide_count": 0,
-  "verified_declarations": [
-    "C04EvenLoops.all_333_loops_pairwise_disjoint",
-    "C04EvenLoops.all_333_loops_verified",
-    "C04EvenLoops.backwardStepZ_eq_affine",
-    "C04EvenLoops.backwardWalkZ_eq_affine",
-    "C04EvenLoops.backwardWalkZ_odd",
-    "C04EvenLoops.card_indepSetsCycle_eq_lucas",
-    "C04EvenLoops.card_indepSetsPath",
-    "C04EvenLoops.carry_lemma_int",
-    "C04EvenLoops.carry_lemma_nat",
-    "C04EvenLoops.checkCycleWithMinBool_sound",
-    "C04EvenLoops.checkLastUnimodular_sound",
-    "C04EvenLoops.checkLexChunks_sound",
-    "C04EvenLoops.checkLoopWitness_sound",
-    "C04EvenLoops.checkRev22Chunk_sound",
-    "C04EvenLoops.checkRevPartnersAux_sound",
-    "C04EvenLoops.checkStepsMinAux_sound",
-    "C04EvenLoops.check_loopsAll333_bool",
-    "C04EvenLoops.chunksAll333_flatten",
-    "C04EvenLoops.combinatorial_implies_even_loops",
-    "C04EvenLoops.cycle_fixed_point_forwardWalkQ",
-    "C04EvenLoops.cycle_len_one_neg",
-    "C04EvenLoops.cycle_len_one_pos",
-    "C04EvenLoops.cycle_unique_of_denomD_ne_zero",
-    "C04EvenLoops.denomDNat_eq",
-    "C04EvenLoops.denomD_mirror_five",
-    "C04EvenLoops.denomD_mod_two_pow",
-    "C04EvenLoops.denomD_reverse",
-    "C04EvenLoops.denomD_rotate",
-    "C04EvenLoops.det_matN",
-    "C04EvenLoops.det_matP",
-    "C04EvenLoops.det_matQ",
-    "C04EvenLoops.det_matQQ",
-    "C04EvenLoops.det_one_sub_matMProd_of_unimodular",
-    "C04EvenLoops.det_one_sub_matP",
-    "C04EvenLoops.dfsCheck_sound",
-    "C04EvenLoops.eleven_dvd_two_pow_add_seven",
-    "C04EvenLoops.eleven_mul_mirrorParam",
-    "C04EvenLoops.even_loops_implies_infinite_cycles",
-    "C04EvenLoops.exists_primitive_unimodular_cycle_even_12_to_36",
-    "C04EvenLoops.exists_rotate_last_max",
-    "C04EvenLoops.finite_cycles_of_length",
-    "C04EvenLoops.finite_primitive_cycles_of_length",
-    "C04EvenLoops.forwardStepQ_apply",
-    "C04EvenLoops.forwardStepQ_backwardStepZ",
-    "C04EvenLoops.forwardWalkQ_backwardWalkZ",
-    "C04EvenLoops.forwardWalkQ_eq_affine",
-    "C04EvenLoops.forwardWalk_matches_stepOf",
-    "C04EvenLoops.halvingPatternOf_getElem",
-    "C04EvenLoops.halvingPatternOf_length",
-    "C04EvenLoops.halvingPatternOf_valid",
-    "C04EvenLoops.headline_L36_cycle",
-    "C04EvenLoops.indepSetSum_mono",
-    "C04EvenLoops.indepSetSum_reverse",
-    "C04EvenLoops.indepSet_12_exact",
-    "C04EvenLoops.isLexSorted_append",
-    "C04EvenLoops.isLexSorted_pairwise",
-    "C04EvenLoops.isOddPair_stepOf",
-    "C04EvenLoops.isOddPair_stepOf_iterate",
-    "C04EvenLoops.isPrimitiveBool_iff",
-    "C04EvenLoops.isPrimitiveCycle_of_primitive_pattern",
-    "C04EvenLoops.isUnimodularBool_iff",
-    "C04EvenLoops.isUnimodular_iff_denomD",
-    "C04EvenLoops.isUnimodular_reverse",
-    "C04EvenLoops.isUnimodular_rotate",
-    "C04EvenLoops.k12_exponent_mutations_break_D1",
-    "C04EvenLoops.k12_neighbor_perturbations_collapse",
-    "C04EvenLoops.length2_rational_examples",
-    "C04EvenLoops.length2_small_patterns_classification",
-    "C04EvenLoops.length_le_sum_of_valid",
-    "C04EvenLoops.lexLtBool_iff",
-    "C04EvenLoops.loops22_length",
-    "C04EvenLoops.loopsAll333_length",
-    "C04EvenLoops.lucas_eq_fib_add",
-    "C04EvenLoops.main_four_small_loops",
-    "C04EvenLoops.main_prop3_mirror_five_cycles",
-    "C04EvenLoops.main_prop4_witness_12_and_census_le_12",
-    "C04EvenLoops.main_prop5_all_333_even_cycles_through_36",
-    "C04EvenLoops.main_thm1_trace_formula",
-    "C04EvenLoops.main_thm1_unimodular_criterion",
-    "C04EvenLoops.main_thm2_per_length_finiteness",
-    "C04EvenLoops.main_thm2_sign_law_and_jensen",
-    "C04EvenLoops.main_thm2_unimodular_sum_cap",
-    "C04EvenLoops.matListProd_ofFn_apply",
-    "C04EvenLoops.matListProd_ofFn_trace",
-    "C04EvenLoops.matMProd_mul_matP",
-    "C04EvenLoops.matM_mul_matP_single",
-    "C04EvenLoops.matMulNat_toMatrix",
-    "C04EvenLoops.matMulNkNat_toMatrix",
-    "C04EvenLoops.matN_four_swap",
-    "C04EvenLoops.matP_cons",
-    "C04EvenLoops.matP_nil",
-    "C04EvenLoops.matP_pos",
-    "C04EvenLoops.matPowN1_eq_matProdNat",
-    "C04EvenLoops.matProdNatAux_toMatrix",
-    "C04EvenLoops.matProdNat_append",
-    "C04EvenLoops.matProdNat_concat",
-    "C04EvenLoops.matProdNat_toMatrix",
-    "C04EvenLoops.matQQ_eq_map_int",
-    "C04EvenLoops.matQQ_nonneg",
-    "C04EvenLoops.matQQ_pos",
-    "C04EvenLoops.matQ_append",
-    "C04EvenLoops.matQ_concat",
-    "C04EvenLoops.matQ_cons",
-    "C04EvenLoops.matQ_eq_matListProd",
-    "C04EvenLoops.matQ_mirror_five",
-    "C04EvenLoops.matQ_nil",
-    "C04EvenLoops.matQ_singleton",
-    "C04EvenLoops.mem_loops22_of_getLoops22Chunk",
-    "C04EvenLoops.mirrorParam_ge_five",
-    "C04EvenLoops.mirrorParam_mod_eight",
-    "C04EvenLoops.mirror_five_cycle",
-    "C04EvenLoops.mirror_infinite_five_cycles",
-    "C04EvenLoops.no_unimodular_L10",
-    "C04EvenLoops.no_unimodular_L2",
-    "C04EvenLoops.no_unimodular_L4",
-    "C04EvenLoops.no_unimodular_L6",
-    "C04EvenLoops.no_unimodular_L8",
-    "C04EvenLoops.no_unimodular_even_le_10",
-    "C04EvenLoops.oddPartFuel_sound",
-    "C04EvenLoops.oddPart_mod_two",
-    "C04EvenLoops.oddPart_pos",
-    "C04EvenLoops.one_sub_matP_mul_cayley_inv",
-    "C04EvenLoops.orbits_disjoint_of_ne_min_or_len",
-    "C04EvenLoops.paper_prop3_mirror_contrast",
-    "C04EvenLoops.paper_prop4_witness_12_and_census_le_12",
-    "C04EvenLoops.paper_prop5_census_36",
-    "C04EvenLoops.paper_thm1_criterion",
-    "C04EvenLoops.paper_thm2_finiteness",
-    "C04EvenLoops.pow2Safe_eq",
-    "C04EvenLoops.prevFin_succFin",
-    "C04EvenLoops.reversal_closure_12_to_22",
-    "C04EvenLoops.reversal_twin_12_cycle",
-    "C04EvenLoops.sanity_denomD_k12",
-    "C04EvenLoops.sanity_lucas_12",
-    "C04EvenLoops.sanity_oddPart_24",
-    "C04EvenLoops.sanity_step_3_5",
-    "C04EvenLoops.sign_law",
-    "C04EvenLoops.sign_law_neg",
-    "C04EvenLoops.sign_law_pos",
-    "C04EvenLoops.small_loop_1",
-    "C04EvenLoops.small_loop_2",
-    "C04EvenLoops.small_loop_29",
-    "C04EvenLoops.small_loop_54",
-    "C04EvenLoops.smallest_12_cycle",
-    "C04EvenLoops.smallest_12_cycle_linear_closure",
-    "C04EvenLoops.smallest_12_cycle_table",
-    "C04EvenLoops.stepExpOf_pos",
-    "C04EvenLoops.stepNumOf_cast_int",
-    "C04EvenLoops.stepNumOf_pos_and_even",
-    "C04EvenLoops.stepOf_and_exp_of_eq",
-    "C04EvenLoops.stepOf_eq_pair",
-    "C04EvenLoops.stepOf_iterate_eq_forwardWalkQ",
-    "C04EvenLoops.step_iterate_mod_of_cycle",
-    "C04EvenLoops.succFin_injective",
-    "C04EvenLoops.succFin_prevFin",
-    "C04EvenLoops.table1_verified_counts_and_mins",
-    "C04EvenLoops.traceNat_eq",
-    "C04EvenLoops.trace_matP",
-    "C04EvenLoops.trace_matQQ",
-    "C04EvenLoops.trace_matQ_eq_indepSetSum",
-    "C04EvenLoops.trace_matQ_mirror_five",
-    "C04EvenLoops.trace_matQ_reverse",
-    "C04EvenLoops.trace_matQ_rotate",
-    "C04EvenLoops.transVecQ_nonneg",
-    "C04EvenLoops.transVecQ_pos",
-    "C04EvenLoops.two_mul_card_le_of_isIndepSetCycle",
-    "C04EvenLoops.two_pow_div_indepSetSum",
-    "C04EvenLoops.two_pow_div_trace_matQ",
-    "C04EvenLoops.two_pow_stepExpOf_mul_next",
-    "C04EvenLoops.two_pow_sum_gt_three_pow",
-    "C04EvenLoops.two_pow_v2_dvd",
-    "C04EvenLoops.two_pow_v2_mul_oddPart",
-    "C04EvenLoops.unimodular_L12_classification",
-    "C04EvenLoops.unimodular_classification_of_dfs",
-    "C04EvenLoops.unimodular_criterion",
-    "C04EvenLoops.unimodular_criterion_even",
-    "C04EvenLoops.unimodular_criterion_odd",
-    "C04EvenLoops.unimodular_cycles_L12_exact",
-    "C04EvenLoops.unimodular_odd_neg_rat_fixed_point",
-    "C04EvenLoops.unimodular_odd_no_pos_cycle",
-    "C04EvenLoops.unimodular_sum_le",
-    "C04EvenLoops.unimodular_trace_lower_bound",
-    "C04EvenLoops.v2Fuel_two_pow",
-    "C04EvenLoops.v2_and_oddPart_eq_of_mul_odd",
-    "C04EvenLoops.v2_of_odd",
-    "C04EvenLoops.v2_pos_of_even",
-    "C04EvenLoops.v2_two_mul",
-    "C04EvenLoops.v2_two_pow_mul",
-    "C04EvenLoops.v2_zero",
-    "C04EvenLoops.walkFast_sound",
-    "C04EvenLoops.witnessLexLt_trans",
-    "C04EvenLoops.worked_example_3_5"
+  "declarations_verified": 193,
+  "axioms_stdout_sha256": "14f36b976edac5eb8c74ce98f04afd6a1120dde3b76e3624859df3baaf6ef833",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "C04EvenLoops.IsIndepSetCycle",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "C04EvenLoops.IsOddPair",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 126,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.denomD",
+      "snippet": "(2 : ℤ) ^ ks.sum - (matQ ks).trace + (-1 : ℤ) ^ ks.length",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 538,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.denomD_mod_two_pow",
+      "snippet": "(2 : ℤ) ^ ((ks.length + 1) / 2) ∣ denomD ks - (-1 : ℤ) ^ ks.length",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 538,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.denomD_mod_two_pow",
+      "snippet": "(2 : ℤ) ^ ((ks.length + 1) / 2) ∣ denomD ks - (-1 : ℤ) ^ ks.length",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "C04EvenLoops.eleven_dvd_two_pow_add_seven",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "C04EvenLoops.eleven_mul_mirrorParam",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 117,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.forwardStepQ",
+      "snippet": "((2 : ℚ) ^ k)⁻¹ • (matNQ k).mulVec v + (c / (2 : ℚ) ^ k) • ![0, 1]",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Rat",
+        "Inv.inv",
+        "Inv.inv at Rat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 223,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.indepHistTree",
+      "snippet": "let e := L - 2 * card + sumK",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 160,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.indepSetSum",
+      "snippet": "∑ I ∈ indepSetsCycle L, 2 ^ (L - 2 * I.card + ∑ j ∈ I, k j)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "C04EvenLoops.instDecidableIsIndepSetCycle",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "C04EvenLoops.main_prop3_mirror_five_cycles",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 491,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.main_prop3_mirror_five_cycles",
+      "snippet": "IsPrimitiveMirrorCycle 5 (2 * mirrorParam K - 1, 1) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 468,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.main_thm1_trace_formula",
+      "snippet": "2 ^ ((L + 1) / 2) ∣ indepSetSum L k",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 486,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.main_thm2_unimodular_sum_cap",
+      "snippet": "ks.sum ≤ ks.length + lucas ks.length - 1",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 181,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.mirrorParam",
+      "snippet": "(2 ^ (K + 1) + 7) / 11",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 62,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.mirrorStep",
+      "snippet": "(p.2, oddPart (2 * p.2 + p.1 - 1))",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 607,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.mirror_five_cycle",
+      "snippet": "mirrorStep^[3] p0 = (x, (3 * x - 1) / 2) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "C04EvenLoops.mirror_five_cycle",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 600,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.mirror_five_cycle",
+      "snippet": "let p0 : ℕ × ℕ := (2 * x - 1, 1)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 50,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.oddPart",
+      "snippet": "m / 2 ^ v2 m",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 804,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.paper_prop3_mirror_contrast",
+      "snippet": "mirrorStep^[3] p0 = (x, (3 * x - 1) / 2) ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "C04EvenLoops.paper_prop3_mirror_contrast",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 795,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.paper_prop3_mirror_contrast",
+      "snippet": "let p0 : ℕ × ℕ := (2 * x - 1, 1)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 820,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.paper_prop4_witness_12_and_census_le_12",
+      "snippet": "(2 + lucas 2 - 1 = 4 ∧ 4 + lucas 4 - 1 = 10 ∧ 6 + lucas 6 - 1 = 23 ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 766,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.paper_thm1_criterion",
+      "snippet": "2 ^ ((L + 1) / 2) ∣ indepSetSum L k ∧",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 770,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.paper_thm1_criterion",
+      "snippet": "(2 : ℤ) ^ ((ks.length + 1) / 2) ∣ denomD ks - (-1 : ℤ) ^ ks.length ∧",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 790,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.paper_thm2_finiteness",
+      "snippet": "ks.sum ≤ ks.length + lucas ks.length - 1)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 70,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.stepNumOf",
+      "snippet": "if pos then 2 * p.2 + p.1 + 1 else 2 * p.2 + p.1 - 1",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 529,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.two_pow_div_indepSetSum",
+      "snippet": "2 ^ ((L + 1) / 2) ∣ indepSetSum L k",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 535,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.two_pow_div_trace_matQ",
+      "snippet": "(2 : ℤ) ^ ((ks.length + 1) / 2) ∣ (matQ ks).trace",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 585,
+      "kind": "nat_truncating_sub",
+      "declaration": "C04EvenLoops.unimodular_sum_le",
+      "snippet": "ks.sum ≤ ks.length + lucas ks.length - 1",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 43,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.v2",
+      "snippet": "else if m % 2 = 0 then 1 + v2 (m / 2)",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "C04EvenLoops.v2",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "division_operator",
+      "declaration": "C04EvenLoops.v2.eq_def",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "C04EvenLoops.v2.eq_def",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    }
   ],
-  "inputs_sha256": {
-    "C04EvenLoops.lean": "17a839264511b73cc770b0d1266d49ca0588677490e92466e3256ea53e9ae0db",
-    "C04EvenLoops/Defs.lean": "0eaca99357d1ec26fb8f2d946187e55a65e16aa03b9ca6c7f3a8f23b6c5adc14",
-    "C04EvenLoops/Criterion.lean": "04b785aea9d03e8d423870b1bb84339d6fccda8a3f7932147a34605b160719a7",
-    "C04EvenLoops/Finiteness.lean": "b310c9ba60f79f1377069ce07138ff49208e486292594ba3a10e8d34cd463b08",
-    "C04EvenLoops/MirrorContrast.lean": "d910f9593e32d8cd5bbac6ea7acbf721075a02f20abdeba0e658445d2c87cad7",
-    "C04EvenLoops/Witness12AndSmall.lean": "974b13598fc43500144d69811ab76f6f10e2f5edcb09d91646f0a38fedcf2721",
-    "C04EvenLoops/UnimodularCensus12.lean": "8ba2218455438bf16c0802295f0fe020e1d53927f2af8b530231a914896c3d22",
-    "C04EvenLoops/Census36Data.lean": "4e39a44760221873afded4b06aa8b2bc319562b651d2048f8612b4c634be8a09",
+  "fidelity": null,
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "C04EvenLoops.witnessLexLt_trans": "∀ {w₁ w₂ w₃ : C04EvenLoops.LoopWitness},   C04EvenLoops.witnessLexLt w₁ w₂ → C04EvenLoops.witnessLexLt w₂ w₃ → C04EvenLoops.witnessLexLt w₁ w₃",
+      "C04EvenLoops.sanity_lucas_12": "Eq (C04EvenLoops.lucas 12) 322",
+      "C04EvenLoops.v2_zero": "Eq (C04EvenLoops.v2 0) 0",
+      "C04EvenLoops.v2_of_odd": "∀ {m : Nat}, Eq (instHMod.hMod m 2) 1 → Eq (C04EvenLoops.v2 m) 0",
+      "C04EvenLoops.v2_two_mul": "∀ {m : Nat}, Ne m 0 → Eq (C04EvenLoops.v2 (instHMul.hMul 2 m)) (instHAdd.hAdd 1 (C04EvenLoops.v2 m))",
+      "C04EvenLoops.v2_two_pow_mul": "∀ {k q : Nat}, Eq (instHMod.hMod q 2) 1 → Eq (C04EvenLoops.v2 (instHMul.hMul (instHPow.hPow 2 k) q)) k",
+      "C04EvenLoops.two_pow_v2_dvd": "∀ (m : Nat), Nat.instDvd.dvd (instHPow.hPow 2 (C04EvenLoops.v2 m)) m",
+      "C04EvenLoops.two_pow_v2_mul_oddPart": "∀ (m : Nat), Eq (instHMul.hMul (instHPow.hPow 2 (C04EvenLoops.v2 m)) (C04EvenLoops.oddPart m)) m",
+      "C04EvenLoops.oddPart_mod_two": "∀ {m : Nat}, Ne m 0 → Eq (instHMod.hMod (C04EvenLoops.oddPart m) 2) 1",
+      "C04EvenLoops.oddPart_pos": "∀ {m : Nat}, Ne m 0 → instLTNat.lt 0 (C04EvenLoops.oddPart m)",
+      "C04EvenLoops.v2_and_oddPart_eq_of_mul_odd": "∀ {m k q : Nat},   Eq m (instHMul.hMul (instHPow.hPow 2 k) q) →     Eq (instHMod.hMod q 2) 1 → And (Eq (C04EvenLoops.v2 m) k) (Eq (C04EvenLoops.oddPart m) q)",
+      "C04EvenLoops.v2_pos_of_even": "∀ {m : Nat}, Ne m 0 → Eq (instHMod.hMod m 2) 0 → instLENat.le 1 (C04EvenLoops.v2 m)",
+      "C04EvenLoops.stepNumOf_pos_and_even": "∀ (pos : Bool) {p : Prod Nat Nat},   C04EvenLoops.IsOddPair p →     And (instLENat.le 2 (C04EvenLoops.stepNumOf pos p)) (Eq (instHMod.hMod (C04EvenLoops.stepNumOf pos p) 2) 0)",
+      "C04EvenLoops.stepNumOf_cast_int": "∀ (pos : Bool) {p : Prod Nat Nat},   C04EvenLoops.IsOddPair p →     Eq (C04EvenLoops.stepNumOf pos p).cast       (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 p.snd.cast) p.fst.cast) (C04EvenLoops.signInt pos))",
+      "C04EvenLoops.stepExpOf_pos": "∀ (pos : Bool) {p : Prod Nat Nat}, C04EvenLoops.IsOddPair p → instLENat.le 1 (C04EvenLoops.stepExpOf pos p)",
+      "C04EvenLoops.isOddPair_stepOf": "∀ (pos : Bool) {p : Prod Nat Nat}, C04EvenLoops.IsOddPair p → C04EvenLoops.IsOddPair (C04EvenLoops.stepOf pos p)",
+      "C04EvenLoops.isOddPair_stepOf_iterate": "∀ (pos : Bool) {p : Prod Nat Nat},   C04EvenLoops.IsOddPair p → ∀ (n : Nat), C04EvenLoops.IsOddPair (Nat.iterate (C04EvenLoops.stepOf pos) n p)",
+      "C04EvenLoops.stepOf_eq_pair": "∀ (pos : Bool) (p : Prod Nat Nat),   Eq (C04EvenLoops.stepOf pos p) { fst := p.snd, snd := C04EvenLoops.oddPart (C04EvenLoops.stepNumOf pos p) }",
+      "C04EvenLoops.two_pow_stepExpOf_mul_next": "∀ (pos : Bool) (p : Prod Nat Nat),   Eq (instHMul.hMul (instHPow.hPow 2 (C04EvenLoops.stepExpOf pos p)) (C04EvenLoops.stepOf pos p).snd)     (C04EvenLoops.stepNumOf pos p)",
+      "C04EvenLoops.stepOf_and_exp_of_eq": "∀ (pos : Bool) {p : Prod Nat Nat} {k q : Nat},   Eq (C04EvenLoops.stepNumOf pos p) (instHMul.hMul (instHPow.hPow 2 k) q) →     Eq (instHMod.hMod q 2) 1 →       And (Eq (C04EvenLoops.stepExpOf pos p) k) (Eq (C04EvenLoops.stepOf pos p) { fst := p.snd, snd := q })",
+      "C04EvenLoops.halvingPatternOf_length": "∀ (pos : Bool) (p : Prod Nat Nat) (L : Nat), Eq (C04EvenLoops.halvingPatternOf pos p L).length L",
+      "C04EvenLoops.halvingPatternOf_getElem": "∀ (pos : Bool) (p : Prod Nat Nat) (L j : Nat) (hj : instLTNat.lt j L),   Eq (List.instGetElemNatLtLength.getElem (C04EvenLoops.halvingPatternOf pos p L) j ⋯)     (C04EvenLoops.stepExpOf pos (Nat.iterate (C04EvenLoops.stepOf pos) j p))",
+      "C04EvenLoops.matQ_nil": "Eq (C04EvenLoops.matQ List.nil) 1",
+      "C04EvenLoops.matQ_cons": "∀ (k : Nat) (ks : List Nat),   Eq (C04EvenLoops.matQ (List.cons k ks))     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (C04EvenLoops.matQ ks) (C04EvenLoops.matN k))",
+      "C04EvenLoops.matQ_append": "∀ (ks₁ ks₂ : List Nat),   Eq (C04EvenLoops.matQ (instHAppendOfAppend.hAppend ks₁ ks₂))     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (C04EvenLoops.matQ ks₂) (C04EvenLoops.matQ ks₁))",
+      "C04EvenLoops.matQ_singleton": "∀ (k : Nat), Eq (C04EvenLoops.matQ (List.cons k List.nil)) (C04EvenLoops.matN k)",
+      "C04EvenLoops.matQ_concat": "∀ (ks : List Nat) (k : Nat),   Eq (C04EvenLoops.matQ (instHAppendOfAppend.hAppend ks (List.cons k List.nil)))     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (C04EvenLoops.matN k) (C04EvenLoops.matQ ks))",
+      "C04EvenLoops.det_matN": "∀ (k : Nat), Eq (C04EvenLoops.matN k).det (Int.instNegInt.neg (instHPow.hPow 2 k))",
+      "C04EvenLoops.det_matQ": "∀ (ks : List Nat), Eq (C04EvenLoops.matQ ks).det (instHMul.hMul (instHPow.hPow (-1) ks.length) (instHPow.hPow 2 ks.sum))",
+      "C04EvenLoops.isUnimodular_iff_denomD": "∀ (ks : List Nat), Iff (C04EvenLoops.IsUnimodular ks) (Eq (C04EvenLoops.denomD ks) (instHPow.hPow (-1) ks.length))",
+      "C04EvenLoops.halvingPatternOf_valid": "∀ (pos : Bool) {p : Prod Nat Nat},   C04EvenLoops.IsOddPair p → ∀ (L : Nat), C04EvenLoops.IsValidPattern (C04EvenLoops.halvingPatternOf pos p L)",
+      "C04EvenLoops.lucas_eq_fib_add": "∀ (n : Nat),   instLENat.le 1 n →     Eq (C04EvenLoops.lucas n) (instHAdd.hAdd (Nat.fib (instHAdd.hAdd n 1)) (Nat.fib (instHSub.hSub n 1)))",
+      "C04EvenLoops.two_mul_card_le_of_isIndepSetCycle": "∀ {L : Nat},   instLENat.le 2 L → ∀ {I : Finset (Fin L)}, C04EvenLoops.IsIndepSetCycle L I → instLENat.le (instHMul.hMul 2 I.card) L",
+      "C04EvenLoops.matQ_eq_matListProd": "∀ (ks : List Nat), Eq (C04EvenLoops.matQ ks) (C04EvenLoops.matListProd (List.map C04EvenLoops.matN ks))",
+      "C04EvenLoops.matListProd_ofFn_apply": "∀ {n : Nat} (A : Fin n → Matrix (Fin 2) (Fin 2) Int) (r c : Fin 2),   Eq (C04EvenLoops.matListProd (List.ofFn A) r c)     ((Finset.filter (fun s => And (Eq (s 0) c) (Eq (s (Fin.last n)) r)) Finset.univ).sum fun s =>       Finset.univ.prod fun j => A j (s j.succ) (s j.castSucc))",
+      "C04EvenLoops.succFin_prevFin": "∀ {L : Nat} (hL : instLENat.le 2 L) (i : Fin L), Eq (C04EvenLoops.succFin hL (C04EvenLoops.prevFin hL i)) i",
+      "C04EvenLoops.prevFin_succFin": "∀ {L : Nat} (hL : instLENat.le 2 L) (i : Fin L), Eq (C04EvenLoops.prevFin hL (C04EvenLoops.succFin hL i)) i",
+      "C04EvenLoops.succFin_injective": "∀ {L : Nat} (hL : instLENat.le 2 L), Function.Injective (C04EvenLoops.succFin hL)",
+      "C04EvenLoops.matListProd_ofFn_trace": "∀ {L : Nat} (hL : instLENat.le 2 L) (A : Fin L → Matrix (Fin 2) (Fin 2) Int),   Eq (C04EvenLoops.matListProd (List.ofFn A)).trace     (Finset.univ.sum fun t => Finset.univ.prod fun j => A j (t j) (t (C04EvenLoops.prevFin hL j)))",
+      "C04EvenLoops.trace_matQ_eq_indepSetSum": "∀ {L : Nat},   instLENat.le 2 L → ∀ (k : Fin L → Nat), Eq (C04EvenLoops.matQ (List.ofFn k)).trace (C04EvenLoops.indepSetSum L k).cast",
+      "C04EvenLoops.two_pow_div_indepSetSum": "∀ {L : Nat},   instLENat.le 2 L →     ∀ {k : Fin L → Nat},       (∀ (j : Fin L), instLENat.le 1 (k j)) →         Nat.instDvd.dvd (instHPow.hPow 2 (instHDiv.hDiv (instHAdd.hAdd L 1) 2)) (C04EvenLoops.indepSetSum L k)",
+      "C04EvenLoops.two_pow_div_trace_matQ": "∀ {ks : List Nat},   instLENat.le 2 ks.length →     C04EvenLoops.IsValidPattern ks →       Int.instDvd.dvd (instHPow.hPow 2 (instHDiv.hDiv (instHAdd.hAdd ks.length 1) 2)) (C04EvenLoops.matQ ks).trace",
+      "C04EvenLoops.length_le_sum_of_valid": "∀ {ks : List Nat}, C04EvenLoops.IsValidPattern ks → instLENat.le ks.length ks.sum",
+      "C04EvenLoops.denomD_mod_two_pow": "∀ {ks : List Nat},   instLENat.le 2 ks.length →     C04EvenLoops.IsValidPattern ks →       Int.instDvd.dvd (instHPow.hPow 2 (instHDiv.hDiv (instHAdd.hAdd ks.length 1) 2))         (instHSub.hSub (C04EvenLoops.denomD ks) (instHPow.hPow (-1) ks.length))",
+      "C04EvenLoops.trace_matQ_rotate": "∀ (ks : List Nat) (r : Nat), Eq (C04EvenLoops.matQ (ks.rotate r)).trace (C04EvenLoops.matQ ks).trace",
+      "C04EvenLoops.denomD_rotate": "∀ (ks : List Nat) (r : Nat), Eq (C04EvenLoops.denomD (ks.rotate r)) (C04EvenLoops.denomD ks)",
+      "C04EvenLoops.isUnimodular_rotate": "∀ (ks : List Nat) (r : Nat), Iff (C04EvenLoops.IsUnimodular (ks.rotate r)) (C04EvenLoops.IsUnimodular ks)",
+      "C04EvenLoops.indepSetSum_reverse": "∀ {L : Nat},   instLENat.le 2 L →     ∀ (k : Fin L → Nat), Eq (C04EvenLoops.indepSetSum L fun j => k j.rev) (C04EvenLoops.indepSetSum L k)",
+      "C04EvenLoops.trace_matQ_reverse": "∀ (ks : List Nat), Eq (C04EvenLoops.matQ ks.reverse).trace (C04EvenLoops.matQ ks).trace",
+      "C04EvenLoops.denomD_reverse": "∀ (ks : List Nat), Eq (C04EvenLoops.denomD ks.reverse) (C04EvenLoops.denomD ks)",
+      "C04EvenLoops.isUnimodular_reverse": "∀ (ks : List Nat), Iff (C04EvenLoops.IsUnimodular ks.reverse) (C04EvenLoops.IsUnimodular ks)",
+      "C04EvenLoops.matN_four_swap": "∀ {j k : Nat},   instLENat.le 2 k →     Eq       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul         (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul           (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (C04EvenLoops.matN k) (C04EvenLoops.matN 3))           (C04EvenLoops.matN 1))         (C04EvenLoops.matN j))       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul         (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul           (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (C04EvenLoops.matN (instHSub.hSub k 1))             (C04EvenLoops.matN 1))           (C04EvenLoops.matN 3))         (C04EvenLoops.matN (instHAdd.hAdd j 1)))",
+      "C04EvenLoops.card_indepSetsPath": "∀ (m : Nat), Eq (C04EvenLoops.indepSetsPath m).card (Nat.fib (instHAdd.hAdd m 2))",
+      "C04EvenLoops.card_indepSetsCycle_eq_lucas": "∀ {L : Nat}, instLENat.le 2 L → Eq (C04EvenLoops.indepSetsCycle L).card (C04EvenLoops.lucas L)",
+      "C04EvenLoops.matQQ_eq_map_int": "∀ (ks : List Nat), Eq (C04EvenLoops.matQQ ks) ((C04EvenLoops.matQ ks).map Int.cast)",
+      "C04EvenLoops.trace_matQQ": "∀ (ks : List Nat), Eq (C04EvenLoops.matQQ ks).trace (C04EvenLoops.matQ ks).trace.cast",
+      "C04EvenLoops.det_matQQ": "∀ (ks : List Nat),   Eq (C04EvenLoops.matQQ ks).det (instHMul.hMul (instHPow.hPow (-1) ks.length) (instHPow.hPow 2 ks.sum))",
+      "C04EvenLoops.matP_nil": "Eq (C04EvenLoops.matP List.nil) 1",
+      "C04EvenLoops.matP_cons": "∀ (k : Nat) (ks : List Nat),   Eq (C04EvenLoops.matP (List.cons k ks))     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (C04EvenLoops.matP ks)       (instHSMul.hSMul (Rat.instInv.inv (instHPow.hPow 2 k)) (C04EvenLoops.matNQ k)))",
+      "C04EvenLoops.trace_matP": "∀ (ks : List Nat),   Eq (C04EvenLoops.matP ks).trace (instHDiv.hDiv (C04EvenLoops.matQ ks).trace.cast (instHPow.hPow 2 ks.sum))",
+      "C04EvenLoops.det_matP": "∀ (ks : List Nat), Eq (C04EvenLoops.matP ks).det (instHDiv.hDiv (instHPow.hPow (-1) ks.length) (instHPow.hPow 2 ks.sum))",
+      "C04EvenLoops.det_one_sub_matP": "∀ (ks : List Nat),   Eq (instHSub.hSub 1 (C04EvenLoops.matP ks)).det (instHDiv.hDiv (C04EvenLoops.denomD ks).cast (instHPow.hPow 2 ks.sum))",
+      "C04EvenLoops.forwardStepQ_apply": "∀ (k : Nat) (c : Rat) (v : Fin 2 → Rat),   Eq (C04EvenLoops.forwardStepQ k c v)     (Matrix.vecCons (v 1)       (Matrix.vecCons         (instHDiv.hDiv (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 2 (v 1)) (v 0)) c) (instHPow.hPow 2 k))         Matrix.vecEmpty))",
+      "C04EvenLoops.forwardWalkQ_eq_affine": "∀ (ks : List Nat) (c : Rat) (v : Fin 2 → Rat),   Eq (C04EvenLoops.forwardWalkQ ks c v)     (instHAdd.hAdd ((C04EvenLoops.matP ks).mulVec v) (instHSMul.hSMul c (C04EvenLoops.transVecQ ks)))",
+      "C04EvenLoops.matQQ_nonneg": "∀ (ks : List Nat) (i j : Fin 2), Rat.instLE.le 0 (C04EvenLoops.matQQ ks i j)",
+      "C04EvenLoops.matQQ_pos": "∀ {ks : List Nat}, instLENat.le 2 ks.length → ∀ (i j : Fin 2), Rat.instLT.lt 0 (C04EvenLoops.matQQ ks i j)",
+      "C04EvenLoops.matP_pos": "∀ {ks : List Nat}, instLENat.le 2 ks.length → ∀ (i j : Fin 2), Rat.instLT.lt 0 (C04EvenLoops.matP ks i j)",
+      "C04EvenLoops.transVecQ_nonneg": "∀ (ks : List Nat) (i : Fin 2), Rat.instLE.le 0 (C04EvenLoops.transVecQ ks i)",
+      "C04EvenLoops.transVecQ_pos": "∀ {ks : List Nat}, instLENat.le 2 ks.length → ∀ (i : Fin 2), Rat.instLT.lt 0 (C04EvenLoops.transVecQ ks i)",
+      "C04EvenLoops.backwardStepZ_eq_affine": "∀ (k : Nat) (c : Int) (v : Fin 2 → Int),   Eq (C04EvenLoops.backwardStepZ k c v)     (instHSub.hSub ((C04EvenLoops.matM k).mulVec v)       (instHSMul.hSMul c (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty))))",
+      "C04EvenLoops.backwardWalkZ_eq_affine": "∀ (ks : List Nat) (c : Int) (v : Fin 2 → Int),   Eq (C04EvenLoops.backwardWalkZ ks c v)     (instHAdd.hAdd ((C04EvenLoops.matMProd ks).mulVec v) (C04EvenLoops.backwardTransZ ks c))",
+      "C04EvenLoops.forwardStepQ_backwardStepZ": "∀ (k : Nat) (c : Int) (v : Fin 2 → Int),   Eq (C04EvenLoops.forwardStepQ k c.cast fun i => (C04EvenLoops.backwardStepZ k c v i).cast) fun i => (v i).cast",
+      "C04EvenLoops.forwardWalkQ_backwardWalkZ": "∀ (ks : List Nat) (c : Int) (v : Fin 2 → Int),   Eq (C04EvenLoops.forwardWalkQ ks c.cast fun i => (C04EvenLoops.backwardWalkZ ks c v i).cast) fun i => (v i).cast",
+      "C04EvenLoops.matM_mul_matP_single": "∀ (k : Nat),   Eq     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul ((C04EvenLoops.matM k).map Int.cast)       (instHSMul.hSMul (Rat.instInv.inv (instHPow.hPow 2 k)) (C04EvenLoops.matNQ k)))     1",
+      "C04EvenLoops.matMProd_mul_matP": "∀ (ks : List Nat),   Eq     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul ((C04EvenLoops.matMProd ks).map Int.cast) (C04EvenLoops.matP ks))     1",
+      "C04EvenLoops.det_one_sub_matMProd_of_unimodular": "∀ {ks : List Nat}, C04EvenLoops.IsUnimodular ks → Eq (instHSub.hSub 1 (C04EvenLoops.matMProd ks)).det 1",
+      "C04EvenLoops.one_sub_matP_mul_cayley_inv": "∀ {ks : List Nat},   C04EvenLoops.IsUnimodular ks →     Eq       (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (instHSub.hSub 1 (C04EvenLoops.matP ks))         (instHSMul.hSMul (instHPow.hPow (-1) ks.length) (C04EvenLoops.matQQ ks)))       1",
+      "C04EvenLoops.stepOf_iterate_eq_forwardWalkQ": "∀ (pos : Bool) {p : Prod Nat Nat},   C04EvenLoops.IsOddPair p →     ∀ (n : Nat),       Eq         (fun i =>           ite (Eq i 0) (Nat.iterate (C04EvenLoops.stepOf pos) n p).fst.cast             (Nat.iterate (C04EvenLoops.stepOf pos) n p).snd.cast)         (C04EvenLoops.forwardWalkQ (C04EvenLoops.halvingPatternOf pos p n) (C04EvenLoops.signInt pos).cast fun i =>           ite (Eq i 0) p.fst.cast p.snd.cast)",
+      "C04EvenLoops.cycle_fixed_point_forwardWalkQ": "∀ (pos : Bool) {L : Nat} {p : Prod Nat Nat},   C04EvenLoops.IsCycleOf pos L p →     have v := fun i => ite (Eq i 0) p.fst.cast p.snd.cast;     Eq ((instHSub.hSub 1 (C04EvenLoops.matP (C04EvenLoops.halvingPatternOf pos p L))).mulVec v)       (instHSMul.hSMul (C04EvenLoops.signInt pos).cast (C04EvenLoops.transVecQ (C04EvenLoops.halvingPatternOf pos p L)))",
+      "C04EvenLoops.cycle_unique_of_denomD_ne_zero": "∀ (pos : Bool) {L : Nat} {p₁ p₂ : Prod Nat Nat},   C04EvenLoops.IsCycleOf pos L p₁ →     C04EvenLoops.IsCycleOf pos L p₂ →       Eq (C04EvenLoops.halvingPatternOf pos p₁ L) (C04EvenLoops.halvingPatternOf pos p₂ L) →         Ne (C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf pos p₁ L)) 0 → Eq p₁ p₂",
+      "C04EvenLoops.backwardWalkZ_odd": "∀ (pos : Bool) (ks : List Nat),   C04EvenLoops.IsValidPattern ks →     ∀ (u : Fin 2 → Int),       (∀ (i : Fin 2), Eq (instHMod.hMod (u i) 2) 1) →         ∀ (i : Fin 2), Eq (instHMod.hMod (C04EvenLoops.backwardWalkZ ks (C04EvenLoops.signInt pos) u i) 2) 1",
+      "C04EvenLoops.forwardWalk_matches_stepOf": "∀ (pos : Bool) (ks : List Nat),   C04EvenLoops.IsValidPattern ks →     ∀ (u : Fin 2 → Int),       (∀ (i : Fin 2), Eq (instHMod.hMod (u i) 2) 1) →         (∀ (i : Fin 2), Int.instLTInt.lt 0 (C04EvenLoops.backwardWalkZ ks (C04EvenLoops.signInt pos) u i)) →           have v := C04EvenLoops.backwardWalkZ ks (C04EvenLoops.signInt pos) u;           have p := { fst := (v 0).toNat, snd := (v 1).toNat };           And (C04EvenLoops.IsOddPair p)             (And (Eq (C04EvenLoops.halvingPatternOf pos p ks.length) ks)               (And (Eq (Nat.iterate (C04EvenLoops.stepOf pos) ks.length p) { fst := (u 0).toNat, snd := (u 1).toNat })                 (∀ (i : Fin 2), Int.instLTInt.lt 0 (u i))))",
+      "C04EvenLoops.unimodular_criterion": "∀ {ks : List Nat},   instLENat.le 2 ks.length →     C04EvenLoops.IsValidPattern ks →       C04EvenLoops.IsPrimitivePattern ks →         C04EvenLoops.IsUnimodular ks →           have pos := ks.length.instDecidablePredEven.decide (Even ks.length);           ExistsUnique fun p =>             And (C04EvenLoops.IsPrimitiveCycleOf pos ks.length p)               (Eq (C04EvenLoops.halvingPatternOf pos p ks.length) ks)",
+      "C04EvenLoops.unimodular_criterion_even": "∀ {ks : List Nat},   instLENat.le 2 ks.length →     Even ks.length →       C04EvenLoops.IsValidPattern ks →         C04EvenLoops.IsPrimitivePattern ks →           C04EvenLoops.IsUnimodular ks →             ExistsUnique fun p =>               And (C04EvenLoops.IsPrimitiveCycle ks.length p)                 (Eq (C04EvenLoops.halvingPatternOf Bool.true p ks.length) ks)",
+      "C04EvenLoops.unimodular_criterion_odd": "∀ {ks : List Nat},   instLENat.le 3 ks.length →     Odd ks.length →       C04EvenLoops.IsValidPattern ks →         C04EvenLoops.IsPrimitivePattern ks →           C04EvenLoops.IsUnimodular ks →             ExistsUnique fun p =>               And (C04EvenLoops.IsPrimitiveMirrorCycle ks.length p)                 (Eq (C04EvenLoops.halvingPatternOf Bool.false p ks.length) ks)",
+      "C04EvenLoops.unimodular_odd_no_pos_cycle": "∀ {ks : List Nat},   instLENat.le 3 ks.length →     Odd ks.length →       C04EvenLoops.IsUnimodular ks →         ∀ {p : Prod Nat Nat},           C04EvenLoops.IsCycle ks.length p → Ne (C04EvenLoops.halvingPatternOf Bool.true p ks.length) ks",
+      "C04EvenLoops.combinatorial_implies_even_loops": "C04EvenLoops.C04CombinatorialConjecture → C04EvenLoops.C04EvenLoopsConjecture",
+      "C04EvenLoops.even_loops_implies_infinite_cycles": "C04EvenLoops.C04EvenLoopsConjecture → (Set.ofPred fun p => Exists fun L => C04EvenLoops.IsPrimitiveCycle L p).Infinite",
+      "C04EvenLoops.cycle_len_one_pos": "∀ {p : Prod Nat Nat},   C04EvenLoops.IsCycle 1 p →     And (Eq p { fst := 1, snd := 1 }) (Eq (C04EvenLoops.halvingPatternOf Bool.true p 1) (List.cons 2 List.nil))",
+      "C04EvenLoops.cycle_len_one_neg": "∀ {p : Prod Nat Nat},   C04EvenLoops.IsMirrorCycle 1 p →     And (Eq p { fst := 1, snd := 1 }) (Eq (C04EvenLoops.halvingPatternOf Bool.false p 1) (List.cons 1 List.nil))",
+      "C04EvenLoops.sign_law": "∀ (pos : Bool) {L : Nat} {p : Prod Nat Nat},   C04EvenLoops.IsCycleOf pos L p →     ite (Eq pos Bool.true) (Int.instLTInt.lt 0 (C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf pos p L)))       (Int.instLTInt.lt (C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf pos p L)) 0)",
+      "C04EvenLoops.sign_law_pos": "∀ {L : Nat} {p : Prod Nat Nat},   C04EvenLoops.IsCycle L p → Int.instLTInt.lt 0 (C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf Bool.true p L))",
+      "C04EvenLoops.sign_law_neg": "∀ {L : Nat} {p : Prod Nat Nat},   C04EvenLoops.IsMirrorCycle L p →     Int.instLTInt.lt (C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf Bool.false p L)) 0",
+      "C04EvenLoops.two_pow_sum_gt_three_pow": "∀ {L : Nat} {p : Prod Nat Nat},   C04EvenLoops.IsCycle L p →     instLTNat.lt (instHPow.hPow 3 L) (instHPow.hPow 2 (C04EvenLoops.halvingPatternOf Bool.true p L).sum)",
+      "C04EvenLoops.finite_cycles_of_length": "∀ (L : Nat), instLENat.le 1 L → (Set.ofPred fun p => C04EvenLoops.IsCycle L p).Finite",
+      "C04EvenLoops.finite_primitive_cycles_of_length": "∀ (L : Nat), instLENat.le 1 L → (Set.ofPred fun p => C04EvenLoops.IsPrimitiveCycle L p).Finite",
+      "C04EvenLoops.carry_lemma_nat": "∀ (n : Nat) (l : List Nat) (M : Nat),   Eq l.length n →     instLENat.le 1 n →       Eq (List.map (fun x => instHPow.hPow 2 x) l).sum (instHPow.hPow 2 M) →         ∀ (a : Nat), List.instMembership.mem l a → instLENat.le M (instHSub.hSub (instHAdd.hAdd a n) 1)",
+      "C04EvenLoops.carry_lemma_int": "∀ {N : Nat},   instLENat.le 1 N →     ∀ (e : Fin N → Int),       Eq (Finset.univ.sum fun r => instHPow.hPow 2 (e r)) 1 →         ∀ (r : Fin N), Int.instLEInt.le (Int.instNegInt.neg (instHSub.hSub N.cast 1)) (e r)",
+      "C04EvenLoops.unimodular_sum_le": "∀ {ks : List Nat},   instLENat.le 2 ks.length →     C04EvenLoops.IsUnimodular ks →       instLENat.le ks.sum (instHSub.hSub (instHAdd.hAdd ks.length (C04EvenLoops.lucas ks.length)) 1)",
+      "C04EvenLoops.eleven_dvd_two_pow_add_seven": "∀ {K : Nat}, Eq (instHMod.hMod K 10) 1 → Nat.instDvd.dvd 11 (instHAdd.hAdd (instHPow.hPow 2 (instHAdd.hAdd K 1)) 7)",
+      "C04EvenLoops.eleven_mul_mirrorParam": "∀ {K : Nat},   Eq (instHMod.hMod K 10) 1 →     Eq (instHMul.hMul 11 (C04EvenLoops.mirrorParam K)) (instHAdd.hAdd (instHPow.hPow 2 (instHAdd.hAdd K 1)) 7)",
+      "C04EvenLoops.mirrorParam_mod_eight": "∀ {K : Nat}, instLENat.le 11 K → Eq (instHMod.hMod K 10) 1 → Eq (instHMod.hMod (C04EvenLoops.mirrorParam K) 8) 5",
+      "C04EvenLoops.mirrorParam_ge_five": "∀ {K : Nat}, instLENat.le 11 K → Eq (instHMod.hMod K 10) 1 → instLENat.le 5 (C04EvenLoops.mirrorParam K)",
+      "C04EvenLoops.matQ_mirror_five": "∀ (K : Nat),   Eq (C04EvenLoops.matQ (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons K List.nil))))))     (EquivLike.toFunLike.coe Matrix.of       (Matrix.vecCons         (Matrix.vecCons (instHMul.hMul 16 (instHPow.hPow 2 K))           (Matrix.vecCons (instHMul.hMul 44 (instHPow.hPow 2 K)) Matrix.vecEmpty))         (Matrix.vecCons (Matrix.vecCons 44 (Matrix.vecCons 120 Matrix.vecEmpty)) Matrix.vecEmpty)))",
+      "C04EvenLoops.trace_matQ_mirror_five": "∀ (K : Nat),   Eq (C04EvenLoops.matQ (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons K List.nil)))))).trace     (instHAdd.hAdd (instHPow.hPow 2 (instHAdd.hAdd K 4)) 120)",
+      "C04EvenLoops.denomD_mirror_five": "∀ (K : Nat),   Eq (C04EvenLoops.denomD (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons K List.nil)))))) (-121)",
+      "C04EvenLoops.mirror_five_cycle": "∀ {K : Nat},   instLENat.le 11 K →     Eq (instHMod.hMod K 10) 1 →       have x := C04EvenLoops.mirrorParam K;       have p0 := { fst := instHSub.hSub (instHMul.hMul 2 x) 1, snd := 1 };       And (Eq (instHMod.hMod x 8) 5)         (And (C04EvenLoops.IsPrimitiveMirrorCycle 5 p0)           (And             (Eq (C04EvenLoops.halvingPatternOf Bool.false p0 5)               (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons K List.nil))))))             (And               (Eq (C04EvenLoops.denomD (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons K List.nil))))))                 (-121))               (And (Eq (C04EvenLoops.mirrorStep p0) { fst := 1, snd := x })                 (And (Eq (Nat.iterate C04EvenLoops.mirrorStep 2 p0) { fst := x, snd := x })                   (And                     (Eq (Nat.iterate C04EvenLoops.mirrorStep 3 p0)                       { fst := x, snd := instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 x) 1) 2 })                     (And                       (Eq (Nat.iterate C04EvenLoops.mirrorStep 4 p0)                         { fst := instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 x) 1) 2,                           snd := instHSub.hSub (instHMul.hMul 2 x) 1 })                       (Eq (Nat.iterate C04EvenLoops.mirrorStep 5 p0) p0))))))))",
+      "C04EvenLoops.mirror_infinite_five_cycles": "(Set.ofPred fun p => C04EvenLoops.IsPrimitiveMirrorCycle 5 p).Infinite",
+      "C04EvenLoops.matMulNkNat_toMatrix": "∀ (k : Nat) (q : C04EvenLoops.Mat2Nat),   Eq (C04EvenLoops.matMulNkNat k q).toMatrix     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (C04EvenLoops.matN k) q.toMatrix)",
+      "C04EvenLoops.matMulNat_toMatrix": "∀ (m₁ m₂ : C04EvenLoops.Mat2Nat),   Eq (C04EvenLoops.matMulNat m₁ m₂).toMatrix (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul m₁.toMatrix m₂.toMatrix)",
+      "C04EvenLoops.matProdNatAux_toMatrix": "∀ (ks : List Nat) (acc : C04EvenLoops.Mat2Nat),   Eq (C04EvenLoops.matProdNatAux acc ks).toMatrix     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (C04EvenLoops.matQ ks) acc.toMatrix)",
+      "C04EvenLoops.matProdNat_toMatrix": "∀ (ks : List Nat), Eq (C04EvenLoops.matProdNat ks).toMatrix (C04EvenLoops.matQ ks)",
+      "C04EvenLoops.traceNat_eq": "∀ (ks : List Nat), Eq (C04EvenLoops.traceNat ks).cast (C04EvenLoops.matQ ks).trace",
+      "C04EvenLoops.denomDNat_eq": "∀ (ks : List Nat), Eq (C04EvenLoops.denomDNat ks) (C04EvenLoops.denomD ks)",
+      "C04EvenLoops.isUnimodularBool_iff": "∀ (ks : List Nat), Iff (Eq (C04EvenLoops.isUnimodularBool ks) Bool.true) (C04EvenLoops.IsUnimodular ks)",
+      "C04EvenLoops.isPrimitiveBool_iff": "∀ (ks : List Nat), Iff (Eq (C04EvenLoops.isPrimitiveBool ks) Bool.true) (C04EvenLoops.IsPrimitivePattern ks)",
+      "C04EvenLoops.isPrimitiveCycle_of_primitive_pattern": "∀ (pos : Bool) {L : Nat} {p : Prod Nat Nat},   C04EvenLoops.IsCycleOf pos L p →     C04EvenLoops.IsPrimitivePattern (C04EvenLoops.halvingPatternOf pos p L) → C04EvenLoops.IsPrimitiveCycleOf pos L p",
+      "C04EvenLoops.checkStepsMinAux_sound": "∀ (pos : Bool) (minVal : Nat) (ks : List Nat) (a b a' b' : Nat),   Eq (C04EvenLoops.checkStepsMinAux pos minVal a b ks) (Option.some { fst := a', snd := b' }) →     And (Eq (Nat.iterate (C04EvenLoops.stepOf pos) ks.length { fst := a, snd := b }) { fst := a', snd := b' })       (And (Eq (C04EvenLoops.halvingPatternOf pos { fst := a, snd := b } ks.length) ks)         (∀ (j : Nat),           instLTNat.lt j ks.length →             instLENat.le minVal (Nat.iterate (C04EvenLoops.stepOf pos) j { fst := a, snd := b }).fst))",
+      "C04EvenLoops.checkCycleWithMinBool_sound": "∀ {pos : Bool} {minVal a b : Nat} {ks : List Nat},   Eq (C04EvenLoops.checkCycleWithMinBool pos minVal a b ks) Bool.true →     And (C04EvenLoops.IsPrimitiveCycleOf pos ks.length { fst := a, snd := b })       (And (Eq (C04EvenLoops.halvingPatternOf pos { fst := a, snd := b } ks.length) ks)         (∀ (j : Nat),           instLTNat.lt j ks.length →             instLENat.le minVal (Nat.iterate (C04EvenLoops.stepOf pos) j { fst := a, snd := b }).fst))",
+      "C04EvenLoops.oddPartFuel_sound": "∀ (fuel m : Nat),   Ne m 0 →     Eq (instHMod.hMod (C04EvenLoops.oddPartFuel fuel m) 2) 1 →       Eq (C04EvenLoops.oddPartFuel fuel m) (C04EvenLoops.oddPart m)",
+      "C04EvenLoops.walkFast_sound": "∀ (n : Nat) (p p' : Prod Nat Nat),   Eq (C04EvenLoops.walkFast n p) (Option.some p') → Eq (Nat.iterate C04EvenLoops.step n p) p'",
+      "C04EvenLoops.small_loop_1": "And (C04EvenLoops.IsPrimitiveCycle 1 { fst := 1, snd := 1 })   (And (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := 1, snd := 1 } 1) (List.cons 2 List.nil))     (And (Eq (List.cons 2 List.nil).sum 2) (Eq (C04EvenLoops.denomD (List.cons 2 List.nil)) 1)))",
+      "C04EvenLoops.small_loop_2": "And (C04EvenLoops.IsPrimitiveCycle 2 { fst := 1, snd := 3 })   (And (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := 1, snd := 3 } 2) (List.cons 3 (List.cons 1 List.nil)))     (And (Eq (List.cons 3 (List.cons 1 List.nil)).sum 4)       (Eq (C04EvenLoops.denomD (List.cons 3 (List.cons 1 List.nil))) 3)))",
+      "C04EvenLoops.small_loop_54": "And (C04EvenLoops.IsPrimitiveCycle 54 { fst := 109, snd := 615 })   (And (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := 109, snd := 615 } 54) C04EvenLoops.kSmall54)     (And (Eq C04EvenLoops.kSmall54.sum 91)       (And (Eq (C04EvenLoops.denomD C04EvenLoops.kSmall54) 16638719030521076910129153)         (∀ (j : Nat),           instLTNat.lt j 54 → instLENat.le 109 (Nat.iterate C04EvenLoops.step j { fst := 109, snd := 615 }).fst))))",
+      "C04EvenLoops.small_loop_29": "And (C04EvenLoops.IsPrimitiveCycle 29 { fst := 2199, snd := 6667 })   (And (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := 2199, snd := 6667 } 29) C04EvenLoops.kSmall29)     (And (Eq C04EvenLoops.kSmall29.sum 48)       (And (Eq (C04EvenLoops.denomD C04EvenLoops.kSmall29) 245020229631)         (∀ (j : Nat),           instLTNat.lt j 29 → instLENat.le 2199 (Nat.iterate C04EvenLoops.step j { fst := 2199, snd := 6667 }).fst))))",
+      "C04EvenLoops.worked_example_3_5": "And (Eq (Nat.iterate C04EvenLoops.step 5 { fst := 3, snd := 5 }) { fst := 3, snd := 1 })   (And (Eq (Nat.iterate C04EvenLoops.step 6 { fst := 3, snd := 5 }) { fst := 1, snd := 3 })     (And (Eq (Nat.iterate C04EvenLoops.step 8 { fst := 3, snd := 5 }) { fst := 1, snd := 3 })       (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := 3, snd := 5 } 8)         (List.cons 1           (List.cons 2 (List.cons 1 (List.cons 3 (List.cons 4 (List.cons 1 (List.cons 3 (List.cons 1 List.nil)))))))))))",
+      "C04EvenLoops.length2_rational_examples": "And   (Eq     (C04EvenLoops.forwardWalkQ (List.cons 1 (List.cons 4 List.nil)) 1       (Matrix.vecCons (17 / 11) (Matrix.vecCons (3 / 11) Matrix.vecEmpty)))     (Matrix.vecCons (17 / 11) (Matrix.vecCons (3 / 11) Matrix.vecEmpty)))   (Eq     (C04EvenLoops.forwardWalkQ (List.cons 1 (List.cons 2 List.nil)) 1       (Matrix.vecCons (-5) (Matrix.vecCons (-3) Matrix.vecEmpty)))     (Matrix.vecCons (-5) (Matrix.vecCons (-3) Matrix.vecEmpty)))",
+      "C04EvenLoops.smallest_12_cycle": "And (C04EvenLoops.IsPrimitiveCycle 12 { fst := 768247, snd := 3121313 })   (And (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := 768247, snd := 3121313 } 12) C04EvenLoops.k12)     (And (Eq C04EvenLoops.k12.sum 20)       (And (Eq (C04EvenLoops.matQ C04EvenLoops.k12).trace 1048576)         (And (C04EvenLoops.IsUnimodular C04EvenLoops.k12)           (And (Eq (C04EvenLoops.denomD C04EvenLoops.k12) 1)             (∀ (j : Nat),               instLTNat.lt j 12 →                 instLENat.le 768247 (Nat.iterate C04EvenLoops.step j { fst := 768247, snd := 3121313 }).fst))))))",
+      "C04EvenLoops.smallest_12_cycle_table": "∀ (j : Fin 12),   Eq (Nat.iterate C04EvenLoops.step j.val { fst := 768247, snd := 3121313 }).fst     (List.instGetElemNatLtLength.getElem C04EvenLoops.terms12 j.val ⋯)",
+      "C04EvenLoops.smallest_12_cycle_linear_closure": "And   (Eq (C04EvenLoops.forwardWalkQ C04EvenLoops.k12 1 (Matrix.vecCons 768247 (Matrix.vecCons 3121313 Matrix.vecEmpty)))     (Matrix.vecCons 768247 (Matrix.vecCons 3121313 Matrix.vecEmpty)))   (And     (Eq (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 44800 768247) (instHMul.hMul 118016 3121313)) 342528)       (instHMul.hMul (instHPow.hPow 2 19) 768247))     (Eq (instHAdd.hAdd (instHAdd.hAdd (instHMul.hMul 364032 768247) (instHMul.hMul 958976 3121313)) 3152896)       (instHMul.hMul (instHPow.hPow 2 20) 3121313)))",
+      "C04EvenLoops.reversal_twin_12_cycle": "And (C04EvenLoops.IsPrimitiveCycle 12 { fst := 1102001, snd := 4297121 })   (And (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := 1102001, snd := 4297121 } 12) C04EvenLoops.k12Rev)     (And (Eq C04EvenLoops.k12Rev.sum 20)       (And (C04EvenLoops.IsUnimodular C04EvenLoops.k12Rev)         (And (Eq (C04EvenLoops.denomD C04EvenLoops.k12Rev) 1)           (And (C04EvenLoops.IsCyclicShift C04EvenLoops.k12.reverse C04EvenLoops.k12Rev)             (And (Not (C04EvenLoops.IsCyclicShift C04EvenLoops.k12 C04EvenLoops.k12Rev))               (∀ (j : Nat),                 instLTNat.lt j 12 →                   instLENat.le 1102001 (Nat.iterate C04EvenLoops.step j { fst := 1102001, snd := 4297121 }).fst)))))))",
+      "C04EvenLoops.indepSet_12_exact": "And (Eq (C04EvenLoops.indepSetsCycle 12).card 322)   (And (Eq (C04EvenLoops.lucas 12) 322)     (And (Eq (C04EvenLoops.indepSetSum 12 C04EvenLoops.k12Fn) (instHPow.hPow 2 20))       (And         (Eq C04EvenLoops.indepHist12           { tot := 322, c8 := 6, c9 := 47, c10 := 97, c11 := 71, c12 := 42, c13 := 44, c14 := 15,             sp := instHPow.hPow 2 20 })         (Eq           (instHAdd.hAdd             (instHAdd.hAdd               (instHAdd.hAdd                 (instHAdd.hAdd                   (instHAdd.hAdd                     (instHAdd.hAdd (instHMul.hMul 6 (instHPow.hPow 2 8)) (instHMul.hMul 47 (instHPow.hPow 2 9)))                     (instHMul.hMul 97 (instHPow.hPow 2 10)))                   (instHMul.hMul 71 (instHPow.hPow 2 11)))                 (instHMul.hMul 42 (instHPow.hPow 2 12)))               (instHMul.hMul 44 (instHPow.hPow 2 13)))             (instHMul.hMul 15 (instHPow.hPow 2 14)))           (instHPow.hPow 2 20)))))",
+      "C04EvenLoops.k12_exponent_mutations_break_D1": "And   (∀ (i : Fin 12),     Ne       (C04EvenLoops.denomD         (C04EvenLoops.k12.set i.val (instHAdd.hAdd (List.instGetElemNatLtLength.getElem C04EvenLoops.k12 i.val ⋯) 1)))       1)   (And     (∀ (i : Fin 12),       instLTNat.lt 1 (List.instGetElemNatLtLength.getElem C04EvenLoops.k12 i.val ⋯) →         Ne           (C04EvenLoops.denomD             (C04EvenLoops.k12.set i.val               (instHSub.hSub (List.instGetElemNatLtLength.getElem C04EvenLoops.k12 i.val ⋯) 1)))           1)     (Eq       (List.countP         (fun i =>           (Nat.decLt 1 (List.instGetElemNatLtLength.getElem C04EvenLoops.k12 i.val ⋯)).decide             (instLTNat.lt 1 (List.instGetElemNatLtLength.getElem C04EvenLoops.k12 i.val ⋯)))         (List.finRange 12))       6))",
+      "C04EvenLoops.k12_neighbor_perturbations_collapse": "And (Eq (Nat.iterate C04EvenLoops.step 63 { fst := 768245, snd := 3121313 }) { fst := 1, snd := 1 })   (And (Eq (Nat.iterate C04EvenLoops.step 225 { fst := 768249, snd := 3121313 }) { fst := 1, snd := 3 })     (And (Eq (Nat.iterate C04EvenLoops.step 165 { fst := 768247, snd := 3121311 }) { fst := 1, snd := 3 })       (Eq (Nat.iterate C04EvenLoops.step 151 { fst := 768247, snd := 3121315 }) { fst := 1, snd := 1 })))",
+      "C04EvenLoops.indepSetSum_mono": "∀ {L : Nat},   instLENat.le 2 L →     ∀ {k₁ k₂ : Fin L → Nat},       (∀ (j : Fin L), instLENat.le (k₁ j) (k₂ j)) →         instLENat.le (instHMul.hMul (C04EvenLoops.indepSetSum L k₂) (instHPow.hPow 2 (Finset.univ.sum fun j => k₁ j)))           (instHMul.hMul (C04EvenLoops.indepSetSum L k₁) (instHPow.hPow 2 (Finset.univ.sum fun j => k₂ j)))",
+      "C04EvenLoops.unimodular_trace_lower_bound": "∀ {ks₁ ks₂ : List Nat},   instLENat.le 2 ks₁.length →     ∀ (hlen : Eq ks₁.length ks₂.length),       (∀ (i : Nat) (hi : instLTNat.lt i ks₁.length),           instLENat.le (List.instGetElemNatLtLength.getElem ks₁ i hi) (List.instGetElemNatLtLength.getElem ks₂ i ⋯)) →         C04EvenLoops.IsUnimodular ks₂ → instLENat.le (instHPow.hPow 2 ks₁.sum) (C04EvenLoops.traceNat ks₁)",
+      "C04EvenLoops.exists_rotate_last_max": "∀ {ks : List Nat},   Ne ks List.nil →     Exists fun r =>       And (instLTNat.lt r ks.length)         (Exists fun pre =>           Exists fun kLast =>             And (Eq (ks.rotate r) (instHAppendOfAppend.hAppend pre (List.cons kLast List.nil)))               (∀ (x : Nat), List.instMembership.mem pre x → instLENat.le x kLast))",
+      "C04EvenLoops.matPowN1_eq_matProdNat": "∀ (r : Nat), Eq (C04EvenLoops.matPowN1 r) (C04EvenLoops.matProdNat (List.replicate r 1))",
+      "C04EvenLoops.matProdNat_append": "∀ (l₁ l₂ : List Nat),   Eq (C04EvenLoops.matProdNat (instHAppendOfAppend.hAppend l₁ l₂))     (C04EvenLoops.matMulNat (C04EvenLoops.matProdNat l₂) (C04EvenLoops.matProdNat l₁))",
+      "C04EvenLoops.matProdNat_concat": "∀ (l : List Nat) (k : Nat),   Eq (C04EvenLoops.matProdNat (instHAppendOfAppend.hAppend l (List.cons k List.nil)))     (C04EvenLoops.matMulNkNat k (C04EvenLoops.matProdNat l))",
+      "C04EvenLoops.v2Fuel_two_pow": "∀ (fuel k : Nat), instLENat.le k fuel → Eq (C04EvenLoops.v2Fuel fuel (instHPow.hPow 2 k)) k",
+      "C04EvenLoops.pow2Safe_eq": "∀ (e : Nat), Eq (C04EvenLoops.pow2Safe e) (instHPow.hPow 2 e)",
+      "C04EvenLoops.checkLastUnimodular_sound": "∀ {revPre : List Nat} {q : C04EvenLoops.Mat2Nat} {s curMax smax kLast : Nat} {allowed : List (List Nat)},   Eq q (C04EvenLoops.matProdNat revPre.reverse) →     Eq s revPre.sum →       instLENat.le 1 kLast →         instLENat.le curMax kLast →           instLENat.le (instHAdd.hAdd s kLast) smax →             C04EvenLoops.IsUnimodular (instHAppendOfAppend.hAppend revPre.reverse (List.cons kLast List.nil)) →               Eq (C04EvenLoops.checkLastUnimodular revPre q s curMax smax allowed) Bool.true →                 List.instMembership.mem allowed (instHAppendOfAppend.hAppend revPre.reverse (List.cons kLast List.nil))",
+      "C04EvenLoops.dfsCheck_sound": "∀ (left : Nat) (revPre : List Nat) (q : C04EvenLoops.Mat2Nat) (s curMax smax : Nat) (allowed : List (List Nat)),   instLENat.le 1 left →     Eq q (C04EvenLoops.matProdNat revPre.reverse) →       Eq s revPre.sum →         Eq (C04EvenLoops.dfsCheck left revPre q s curMax smax allowed) Bool.true →           ∀ (suf : List Nat),             Eq suf.length left →               C04EvenLoops.IsValidPattern suf →                 (∀ (hne : Ne suf List.nil),                     And (instLENat.le curMax (suf.getLast hne))                       (∀ (x : Nat), List.instMembership.mem suf x → instLENat.le x (suf.getLast hne))) →                   instLENat.le (instHAdd.hAdd s suf.sum) smax →                     instLENat.le 2 (instHAdd.hAdd revPre.length left) →                       C04EvenLoops.IsUnimodular (instHAppendOfAppend.hAppend revPre.reverse suf) →                         List.instMembership.mem allowed (instHAppendOfAppend.hAppend revPre.reverse suf)",
+      "C04EvenLoops.unimodular_classification_of_dfs": "∀ {L : Nat},   instLENat.le 2 L →     ∀ {allowed : List (List Nat)},       Eq           (C04EvenLoops.dfsCheck L List.nil { a := 1, b := 0, c := 0, d := 1 } 0 1             (instHSub.hSub (instHAdd.hAdd L (C04EvenLoops.lucas L)) 1) allowed)           Bool.true →         ∀ {ks : List Nat},           Eq ks.length L →             C04EvenLoops.IsValidPattern ks →               C04EvenLoops.IsUnimodular ks →                 Exists fun a => And (List.instMembership.mem allowed a) (C04EvenLoops.IsCyclicShift ks a)",
+      "C04EvenLoops.no_unimodular_L2": "∀ {ks : List Nat}, Eq ks.length 2 → C04EvenLoops.IsValidPattern ks → Not (C04EvenLoops.IsUnimodular ks)",
+      "C04EvenLoops.no_unimodular_L4": "∀ {ks : List Nat}, Eq ks.length 4 → C04EvenLoops.IsValidPattern ks → Not (C04EvenLoops.IsUnimodular ks)",
+      "C04EvenLoops.no_unimodular_L6": "∀ {ks : List Nat}, Eq ks.length 6 → C04EvenLoops.IsValidPattern ks → Not (C04EvenLoops.IsUnimodular ks)",
+      "C04EvenLoops.no_unimodular_L8": "∀ {ks : List Nat}, Eq ks.length 8 → C04EvenLoops.IsValidPattern ks → Not (C04EvenLoops.IsUnimodular ks)",
+      "C04EvenLoops.no_unimodular_L10": "∀ {ks : List Nat}, Eq ks.length 10 → C04EvenLoops.IsValidPattern ks → Not (C04EvenLoops.IsUnimodular ks)",
+      "C04EvenLoops.no_unimodular_even_le_10": "∀ {L : Nat},   Even L →     instLENat.le 2 L →       instLENat.le L 10 →         ∀ {ks : List Nat}, Eq ks.length L → C04EvenLoops.IsValidPattern ks → Not (C04EvenLoops.IsUnimodular ks)",
+      "C04EvenLoops.unimodular_L12_classification": "∀ {ks : List Nat},   Eq ks.length 12 →     C04EvenLoops.IsValidPattern ks →       C04EvenLoops.IsUnimodular ks →         Or (C04EvenLoops.IsCyclicShift ks C04EvenLoops.k12) (C04EvenLoops.IsCyclicShift ks C04EvenLoops.k12Rev)",
+      "C04EvenLoops.unimodular_cycles_L12_exact": "∀ {p : Prod Nat Nat},   C04EvenLoops.IsCycle 12 p →     C04EvenLoops.IsUnimodular (C04EvenLoops.halvingPatternOf Bool.true p 12) →       Or         (Exists fun r =>           And (instLTNat.lt r 12) (Eq (Nat.iterate C04EvenLoops.step r p) { fst := 768247, snd := 3121313 }))         (Exists fun r =>           And (instLTNat.lt r 12) (Eq (Nat.iterate C04EvenLoops.step r p) { fst := 1102001, snd := 4297121 }))",
+      "C04EvenLoops.step_iterate_mod_of_cycle": "∀ {L : Nat} {p : Prod Nat Nat},   C04EvenLoops.IsCycle L p →     ∀ (n : Nat), Eq (Nat.iterate C04EvenLoops.step (instHMod.hMod n L) p) (Nat.iterate C04EvenLoops.step n p)",
+      "C04EvenLoops.orbits_disjoint_of_ne_min_or_len": "∀ {L₁ L₂ : Nat} {p₁ p₂ : Prod Nat Nat},   C04EvenLoops.IsPrimitiveCycle L₁ p₁ →     (∀ (j : Nat), instLTNat.lt j L₁ → instLENat.le p₁.fst (Nat.iterate C04EvenLoops.step j p₁).fst) →       C04EvenLoops.IsPrimitiveCycle L₂ p₂ →         (∀ (j : Nat), instLTNat.lt j L₂ → instLENat.le p₂.fst (Nat.iterate C04EvenLoops.step j p₂).fst) →           Or (Ne L₁ L₂) (Ne p₁.fst p₂.fst) → Not (C04EvenLoops.SameOrbit p₁ p₂)",
+      "C04EvenLoops.checkLoopWitness_sound": "∀ {w : C04EvenLoops.LoopWitness},   Eq (C04EvenLoops.checkLoopWitness w) Bool.true → C04EvenLoops.IsVerifiedUnimodularLoop w",
+      "C04EvenLoops.lexLtBool_iff": "∀ (w₁ w₂ : C04EvenLoops.LoopWitness),   Iff (Eq (C04EvenLoops.lexLtBool w₁ w₂) Bool.true) (C04EvenLoops.witnessLexLt w₁ w₂)",
+      "C04EvenLoops.isLexSorted_append": "∀ (l₁ l₂ : List C04EvenLoops.LoopWitness),   Eq (C04EvenLoops.isLexSorted l₁) Bool.true →     Eq (C04EvenLoops.isLexSorted l₂) Bool.true →       Eq (C04EvenLoops.isLexSortedBoundary l₁ l₂) Bool.true →         Eq (C04EvenLoops.isLexSorted (instHAppendOfAppend.hAppend l₁ l₂)) Bool.true",
+      "C04EvenLoops.checkLexChunks_sound": "∀ (cs : List (List C04EvenLoops.LoopWitness)),   Eq (C04EvenLoops.checkLexChunks cs) Bool.true → Eq (C04EvenLoops.isLexSorted cs.flatten) Bool.true",
+      "C04EvenLoops.isLexSorted_pairwise": "∀ (ws : List C04EvenLoops.LoopWitness),   Eq (C04EvenLoops.isLexSorted ws) Bool.true → List.Pairwise C04EvenLoops.witnessLexLt ws",
+      "C04EvenLoops.chunksAll333_flatten": "Eq C04EvenLoops.chunksAll333.flatten C04EvenLoops.loopsAll333",
+      "C04EvenLoops.check_loopsAll333_bool": "Eq (C04EvenLoops.loopsAll333.all C04EvenLoops.checkLoopWitness) Bool.true",
+      "C04EvenLoops.loopsAll333_length": "Eq C04EvenLoops.loopsAll333.length 333",
+      "C04EvenLoops.all_333_loops_verified": "And (Eq C04EvenLoops.loopsAll333.length 333)   (∀ (w : C04EvenLoops.LoopWitness),     List.instMembership.mem C04EvenLoops.loopsAll333 w → C04EvenLoops.IsVerifiedUnimodularLoop w)",
+      "C04EvenLoops.all_333_loops_pairwise_disjoint": "List.Pairwise (fun w₁ w₂ => Not (C04EvenLoops.SameOrbit { fst := w₁.a, snd := w₁.b } { fst := w₂.a, snd := w₂.b }))   C04EvenLoops.loopsAll333",
+      "C04EvenLoops.exists_primitive_unimodular_cycle_even_12_to_36": "∀ {L : Nat},   Even L →     instLENat.le 12 L →       instLENat.le L 36 →         Exists fun a =>           Exists fun b =>             Exists fun ks =>               And (Eq ks.length L)                 (And (C04EvenLoops.IsPrimitiveCycle L { fst := a, snd := b })                   (And (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := a, snd := b } L) ks)                     (And (C04EvenLoops.IsUnimodular ks) (Eq (C04EvenLoops.denomD ks) 1))))",
+      "C04EvenLoops.headline_L36_cycle": "And (C04EvenLoops.IsPrimitiveCycle 36 { fst := 1460685166063904419, snd := 2328020849736368435 })   (And     (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := 1460685166063904419, snd := 2328020849736368435 } 36)       C04EvenLoops.k36)     (And (Eq C04EvenLoops.k36.sum 59)       (And (C04EvenLoops.IsUnimodular C04EvenLoops.k36)         (And (Eq (C04EvenLoops.denomD C04EvenLoops.k36) 1)           (And (instLTNat.lt (instHPow.hPow 3 36) (instHPow.hPow 2 59))             (∀ (j : Nat),               instLTNat.lt j 36 →                 instLENat.le 1460685166063904419                   (Nat.iterate C04EvenLoops.step j { fst := 1460685166063904419, snd := 2328020849736368435 }).fst))))))",
+      "C04EvenLoops.loops22_length": "Eq C04EvenLoops.loops22.length 172",
+      "C04EvenLoops.table1_verified_counts_and_mins": "And   (Eq     (List.cons C04EvenLoops.loops12.length       (List.cons C04EvenLoops.loops14.length         (List.cons C04EvenLoops.loops16.length           (List.cons C04EvenLoops.loops18.length             (List.cons C04EvenLoops.loops20.length               (List.cons C04EvenLoops.loops22.length                 (List.cons C04EvenLoops.loops24.length                   (List.cons C04EvenLoops.loops26.length                     (List.cons C04EvenLoops.loops28.length                       (List.cons C04EvenLoops.loops30.length                         (List.cons C04EvenLoops.loops32.length                           (List.cons C04EvenLoops.loops34.length                             (List.cons C04EvenLoops.loops36.length List.nil)))))))))))))     (List.cons 2       (List.cons 6         (List.cons 30           (List.cons 52             (List.cons 46               (List.cons 172                 (List.cons 4                   (List.cons 3 (List.cons 2 (List.cons 1 (List.cons 10 (List.cons 4 (List.cons 1 List.nil))))))))))))))   (Eq     (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops12.head?)       (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops14.head?)         (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops16.head?)           (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops18.head?)             (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops20.head?)               (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops22.head?)                 (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops24.head?)                   (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops26.head?)                     (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops28.head?)                       (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops30.head?)                         (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops32.head?)                           (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops34.head?)                             (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops36.head?) List.nil)))))))))))))     (List.cons (Option.some 768247)       (List.cons (Option.some 7051559)         (List.cons (Option.some 73102551)           (List.cons (Option.some 729551789)             (List.cons (Option.some 7177273775)               (List.cons (Option.some 62398364703)                 (List.cons (Option.some 918725920319)                   (List.cons (Option.some 10991570958047)                     (List.cons (Option.some 148176299432591)                       (List.cons (Option.some 2042530046742771)                         (List.cons (Option.some 8934629109185893)                           (List.cons (Option.some 57655742904218627)                             (List.cons (Option.some 1460685166063904419) List.nil))))))))))))))",
+      "C04EvenLoops.checkRevPartnersAux_sound": "∀ (ws cur : List C04EvenLoops.LoopWitness) (wits : List (Prod Nat Nat)),   Eq (C04EvenLoops.checkRevPartnersAux ws cur wits) Bool.true →     ∀ (w : C04EvenLoops.LoopWitness),       List.instMembership.mem cur w →         Exists fun u => And (List.instMembership.mem ws u) (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks)",
+      "C04EvenLoops.mem_loops22_of_getLoops22Chunk": "∀ {cidx : Nat} {u : C04EvenLoops.LoopWitness},   List.instMembership.mem (C04EvenLoops.getLoops22Chunk cidx) u → List.instMembership.mem C04EvenLoops.loops22 u",
+      "C04EvenLoops.checkRev22Chunk_sound": "∀ (cur : List C04EvenLoops.LoopWitness) (wits : List (Prod Nat (Prod Nat Nat))),   Eq (C04EvenLoops.checkRev22Chunk cur wits) Bool.true →     ∀ (w : C04EvenLoops.LoopWitness),       List.instMembership.mem cur w →         Exists fun u =>           And (List.instMembership.mem C04EvenLoops.loops22 u) (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks)",
+      "C04EvenLoops.reversal_closure_12_to_22": "And   (Eq     (instHAdd.hAdd       (instHAdd.hAdd         (instHAdd.hAdd           (instHAdd.hAdd (instHAdd.hAdd C04EvenLoops.loops12.length C04EvenLoops.loops14.length)             C04EvenLoops.loops16.length)           C04EvenLoops.loops18.length)         C04EvenLoops.loops20.length)       C04EvenLoops.loops22.length)     308)   (And     (∀ (w : C04EvenLoops.LoopWitness),       List.instMembership.mem C04EvenLoops.loops12 w →         Exists fun u =>           And (List.instMembership.mem C04EvenLoops.loops12 u) (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks))     (And       (∀ (w : C04EvenLoops.LoopWitness),         List.instMembership.mem C04EvenLoops.loops14 w →           Exists fun u =>             And (List.instMembership.mem C04EvenLoops.loops14 u) (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks))       (And         (∀ (w : C04EvenLoops.LoopWitness),           List.instMembership.mem C04EvenLoops.loops16 w →             Exists fun u =>               And (List.instMembership.mem C04EvenLoops.loops16 u) (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks))         (And           (∀ (w : C04EvenLoops.LoopWitness),             List.instMembership.mem C04EvenLoops.loops18 w →               Exists fun u =>                 And (List.instMembership.mem C04EvenLoops.loops18 u) (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks))           (And             (∀ (w : C04EvenLoops.LoopWitness),               List.instMembership.mem C04EvenLoops.loops20 w →                 Exists fun u =>                   And (List.instMembership.mem C04EvenLoops.loops20 u) (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks))             (∀ (w : C04EvenLoops.LoopWitness),               List.instMembership.mem C04EvenLoops.loops22 w →                 Exists fun u =>                   And (List.instMembership.mem C04EvenLoops.loops22 u)                     (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks)))))))",
+      "C04EvenLoops.length2_small_patterns_classification": "∀ {k₁ k₂ : Nat},   instLENat.le 1 k₁ →     instLENat.le k₁ 4 →       instLENat.le 1 k₂ →         instLENat.le k₂ 4 →           Iff             (Exists fun p =>               And (C04EvenLoops.IsCycle 2 p)                 (Eq (C04EvenLoops.halvingPatternOf Bool.true p 2) (List.cons k₁ (List.cons k₂ List.nil))))             (Or (And (Eq k₁ 1) (Eq k₂ 3)) (Or (And (Eq k₁ 2) (Eq k₂ 2)) (And (Eq k₁ 3) (Eq k₂ 1))))",
+      "C04EvenLoops.main_thm1_trace_formula": "∀ {L : Nat},   instLENat.le 2 L →     ∀ (k : Fin L → Nat),       (∀ (j : Fin L), instLENat.le 1 (k j)) →         And (Eq (C04EvenLoops.matQ (List.ofFn k)).trace (C04EvenLoops.indepSetSum L k).cast)           (And (Eq (C04EvenLoops.indepSetsCycle L).card (C04EvenLoops.lucas L))             (Nat.instDvd.dvd (instHPow.hPow 2 (instHDiv.hDiv (instHAdd.hAdd L 1) 2)) (C04EvenLoops.indepSetSum L k)))",
+      "C04EvenLoops.main_thm1_unimodular_criterion": "∀ {ks : List Nat},   instLENat.le 2 ks.length →     C04EvenLoops.IsValidPattern ks →       C04EvenLoops.IsPrimitivePattern ks →         C04EvenLoops.IsUnimodular ks →           have pos := ks.length.instDecidablePredEven.decide (Even ks.length);           ExistsUnique fun p =>             And (C04EvenLoops.IsPrimitiveCycleOf pos ks.length p)               (Eq (C04EvenLoops.halvingPatternOf pos p ks.length) ks)",
+      "C04EvenLoops.main_thm2_sign_law_and_jensen": "And   (∀ {L : Nat} {p : Prod Nat Nat},     C04EvenLoops.IsCycle L p →       And (Int.instLTInt.lt 0 (C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf Bool.true p L)))         (instLTNat.lt (instHPow.hPow 3 L) (instHPow.hPow 2 (C04EvenLoops.halvingPatternOf Bool.true p L).sum)))   (∀ {L : Nat} {p : Prod Nat Nat},     C04EvenLoops.IsMirrorCycle L p →       Int.instLTInt.lt (C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf Bool.false p L)) 0)",
+      "C04EvenLoops.main_thm2_per_length_finiteness": "∀ (L : Nat), instLENat.le 1 L → (Set.ofPred fun p => C04EvenLoops.IsCycle L p).Finite",
+      "C04EvenLoops.main_thm2_unimodular_sum_cap": "∀ {ks : List Nat},   instLENat.le 2 ks.length →     C04EvenLoops.IsUnimodular ks →       instLENat.le ks.sum (instHSub.hSub (instHAdd.hAdd ks.length (C04EvenLoops.lucas ks.length)) 1)",
+      "C04EvenLoops.main_prop3_mirror_five_cycles": "And (Set.ofPred fun p => C04EvenLoops.IsPrimitiveMirrorCycle 5 p).Infinite   (∀ {K : Nat},     instLENat.le 11 K →       Eq (instHMod.hMod K 10) 1 →         And           (C04EvenLoops.IsPrimitiveMirrorCycle 5             { fst := instHSub.hSub (instHMul.hMul 2 (C04EvenLoops.mirrorParam K)) 1, snd := 1 })           (Eq (C04EvenLoops.denomD (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons K List.nil))))))             (-121)))",
+      "C04EvenLoops.main_four_small_loops": "And (C04EvenLoops.IsPrimitiveCycle 1 { fst := 1, snd := 1 })   (And (C04EvenLoops.IsPrimitiveCycle 2 { fst := 1, snd := 3 })     (And (C04EvenLoops.IsPrimitiveCycle 54 { fst := 109, snd := 615 })       (C04EvenLoops.IsPrimitiveCycle 29 { fst := 2199, snd := 6667 })))",
+      "C04EvenLoops.main_prop4_witness_12_and_census_le_12": "And (C04EvenLoops.IsPrimitiveCycle 12 { fst := 768247, snd := 3121313 })   (And (C04EvenLoops.IsPrimitiveCycle 12 { fst := 1102001, snd := 4297121 })     (And (Eq (C04EvenLoops.indepSetSum 12 C04EvenLoops.k12Fn) (instHPow.hPow 2 20))       (And         (∀ {L : Nat},           Even L →             instLENat.le 2 L →               instLENat.le L 10 →                 ∀ {ks : List Nat}, Eq ks.length L → C04EvenLoops.IsValidPattern ks → Not (C04EvenLoops.IsUnimodular ks))         (∀ {p : Prod Nat Nat},           C04EvenLoops.IsCycle 12 p →             C04EvenLoops.IsUnimodular (C04EvenLoops.halvingPatternOf Bool.true p 12) →               Or                 (Exists fun r =>                   And (instLTNat.lt r 12) (Eq (Nat.iterate C04EvenLoops.step r p) { fst := 768247, snd := 3121313 }))                 (Exists fun r =>                   And (instLTNat.lt r 12)                     (Eq (Nat.iterate C04EvenLoops.step r p) { fst := 1102001, snd := 4297121 }))))))",
+      "C04EvenLoops.main_prop5_all_333_even_cycles_through_36": "And   (And (Eq C04EvenLoops.loopsAll333.length 333)     (And       (∀ (w : C04EvenLoops.LoopWitness),         List.instMembership.mem C04EvenLoops.loopsAll333 w → C04EvenLoops.IsVerifiedUnimodularLoop w)       (List.Pairwise         (fun w₁ w₂ => Not (C04EvenLoops.SameOrbit { fst := w₁.a, snd := w₁.b } { fst := w₂.a, snd := w₂.b }))         C04EvenLoops.loopsAll333)))   (And     (∀ {L : Nat},       Even L →         instLENat.le 12 L →           instLENat.le L 36 →             Exists fun a =>               Exists fun b =>                 Exists fun ks =>                   And (Eq ks.length L)                     (And (C04EvenLoops.IsPrimitiveCycle L { fst := a, snd := b })                       (And (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := a, snd := b } L) ks)                         (And (C04EvenLoops.IsUnimodular ks) (Eq (C04EvenLoops.denomD ks) 1)))))     (C04EvenLoops.IsPrimitiveCycle 36 { fst := 1460685166063904419, snd := 2328020849736368435 }))",
+      "C04EvenLoops.sanity_oddPart_24": "Eq (C04EvenLoops.oddPart 24) 3",
+      "C04EvenLoops.sanity_step_3_5": "Eq (C04EvenLoops.step { fst := 3, snd := 5 }) { fst := 5, snd := 7 }",
+      "C04EvenLoops.sanity_denomD_k12": "Eq (C04EvenLoops.denomD C04EvenLoops.k12) 1",
+      "C04EvenLoops.unimodular_odd_neg_rat_fixed_point": "∀ {ks : List Nat},   instLENat.le 3 ks.length →     Odd ks.length →       C04EvenLoops.IsUnimodular ks →         ∀ {v : Fin 2 → Rat},           Eq (C04EvenLoops.forwardWalkQ ks 1 v) v → And (Rat.instLT.lt (v 0) 0) (Rat.instLT.lt (v 1) 0)",
+      "C04EvenLoops.paper_thm1_criterion": "And   (∀ {L : Nat},     instLENat.le 2 L →       ∀ (k : Fin L → Nat),         (∀ (j : Fin L), instLENat.le 1 (k j)) →           And (Eq (C04EvenLoops.matQ (List.ofFn k)).trace (C04EvenLoops.indepSetSum L k).cast)             (And (Eq (C04EvenLoops.indepSetsCycle L).card (C04EvenLoops.lucas L))               (And                 (Nat.instDvd.dvd (instHPow.hPow 2 (instHDiv.hDiv (instHAdd.hAdd L 1) 2)) (C04EvenLoops.indepSetSum L k))                 (Eq (C04EvenLoops.indepSetSum L fun j => k j.rev) (C04EvenLoops.indepSetSum L k)))))   (And     (∀ {ks : List Nat},       instLENat.le 2 ks.length →         C04EvenLoops.IsValidPattern ks →           And             (Int.instDvd.dvd (instHPow.hPow 2 (instHDiv.hDiv (instHAdd.hAdd ks.length 1) 2))               (C04EvenLoops.matQ ks).trace)             (And               (Int.instDvd.dvd (instHPow.hPow 2 (instHDiv.hDiv (instHAdd.hAdd ks.length 1) 2))                 (instHSub.hSub (C04EvenLoops.denomD ks) (instHPow.hPow (-1) ks.length)))               (And (∀ (r : Nat), Eq (C04EvenLoops.matQ (ks.rotate r)).trace (C04EvenLoops.matQ ks).trace)                 (Eq (C04EvenLoops.matQ ks.reverse).trace (C04EvenLoops.matQ ks).trace))))     (∀ {ks : List Nat},       instLENat.le 2 ks.length →         C04EvenLoops.IsValidPattern ks →           C04EvenLoops.IsPrimitivePattern ks →             C04EvenLoops.IsUnimodular ks →               And                 (Even ks.length →                   ExistsUnique fun p =>                     And (C04EvenLoops.IsPrimitiveCycle ks.length p)                       (Eq (C04EvenLoops.halvingPatternOf Bool.true p ks.length) ks))                 (Odd ks.length →                   And                     (ExistsUnique fun p =>                       And (C04EvenLoops.IsPrimitiveMirrorCycle ks.length p)                         (Eq (C04EvenLoops.halvingPatternOf Bool.false p ks.length) ks))                     (And                       (∀ {v : Fin 2 → Rat},                         Eq (C04EvenLoops.forwardWalkQ ks 1 v) v → And (Rat.instLT.lt (v 0) 0) (Rat.instLT.lt (v 1) 0))                       (∀ {p : Prod Nat Nat},                         C04EvenLoops.IsCycle ks.length p →                           Ne (C04EvenLoops.halvingPatternOf Bool.true p ks.length) ks)))))",
+      "C04EvenLoops.paper_thm2_finiteness": "And   (∀ {L : Nat} {p : Prod Nat Nat},     C04EvenLoops.IsCycle L p →       And (Int.instLTInt.lt 0 (C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf Bool.true p L)))         (instLTNat.lt (instHPow.hPow 3 L) (instHPow.hPow 2 (C04EvenLoops.halvingPatternOf Bool.true p L).sum)))   (And     (∀ {L : Nat} {p : Prod Nat Nat},       C04EvenLoops.IsMirrorCycle L p →         Int.instLTInt.lt (C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf Bool.false p L)) 0)     (And (∀ (L : Nat), instLENat.le 1 L → (Set.ofPred fun p => C04EvenLoops.IsCycle L p).Finite)       (∀ {ks : List Nat},         instLENat.le 2 ks.length →           C04EvenLoops.IsUnimodular ks →             instLENat.le ks.sum (instHSub.hSub (instHAdd.hAdd ks.length (C04EvenLoops.lucas ks.length)) 1))))",
+      "C04EvenLoops.paper_prop3_mirror_contrast": "And   (∀ {K : Nat},     instLENat.le 11 K →       Eq (instHMod.hMod K 10) 1 →         have x := C04EvenLoops.mirrorParam K;         have p0 := { fst := instHSub.hSub (instHMul.hMul 2 x) 1, snd := 1 };         And (Nat.instDvd.dvd 11 (instHAdd.hAdd (instHPow.hPow 2 (instHAdd.hAdd K 1)) 7))           (And (Eq (instHMul.hMul 11 x) (instHAdd.hAdd (instHPow.hPow 2 (instHAdd.hAdd K 1)) 7))             (And (Eq (instHMod.hMod x 8) 5)               (And (C04EvenLoops.IsPrimitiveMirrorCycle 5 p0)                 (And                   (Eq (C04EvenLoops.halvingPatternOf Bool.false p0 5)                     (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons K List.nil))))))                   (And                     (Eq                       (C04EvenLoops.denomD                         (List.cons 1 (List.cons 1 (List.cons 1 (List.cons 1 (List.cons K List.nil))))))                       (-121))                     (And (Eq (C04EvenLoops.mirrorStep p0) { fst := 1, snd := x })                       (And (Eq (Nat.iterate C04EvenLoops.mirrorStep 2 p0) { fst := x, snd := x })                         (And                           (Eq (Nat.iterate C04EvenLoops.mirrorStep 3 p0)                             { fst := x, snd := instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 x) 1) 2 })                           (And                             (Eq (Nat.iterate C04EvenLoops.mirrorStep 4 p0)                               { fst := instHDiv.hDiv (instHSub.hSub (instHMul.hMul 3 x) 1) 2,                                 snd := instHSub.hSub (instHMul.hMul 2 x) 1 })                             (Eq (Nat.iterate C04EvenLoops.mirrorStep 5 p0) p0)))))))))))   (Set.ofPred fun p => C04EvenLoops.IsPrimitiveMirrorCycle 5 p).Infinite",
+      "C04EvenLoops.paper_prop4_witness_12_and_census_le_12": "And   (And (C04EvenLoops.IsPrimitiveCycle 12 { fst := 768247, snd := 3121313 })     (And (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := 768247, snd := 3121313 } 12) C04EvenLoops.k12)       (And (Eq C04EvenLoops.k12.sum 20)         (And (Eq (C04EvenLoops.matQ C04EvenLoops.k12).trace 1048576)           (And (C04EvenLoops.IsUnimodular C04EvenLoops.k12)             (And (Eq (C04EvenLoops.denomD C04EvenLoops.k12) 1)               (∀ (j : Nat),                 instLTNat.lt j 12 →                   instLENat.le 768247 (Nat.iterate C04EvenLoops.step j { fst := 768247, snd := 3121313 }).fst)))))))   (And     (And (Eq (C04EvenLoops.indepSetsCycle 12).card 322)       (And (Eq (C04EvenLoops.lucas 12) 322) (Eq (C04EvenLoops.indepSetSum 12 C04EvenLoops.k12Fn) (instHPow.hPow 2 20))))     (And       (And (Eq (instHSub.hSub (instHAdd.hAdd 2 (C04EvenLoops.lucas 2)) 1) 4)         (And (Eq (instHSub.hSub (instHAdd.hAdd 4 (C04EvenLoops.lucas 4)) 1) 10)           (And (Eq (instHSub.hSub (instHAdd.hAdd 6 (C04EvenLoops.lucas 6)) 1) 23)             (And (Eq (instHSub.hSub (instHAdd.hAdd 8 (C04EvenLoops.lucas 8)) 1) 54)               (And (Eq (instHSub.hSub (instHAdd.hAdd 10 (C04EvenLoops.lucas 10)) 1) 132)                 (Eq (instHSub.hSub (instHAdd.hAdd 12 (C04EvenLoops.lucas 12)) 1) 333))))))       (And         (∀ {L : Nat},           Even L →             instLENat.le 2 L →               instLENat.le L 10 →                 ∀ {ks : List Nat}, Eq ks.length L → C04EvenLoops.IsValidPattern ks → Not (C04EvenLoops.IsUnimodular ks))         (And           (And (C04EvenLoops.IsPrimitiveCycle 12 { fst := 1102001, snd := 4297121 })             (And               (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := 1102001, snd := 4297121 } 12) C04EvenLoops.k12Rev)               (And (Eq C04EvenLoops.k12Rev.sum 20)                 (And (C04EvenLoops.IsUnimodular C04EvenLoops.k12Rev)                   (And (Eq (C04EvenLoops.denomD C04EvenLoops.k12Rev) 1)                     (And (C04EvenLoops.IsCyclicShift C04EvenLoops.k12.reverse C04EvenLoops.k12Rev)                       (And (Not (C04EvenLoops.IsCyclicShift C04EvenLoops.k12 C04EvenLoops.k12Rev))                         (And                           (∀ (j : Nat),                             instLTNat.lt j 12 →                               instLENat.le 1102001                                 (Nat.iterate C04EvenLoops.step j { fst := 1102001, snd := 4297121 }).fst)                           (Not                             (C04EvenLoops.SameOrbit { fst := 768247, snd := 3121313 }                               { fst := 1102001, snd := 4297121 }))))))))))           (∀ {p : Prod Nat Nat},             C04EvenLoops.IsCycle 12 p →               C04EvenLoops.IsUnimodular (C04EvenLoops.halvingPatternOf Bool.true p 12) →                 Or                   (Exists fun r =>                     And (instLTNat.lt r 12) (Eq (Nat.iterate C04EvenLoops.step r p) { fst := 768247, snd := 3121313 }))                   (Exists fun r =>                     And (instLTNat.lt r 12)                       (Eq (Nat.iterate C04EvenLoops.step r p) { fst := 1102001, snd := 4297121 })))))))",
+      "C04EvenLoops.loopsAll333_per_length_bounds": "And   (∀ (w : C04EvenLoops.LoopWitness),     List.instMembership.mem C04EvenLoops.loops12 w → And (Eq w.len 12) (instLENat.le 768247 w.a))   (And     (∀ (w : C04EvenLoops.LoopWitness),       List.instMembership.mem C04EvenLoops.loops14 w → And (Eq w.len 14) (instLENat.le 7051559 w.a))     (And       (∀ (w : C04EvenLoops.LoopWitness),         List.instMembership.mem C04EvenLoops.loops16 w → And (Eq w.len 16) (instLENat.le 73102551 w.a))       (And         (∀ (w : C04EvenLoops.LoopWitness),           List.instMembership.mem C04EvenLoops.loops18 w → And (Eq w.len 18) (instLENat.le 729551789 w.a))         (And           (∀ (w : C04EvenLoops.LoopWitness),             List.instMembership.mem C04EvenLoops.loops20 w → And (Eq w.len 20) (instLENat.le 7177273775 w.a))           (And             (∀ (w : C04EvenLoops.LoopWitness),               List.instMembership.mem C04EvenLoops.loops22 w → And (Eq w.len 22) (instLENat.le 62398364703 w.a))             (And               (∀ (w : C04EvenLoops.LoopWitness),                 List.instMembership.mem C04EvenLoops.loops24 w → And (Eq w.len 24) (instLENat.le 918725920319 w.a))               (And                 (∀ (w : C04EvenLoops.LoopWitness),                   List.instMembership.mem C04EvenLoops.loops26 w → And (Eq w.len 26) (instLENat.le 10991570958047 w.a))                 (And                   (∀ (w : C04EvenLoops.LoopWitness),                     List.instMembership.mem C04EvenLoops.loops28 w →                       And (Eq w.len 28) (instLENat.le 148176299432591 w.a))                   (And                     (∀ (w : C04EvenLoops.LoopWitness),                       List.instMembership.mem C04EvenLoops.loops30 w →                         And (Eq w.len 30) (instLENat.le 2042530046742771 w.a))                     (And                       (∀ (w : C04EvenLoops.LoopWitness),                         List.instMembership.mem C04EvenLoops.loops32 w →                           And (Eq w.len 32) (instLENat.le 8934629109185893 w.a))                       (And                         (∀ (w : C04EvenLoops.LoopWitness),                           List.instMembership.mem C04EvenLoops.loops34 w →                             And (Eq w.len 34) (instLENat.le 57655742904218627 w.a))                         (∀ (w : C04EvenLoops.LoopWitness),                           List.instMembership.mem C04EvenLoops.loops36 w →                             And (Eq w.len 36) (instLENat.le 1460685166063904419 w.a)))))))))))))",
+      "C04EvenLoops.paper_prop5_census_36": "And   (And (Eq C04EvenLoops.loopsAll333.length 333)     (And       (∀ (w : C04EvenLoops.LoopWitness),         List.instMembership.mem C04EvenLoops.loopsAll333 w → C04EvenLoops.IsVerifiedUnimodularLoop w)       (List.Pairwise         (fun w₁ w₂ => Not (C04EvenLoops.SameOrbit { fst := w₁.a, snd := w₁.b } { fst := w₂.a, snd := w₂.b }))         C04EvenLoops.loopsAll333)))   (And     (∀ {L : Nat},       Even L →         instLENat.le 12 L →           instLENat.le L 36 →             Exists fun a =>               Exists fun b =>                 Exists fun ks =>                   And (Eq ks.length L)                     (And (C04EvenLoops.IsPrimitiveCycle L { fst := a, snd := b })                       (And (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := a, snd := b } L) ks)                         (And (C04EvenLoops.IsUnimodular ks) (Eq (C04EvenLoops.denomD ks) 1)))))     (And       (And         (Eq           (List.cons C04EvenLoops.loops12.length             (List.cons C04EvenLoops.loops14.length               (List.cons C04EvenLoops.loops16.length                 (List.cons C04EvenLoops.loops18.length                   (List.cons C04EvenLoops.loops20.length                     (List.cons C04EvenLoops.loops22.length                       (List.cons C04EvenLoops.loops24.length                         (List.cons C04EvenLoops.loops26.length                           (List.cons C04EvenLoops.loops28.length                             (List.cons C04EvenLoops.loops30.length                               (List.cons C04EvenLoops.loops32.length                                 (List.cons C04EvenLoops.loops34.length                                   (List.cons C04EvenLoops.loops36.length List.nil)))))))))))))           (List.cons 2             (List.cons 6               (List.cons 30                 (List.cons 52                   (List.cons 46                     (List.cons 172                       (List.cons 4                         (List.cons 3                           (List.cons 2 (List.cons 1 (List.cons 10 (List.cons 4 (List.cons 1 List.nil))))))))))))))         (And           (Eq             (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops12.head?)               (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops14.head?)                 (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops16.head?)                   (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops18.head?)                     (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops20.head?)                       (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops22.head?)                         (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops24.head?)                           (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops26.head?)                             (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops28.head?)                               (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops30.head?)                                 (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops32.head?)                                   (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops34.head?)                                     (List.cons (Option.map (fun x => x.a) C04EvenLoops.loops36.head?)                                       List.nil)))))))))))))             (List.cons (Option.some 768247)               (List.cons (Option.some 7051559)                 (List.cons (Option.some 73102551)                   (List.cons (Option.some 729551789)                     (List.cons (Option.some 7177273775)                       (List.cons (Option.some 62398364703)                         (List.cons (Option.some 918725920319)                           (List.cons (Option.some 10991570958047)                             (List.cons (Option.some 148176299432591)                               (List.cons (Option.some 2042530046742771)                                 (List.cons (Option.some 8934629109185893)                                   (List.cons (Option.some 57655742904218627)                                     (List.cons (Option.some 1460685166063904419) List.nil))))))))))))))           (And             (∀ (w : C04EvenLoops.LoopWitness),               List.instMembership.mem C04EvenLoops.loops12 w → And (Eq w.len 12) (instLENat.le 768247 w.a))             (And               (∀ (w : C04EvenLoops.LoopWitness),                 List.instMembership.mem C04EvenLoops.loops14 w → And (Eq w.len 14) (instLENat.le 7051559 w.a))               (And                 (∀ (w : C04EvenLoops.LoopWitness),                   List.instMembership.mem C04EvenLoops.loops16 w → And (Eq w.len 16) (instLENat.le 73102551 w.a))                 (And                   (∀ (w : C04EvenLoops.LoopWitness),                     List.instMembership.mem C04EvenLoops.loops18 w → And (Eq w.len 18) (instLENat.le 729551789 w.a))                   (And                     (∀ (w : C04EvenLoops.LoopWitness),                       List.instMembership.mem C04EvenLoops.loops20 w → And (Eq w.len 20) (instLENat.le 7177273775 w.a))                     (And                       (∀ (w : C04EvenLoops.LoopWitness),                         List.instMembership.mem C04EvenLoops.loops22 w →                           And (Eq w.len 22) (instLENat.le 62398364703 w.a))                       (And                         (∀ (w : C04EvenLoops.LoopWitness),                           List.instMembership.mem C04EvenLoops.loops24 w →                             And (Eq w.len 24) (instLENat.le 918725920319 w.a))                         (And                           (∀ (w : C04EvenLoops.LoopWitness),                             List.instMembership.mem C04EvenLoops.loops26 w →                               And (Eq w.len 26) (instLENat.le 10991570958047 w.a))                           (And                             (∀ (w : C04EvenLoops.LoopWitness),                               List.instMembership.mem C04EvenLoops.loops28 w →                                 And (Eq w.len 28) (instLENat.le 148176299432591 w.a))                             (And                               (∀ (w : C04EvenLoops.LoopWitness),                                 List.instMembership.mem C04EvenLoops.loops30 w →                                   And (Eq w.len 30) (instLENat.le 2042530046742771 w.a))                               (And                                 (∀ (w : C04EvenLoops.LoopWitness),                                   List.instMembership.mem C04EvenLoops.loops32 w →                                     And (Eq w.len 32) (instLENat.le 8934629109185893 w.a))                                 (And                                   (∀ (w : C04EvenLoops.LoopWitness),                                     List.instMembership.mem C04EvenLoops.loops34 w →                                       And (Eq w.len 34) (instLENat.le 57655742904218627 w.a))                                   (∀ (w : C04EvenLoops.LoopWitness),                                     List.instMembership.mem C04EvenLoops.loops36 w →                                       And (Eq w.len 36) (instLENat.le 1460685166063904419 w.a))))))))))))))))       (And         (And (C04EvenLoops.IsPrimitiveCycle 36 { fst := 1460685166063904419, snd := 2328020849736368435 })           (And             (Eq (C04EvenLoops.halvingPatternOf Bool.true { fst := 1460685166063904419, snd := 2328020849736368435 } 36)               C04EvenLoops.k36)             (And (Eq C04EvenLoops.k36.sum 59)               (And (C04EvenLoops.IsUnimodular C04EvenLoops.k36)                 (And (Eq (C04EvenLoops.denomD C04EvenLoops.k36) 1)                   (And (instLTNat.lt (instHPow.hPow 3 36) (instHPow.hPow 2 59))                     (∀ (j : Nat),                       instLTNat.lt j 36 →                         instLENat.le 1460685166063904419                           (Nat.iterate C04EvenLoops.step j                               { fst := 1460685166063904419, snd := 2328020849736368435 }).fst)))))))         (And           (Eq             (instHAdd.hAdd               (instHAdd.hAdd                 (instHAdd.hAdd                   (instHAdd.hAdd (instHAdd.hAdd C04EvenLoops.loops12.length C04EvenLoops.loops14.length)                     C04EvenLoops.loops16.length)                   C04EvenLoops.loops18.length)                 C04EvenLoops.loops20.length)               C04EvenLoops.loops22.length)             308)           (And             (∀ (w : C04EvenLoops.LoopWitness),               List.instMembership.mem C04EvenLoops.loops12 w →                 Exists fun u =>                   And (List.instMembership.mem C04EvenLoops.loops12 u) (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks))             (And               (∀ (w : C04EvenLoops.LoopWitness),                 List.instMembership.mem C04EvenLoops.loops14 w →                   Exists fun u =>                     And (List.instMembership.mem C04EvenLoops.loops14 u) (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks))               (And                 (∀ (w : C04EvenLoops.LoopWitness),                   List.instMembership.mem C04EvenLoops.loops16 w →                     Exists fun u =>                       And (List.instMembership.mem C04EvenLoops.loops16 u)                         (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks))                 (And                   (∀ (w : C04EvenLoops.LoopWitness),                     List.instMembership.mem C04EvenLoops.loops18 w →                       Exists fun u =>                         And (List.instMembership.mem C04EvenLoops.loops18 u)                           (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks))                   (And                     (∀ (w : C04EvenLoops.LoopWitness),                       List.instMembership.mem C04EvenLoops.loops20 w →                         Exists fun u =>                           And (List.instMembership.mem C04EvenLoops.loops20 u)                             (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks))                     (∀ (w : C04EvenLoops.LoopWitness),                       List.instMembership.mem C04EvenLoops.loops22 w →                         Exists fun u =>                           And (List.instMembership.mem C04EvenLoops.loops22 u)                             (C04EvenLoops.IsCyclicShift w.ks.reverse u.ks)))))))))))"
+    },
+    "trusted_definition_surface": [
+      "C04EvenLoops.C04CombinatorialConjecture (C04EvenLoops.Defs)",
+      "C04EvenLoops.C04EvenLoopsConjecture (C04EvenLoops.Defs)",
+      "C04EvenLoops.Hist9 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Hist9.add (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Hist9.c10 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Hist9.c11 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Hist9.c12 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Hist9.c13 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Hist9.c14 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Hist9.c8 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Hist9.c9 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Hist9.mk (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Hist9.sp (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Hist9.tot (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.IsCycle (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsCycleOf (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsCyclicShift (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsIndepSetCycle (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsIndepSetCycle._proof_1 (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsIndepSetPath (C04EvenLoops.Criterion)",
+      "C04EvenLoops.IsMirrorCycle (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsOddPair (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsPrimitiveCycle (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsPrimitiveCycleOf (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsPrimitiveMirrorCycle (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsPrimitivePattern (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsUnimodular (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsValidPattern (C04EvenLoops.Defs)",
+      "C04EvenLoops.IsVerifiedUnimodularLoop (C04EvenLoops.Census36)",
+      "C04EvenLoops.LoopWitness (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.LoopWitness.a (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.LoopWitness.b (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.LoopWitness.ks (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.LoopWitness.len (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.LoopWitness.mk (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.LoopWitness.sum (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.Mat2Nat (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Mat2Nat.a (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Mat2Nat.b (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Mat2Nat.c (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Mat2Nat.d (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Mat2Nat.mk (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.Mat2Nat.toMatrix (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.SameOrbit (C04EvenLoops.Census36)",
+      "C04EvenLoops.backwardStepZ (C04EvenLoops.Criterion)",
+      "C04EvenLoops.backwardStepZ._proof_1 (C04EvenLoops.Criterion)",
+      "C04EvenLoops.backwardTransZ (C04EvenLoops.Criterion)",
+      "C04EvenLoops.backwardTransZ._f (C04EvenLoops.Criterion)",
+      "C04EvenLoops.backwardTransZ.match_1 (C04EvenLoops.Criterion)",
+      "C04EvenLoops.backwardWalkZ (C04EvenLoops.Criterion)",
+      "C04EvenLoops.backwardWalkZ._f (C04EvenLoops.Criterion)",
+      "C04EvenLoops.backwardWalkZ.match_1 (C04EvenLoops.Criterion)",
+      "C04EvenLoops.checkCycleWithMinBool (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.checkLastUnimodular (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.checkLexChunks (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkLexChunks._f (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkLexChunks.match_1 (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkLoopWitness (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkRev22Chunk (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkRev22Chunk._f (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkRev22Chunk.match_1 (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkRevPartnersAux (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkRevPartnersAux._f (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkRevPartnersAux._sparseCasesOn_3 (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkRevPartnersAux._sparseCasesOn_4 (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkRevPartnersAux.match_1 (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkRevPartnersAux.match_3 (C04EvenLoops.Census36)",
+      "C04EvenLoops.checkStepsMinAux (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.checkStepsMinAux._f (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.chunksAll333 (C04EvenLoops.Census36)",
+      "C04EvenLoops.denomD (C04EvenLoops.Defs)",
+      "C04EvenLoops.denomDNat (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.dfsCheck (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.dfsCheck._f (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.dfsCheck.match_1 (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.dfsGallop (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.dfsGallop._f (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.dfsGallop.match_1 (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.dfsLive (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.dfsLive._f (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.dfsLive.match_1 (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.forwardStepQ (C04EvenLoops.Criterion)",
+      "C04EvenLoops.forwardWalkQ (C04EvenLoops.Criterion)",
+      "C04EvenLoops.forwardWalkQ._f (C04EvenLoops.Criterion)",
+      "C04EvenLoops.forwardWalkQ.match_1 (C04EvenLoops.Criterion)",
+      "C04EvenLoops.getLoops22Chunk (C04EvenLoops.Census36)",
+      "C04EvenLoops.getLoops22Chunk.match_1 (C04EvenLoops.Census36)",
+      "C04EvenLoops.halvingPatternOf (C04EvenLoops.Defs)",
+      "C04EvenLoops.halvingPatternOf_getElem._proof_1 (C04EvenLoops.Defs)",
+      "C04EvenLoops.indepHist12 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.indepHistTree (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.indepHistTree._f (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.indepHistTree.match_1 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.indepSetSum (C04EvenLoops.Defs)",
+      "C04EvenLoops.indepSetsCycle (C04EvenLoops.Defs)",
+      "C04EvenLoops.indepSetsPath (C04EvenLoops.Criterion)",
+      "C04EvenLoops.instDecidableIsIndepSetCycle (C04EvenLoops.Defs)",
+      "C04EvenLoops.instDecidableIsIndepSetPath (C04EvenLoops.Criterion)",
+      "C04EvenLoops.instDecidableIsPrimitivePattern (C04EvenLoops.Defs)",
+      "C04EvenLoops.isLexSorted (C04EvenLoops.Census36)",
+      "C04EvenLoops.isLexSorted._f (C04EvenLoops.Census36)",
+      "C04EvenLoops.isLexSorted.match_1 (C04EvenLoops.Census36)",
+      "C04EvenLoops.isLexSortedBoundary (C04EvenLoops.Census36)",
+      "C04EvenLoops.isLexSortedBoundary._sparseCasesOn_1 (C04EvenLoops.Census36)",
+      "C04EvenLoops.isLexSortedBoundary.match_1 (C04EvenLoops.Census36)",
+      "C04EvenLoops.isPrimitiveBool (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.isPruned (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.isUnimodularBool (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.k12 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.k12Fn (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.k12Fn._proof_1 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.k12Rev (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.k36 (C04EvenLoops.Census36)",
+      "C04EvenLoops.kSmall29 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.kSmall54 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.lexLtBool (C04EvenLoops.Census36)",
+      "C04EvenLoops.loops12 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops14 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops16 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops16_1 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops16_2 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops16_3 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops18 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops18_1 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops18_2 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops18_3 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops18_4 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops18_5 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops18_6 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops20 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops20_1 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops20_2 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops20_3 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops20_4 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops20_5 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_1 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_10 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_11 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_12 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_13 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_14 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_15 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_16 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_17 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_18 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_2 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_3 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_4 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_5 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_6 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_7 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_8 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops22_9 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops24 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops26 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops28 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops30 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops32 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops34 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loops36 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.loopsAll333 (C04EvenLoops.Census36Data)",
+      "C04EvenLoops.lucas (C04EvenLoops.Defs)",
+      "C04EvenLoops.lucas._f (C04EvenLoops.Defs)",
+      "C04EvenLoops.lucas.match_1 (C04EvenLoops.Defs)",
+      "C04EvenLoops.matListProd (C04EvenLoops.Criterion)",
+      "C04EvenLoops.matListProd._f (C04EvenLoops.Criterion)",
+      "C04EvenLoops.matListProd.match_1 (C04EvenLoops.Criterion)",
+      "C04EvenLoops.matM (C04EvenLoops.Criterion)",
+      "C04EvenLoops.matMProd (C04EvenLoops.Criterion)",
+      "C04EvenLoops.matMProd._f (C04EvenLoops.Criterion)",
+      "C04EvenLoops.matMulNat (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.matMulNkNat (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.matN (C04EvenLoops.Defs)",
+      "C04EvenLoops.matNQ (C04EvenLoops.Criterion)",
+      "C04EvenLoops.matP (C04EvenLoops.Criterion)",
+      "C04EvenLoops.matPowN1 (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.matPowN1._f (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.matPowN1.match_1 (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.matProdNat (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.matProdNatAux (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.matProdNatAux._f (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.matProdNatAux.match_1 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.matQ (C04EvenLoops.Defs)",
+      "C04EvenLoops.matQ._f (C04EvenLoops.Defs)",
+      "C04EvenLoops.matQ.match_1 (C04EvenLoops.Defs)",
+      "C04EvenLoops.matQQ (C04EvenLoops.Criterion)",
+      "C04EvenLoops.matQQ._f (C04EvenLoops.Criterion)",
+      "C04EvenLoops.matQQ.match_1 (C04EvenLoops.Criterion)",
+      "C04EvenLoops.mirrorParam (C04EvenLoops.MirrorContrast)",
+      "C04EvenLoops.mirrorStep (C04EvenLoops.Defs)",
+      "C04EvenLoops.oddPart (C04EvenLoops.Defs)",
+      "C04EvenLoops.oddPartFuel (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.oddPartFuel._f (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.oddPartFuel.match_1 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.pow2Safe (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.prevFin (C04EvenLoops.Criterion)",
+      "C04EvenLoops.prevFin._proof_1 (C04EvenLoops.Criterion)",
+      "C04EvenLoops.signInt (C04EvenLoops.Defs)",
+      "C04EvenLoops.smallest_12_cycle_table._proof_1 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.step (C04EvenLoops.Defs)",
+      "C04EvenLoops.stepExpOf (C04EvenLoops.Defs)",
+      "C04EvenLoops.stepNumOf (C04EvenLoops.Defs)",
+      "C04EvenLoops.stepOf (C04EvenLoops.Defs)",
+      "C04EvenLoops.succFin (C04EvenLoops.Criterion)",
+      "C04EvenLoops.succFin._proof_3 (C04EvenLoops.Criterion)",
+      "C04EvenLoops.terms12 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.traceNat (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.transVecQ (C04EvenLoops.Criterion)",
+      "C04EvenLoops.transVecQ._f (C04EvenLoops.Criterion)",
+      "C04EvenLoops.v2 (C04EvenLoops.Defs)",
+      "C04EvenLoops.v2._proof_1 (C04EvenLoops.Defs)",
+      "C04EvenLoops.v2Fuel (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.v2Fuel._f (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.v2Fuel.match_1 (C04EvenLoops.UnimodularCensus12)",
+      "C04EvenLoops.walkFast (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.walkFast._f (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.walkFast.match_1 (C04EvenLoops.Witness12AndSmall)",
+      "C04EvenLoops.witnessLexLt (C04EvenLoops.Census36)"
+    ],
+    "custom_definition_count": 219,
+    "spec_comparator_checked": 176,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "C04EvenLoops.main_thm1_trace_formula": "∀ {L : ℕ}, 2 ≤ L → ∀ (k : Fin L → ℕ), (∀ (j : Fin L), 1 ≤ k j) → (C04EvenLoops.matQ (List.ofFn k)).trace = ↑(C04EvenLoops.indepSetSum L k) ∧ (C04EvenLoops.indepSetsCycle L).card = C04EvenLoops.lucas L ∧ 2 ^ ((L + 1) / 2) ∣ C04EvenLoops.indepSetSum L k",
+      "C04EvenLoops.main_thm1_unimodular_criterion": "∀ {ks : List ℕ},\n  2 ≤ ks.length →\n    C04EvenLoops.IsValidPattern ks →\n      C04EvenLoops.IsPrimitivePattern ks →\n        C04EvenLoops.IsUnimodular ks →\n          have pos := decide (Even ks.length);\n          ∃! p : ℕ × ℕ, C04EvenLoops.IsPrimitiveCycleOf pos ks.length p ∧ C04EvenLoops.halvingPatternOf pos p ks.length = ks",
+      "C04EvenLoops.main_thm2_sign_law_and_jensen": "(∀ {L : ℕ} {p : ℕ × ℕ}, C04EvenLoops.IsCycle L p → 0 < C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf true p L) ∧ 3 ^ L < 2 ^ (C04EvenLoops.halvingPatternOf true p L).sum) ∧ ∀ {L : ℕ} {p : ℕ × ℕ}, C04EvenLoops.IsMirrorCycle L p → C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf false p L) < 0",
+      "C04EvenLoops.main_thm2_per_length_finiteness": "∀ (L : ℕ), 1 ≤ L → {p : ℕ × ℕ | C04EvenLoops.IsCycle L p}.Finite",
+      "C04EvenLoops.main_thm2_unimodular_sum_cap": "∀ {ks : List ℕ}, 2 ≤ ks.length → C04EvenLoops.IsUnimodular ks → ks.sum ≤ ks.length + C04EvenLoops.lucas ks.length - 1",
+      "C04EvenLoops.main_prop3_mirror_five_cycles": "{p : ℕ × ℕ | C04EvenLoops.IsPrimitiveMirrorCycle 5 p}.Infinite ∧ ∀ {K : ℕ}, 11 ≤ K → K % 10 = 1 → C04EvenLoops.IsPrimitiveMirrorCycle 5 (2 * C04EvenLoops.mirrorParam K - 1, 1) ∧ C04EvenLoops.denomD [1, 1, 1, 1, K] = -121",
+      "C04EvenLoops.main_four_small_loops": "C04EvenLoops.IsPrimitiveCycle 1 (1, 1) ∧ C04EvenLoops.IsPrimitiveCycle 2 (1, 3) ∧ C04EvenLoops.IsPrimitiveCycle 54 (109, 615) ∧ C04EvenLoops.IsPrimitiveCycle 29 (2199, 6667)",
+      "C04EvenLoops.main_prop4_witness_12_and_census_le_12": "C04EvenLoops.IsPrimitiveCycle 12 (768247, 3121313) ∧ C04EvenLoops.IsPrimitiveCycle 12 (1102001, 4297121) ∧ C04EvenLoops.indepSetSum 12 C04EvenLoops.k12Fn = 2 ^ 20 ∧ (∀ {L : ℕ}, Even L → 2 ≤ L → L ≤ 10 → ∀ {ks : List ℕ}, ks.length = L → C04EvenLoops.IsValidPattern ks → ¬C04EvenLoops.IsUnimodular ks) ∧ ∀ {p : ℕ × ℕ}, C04EvenLoops.IsCycle 12 p → C04EvenLoops.IsUnimodular (C04EvenLoops.halvingPatternOf true p 12) → (∃ r < 12, C04EvenLoops.step^[r] p = (768247, 3121313)) ∨ ∃ r < 12, C04EvenLoops.step^[r] p = (1102001, 4297121)",
+      "C04EvenLoops.main_prop5_all_333_even_cycles_through_36": "(C04EvenLoops.loopsAll333.length = 333 ∧ (∀ w ∈ C04EvenLoops.loopsAll333, C04EvenLoops.IsVerifiedUnimodularLoop w) ∧ List.Pairwise (fun (w₁ w₂ : C04EvenLoops.LoopWitness) => ¬C04EvenLoops.SameOrbit (w₁.a, w₁.b) (w₂.a, w₂.b)) C04EvenLoops.loopsAll333) ∧ (∀ {L : ℕ}, Even L → 12 ≤ L → L ≤ 36 → ∃ (a : ℕ) (b : ℕ) (ks : List ℕ), ks.length = L ∧ C04EvenLoops.IsPrimitiveCycle L (a, b) ∧ C04EvenLoops.halvingPatternOf true (a, b) L = ks ∧ C04EvenLoops.IsUnimodular ks ∧ C04EvenLoops.denomD ks = 1) ∧ C04EvenLoops.IsPrimitiveCycle 36 (1460685166063904419, 2328020849736368435)",
+      "C04EvenLoops.trace_matQ_eq_indepSetSum": "∀ {L : ℕ}, 2 ≤ L → ∀ (k : Fin L → ℕ), (C04EvenLoops.matQ (List.ofFn k)).trace = ↑(C04EvenLoops.indepSetSum L k)",
+      "C04EvenLoops.card_indepSetsCycle_eq_lucas": "∀ {L : ℕ}, 2 ≤ L → (C04EvenLoops.indepSetsCycle L).card = C04EvenLoops.lucas L",
+      "C04EvenLoops.two_pow_div_indepSetSum": "∀ {L : ℕ}, 2 ≤ L → ∀ {k : Fin L → ℕ}, (∀ (j : Fin L), 1 ≤ k j) → 2 ^ ((L + 1) / 2) ∣ C04EvenLoops.indepSetSum L k",
+      "C04EvenLoops.indepSetSum_reverse": "∀ {L : ℕ}, 2 ≤ L → ∀ (k : Fin L → ℕ), (C04EvenLoops.indepSetSum L fun (j : Fin L) => k j.rev) = C04EvenLoops.indepSetSum L k",
+      "C04EvenLoops.two_pow_div_trace_matQ": "∀ {ks : List ℕ}, 2 ≤ ks.length → C04EvenLoops.IsValidPattern ks → 2 ^ ((ks.length + 1) / 2) ∣ (C04EvenLoops.matQ ks).trace",
+      "C04EvenLoops.denomD_mod_two_pow": "∀ {ks : List ℕ}, 2 ≤ ks.length → C04EvenLoops.IsValidPattern ks → 2 ^ ((ks.length + 1) / 2) ∣ C04EvenLoops.denomD ks - (-1) ^ ks.length",
+      "C04EvenLoops.trace_matQ_rotate": "∀ (ks : List ℕ) (r : ℕ), (C04EvenLoops.matQ (ks.rotate r)).trace = (C04EvenLoops.matQ ks).trace",
+      "C04EvenLoops.trace_matQ_reverse": "∀ (ks : List ℕ), (C04EvenLoops.matQ ks.reverse).trace = (C04EvenLoops.matQ ks).trace",
+      "C04EvenLoops.unimodular_criterion": "∀ {ks : List ℕ},\n  2 ≤ ks.length →\n    C04EvenLoops.IsValidPattern ks →\n      C04EvenLoops.IsPrimitivePattern ks →\n        C04EvenLoops.IsUnimodular ks →\n          have pos := decide (Even ks.length);\n          ∃! p : ℕ × ℕ, C04EvenLoops.IsPrimitiveCycleOf pos ks.length p ∧ C04EvenLoops.halvingPatternOf pos p ks.length = ks",
+      "C04EvenLoops.unimodular_criterion_even": "∀ {ks : List ℕ}, 2 ≤ ks.length → Even ks.length → C04EvenLoops.IsValidPattern ks → C04EvenLoops.IsPrimitivePattern ks → C04EvenLoops.IsUnimodular ks → ∃! p : ℕ × ℕ, C04EvenLoops.IsPrimitiveCycle ks.length p ∧ C04EvenLoops.halvingPatternOf true p ks.length = ks",
+      "C04EvenLoops.unimodular_criterion_odd": "∀ {ks : List ℕ}, 3 ≤ ks.length → Odd ks.length → C04EvenLoops.IsValidPattern ks → C04EvenLoops.IsPrimitivePattern ks → C04EvenLoops.IsUnimodular ks → ∃! p : ℕ × ℕ, C04EvenLoops.IsPrimitiveMirrorCycle ks.length p ∧ C04EvenLoops.halvingPatternOf false p ks.length = ks",
+      "C04EvenLoops.unimodular_odd_no_pos_cycle": "∀ {ks : List ℕ}, 3 ≤ ks.length → Odd ks.length → C04EvenLoops.IsUnimodular ks → ∀ {p : ℕ × ℕ}, C04EvenLoops.IsCycle ks.length p → C04EvenLoops.halvingPatternOf true p ks.length ≠ ks",
+      "C04EvenLoops.combinatorial_implies_even_loops": "C04EvenLoops.C04CombinatorialConjecture → C04EvenLoops.C04EvenLoopsConjecture",
+      "C04EvenLoops.even_loops_implies_infinite_cycles": "C04EvenLoops.C04EvenLoopsConjecture → {p : ℕ × ℕ | ∃ (L : ℕ), C04EvenLoops.IsPrimitiveCycle L p}.Infinite",
+      "C04EvenLoops.sign_law_pos": "∀ {L : ℕ} {p : ℕ × ℕ}, C04EvenLoops.IsCycle L p → 0 < C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf true p L)",
+      "C04EvenLoops.sign_law_neg": "∀ {L : ℕ} {p : ℕ × ℕ}, C04EvenLoops.IsMirrorCycle L p → C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf false p L) < 0",
+      "C04EvenLoops.two_pow_sum_gt_three_pow": "∀ {L : ℕ} {p : ℕ × ℕ}, C04EvenLoops.IsCycle L p → 3 ^ L < 2 ^ (C04EvenLoops.halvingPatternOf true p L).sum",
+      "C04EvenLoops.finite_cycles_of_length": "∀ (L : ℕ), 1 ≤ L → {p : ℕ × ℕ | C04EvenLoops.IsCycle L p}.Finite",
+      "C04EvenLoops.unimodular_sum_le": "∀ {ks : List ℕ}, 2 ≤ ks.length → C04EvenLoops.IsUnimodular ks → ks.sum ≤ ks.length + C04EvenLoops.lucas ks.length - 1",
+      "C04EvenLoops.eleven_dvd_two_pow_add_seven": "∀ {K : ℕ}, K % 10 = 1 → 11 ∣ 2 ^ (K + 1) + 7",
+      "C04EvenLoops.eleven_mul_mirrorParam": "∀ {K : ℕ}, K % 10 = 1 → 11 * C04EvenLoops.mirrorParam K = 2 ^ (K + 1) + 7",
+      "C04EvenLoops.denomD_mirror_five": "∀ (K : ℕ), C04EvenLoops.denomD [1, 1, 1, 1, K] = -121",
+      "C04EvenLoops.mirror_five_cycle": "∀ {K : ℕ},\n  11 ≤ K →\n    K % 10 = 1 →\n      have x := C04EvenLoops.mirrorParam K;\n      have p0 := (2 * x - 1, 1);\n      x % 8 = 5 ∧ C04EvenLoops.IsPrimitiveMirrorCycle 5 p0 ∧ C04EvenLoops.halvingPatternOf false p0 5 = [1, 1, 1, 1, K] ∧ C04EvenLoops.denomD [1, 1, 1, 1, K] = -121 ∧ C04EvenLoops.mirrorStep p0 = (1, x) ∧ C04EvenLoops.mirrorStep^[2] p0 = (x, x) ∧ C04EvenLoops.mirrorStep^[3] p0 = (x, (3 * x - 1) / 2) ∧ C04EvenLoops.mirrorStep^[4] p0 = ((3 * x - 1) / 2, 2 * x - 1) ∧ C04EvenLoops.mirrorStep^[5] p0 = p0",
+      "C04EvenLoops.mirror_infinite_five_cycles": "{p : ℕ × ℕ | C04EvenLoops.IsPrimitiveMirrorCycle 5 p}.Infinite",
+      "C04EvenLoops.small_loop_1": "C04EvenLoops.IsPrimitiveCycle 1 (1, 1) ∧ C04EvenLoops.halvingPatternOf true (1, 1) 1 = [2] ∧ [2].sum = 2 ∧ C04EvenLoops.denomD [2] = 1",
+      "C04EvenLoops.small_loop_2": "C04EvenLoops.IsPrimitiveCycle 2 (1, 3) ∧ C04EvenLoops.halvingPatternOf true (1, 3) 2 = [3, 1] ∧ [3, 1].sum = 4 ∧ C04EvenLoops.denomD [3, 1] = 3",
+      "C04EvenLoops.small_loop_54": "C04EvenLoops.IsPrimitiveCycle 54 (109, 615) ∧ C04EvenLoops.halvingPatternOf true (109, 615) 54 = C04EvenLoops.kSmall54 ∧ C04EvenLoops.kSmall54.sum = 91 ∧ C04EvenLoops.denomD C04EvenLoops.kSmall54 = 16638719030521076910129153 ∧ ∀ j < 54, 109 ≤ (C04EvenLoops.step^[j] (109, 615)).1",
+      "C04EvenLoops.small_loop_29": "C04EvenLoops.IsPrimitiveCycle 29 (2199, 6667) ∧ C04EvenLoops.halvingPatternOf true (2199, 6667) 29 = C04EvenLoops.kSmall29 ∧ C04EvenLoops.kSmall29.sum = 48 ∧ C04EvenLoops.denomD C04EvenLoops.kSmall29 = 245020229631 ∧ ∀ j < 29, 2199 ≤ (C04EvenLoops.step^[j] (2199, 6667)).1",
+      "C04EvenLoops.smallest_12_cycle": "C04EvenLoops.IsPrimitiveCycle 12 (768247, 3121313) ∧ C04EvenLoops.halvingPatternOf true (768247, 3121313) 12 = C04EvenLoops.k12 ∧ C04EvenLoops.k12.sum = 20 ∧ (C04EvenLoops.matQ C04EvenLoops.k12).trace = 1048576 ∧ C04EvenLoops.IsUnimodular C04EvenLoops.k12 ∧ C04EvenLoops.denomD C04EvenLoops.k12 = 1 ∧ ∀ j < 12, 768247 ≤ (C04EvenLoops.step^[j] (768247, 3121313)).1",
+      "C04EvenLoops.reversal_twin_12_cycle": "C04EvenLoops.IsPrimitiveCycle 12 (1102001, 4297121) ∧ C04EvenLoops.halvingPatternOf true (1102001, 4297121) 12 = C04EvenLoops.k12Rev ∧ C04EvenLoops.k12Rev.sum = 20 ∧ C04EvenLoops.IsUnimodular C04EvenLoops.k12Rev ∧ C04EvenLoops.denomD C04EvenLoops.k12Rev = 1 ∧ C04EvenLoops.IsCyclicShift C04EvenLoops.k12.reverse C04EvenLoops.k12Rev ∧ ¬C04EvenLoops.IsCyclicShift C04EvenLoops.k12 C04EvenLoops.k12Rev ∧ ∀ j < 12, 1102001 ≤ (C04EvenLoops.step^[j] (1102001, 4297121)).1",
+      "C04EvenLoops.indepSet_12_exact": "(C04EvenLoops.indepSetsCycle 12).card = 322 ∧ C04EvenLoops.lucas 12 = 322 ∧ C04EvenLoops.indepSetSum 12 C04EvenLoops.k12Fn = 2 ^ 20 ∧ C04EvenLoops.indepHist12 = { tot := 322, c8 := 6, c9 := 47, c10 := 97, c11 := 71, c12 := 42, c13 := 44, c14 := 15, sp := 2 ^ 20 } ∧ 6 * 2 ^ 8 + 47 * 2 ^ 9 + 97 * 2 ^ 10 + 71 * 2 ^ 11 + 42 * 2 ^ 12 + 44 * 2 ^ 13 + 15 * 2 ^ 14 = 2 ^ 20",
+      "C04EvenLoops.no_unimodular_even_le_10": "∀ {L : ℕ}, Even L → 2 ≤ L → L ≤ 10 → ∀ {ks : List ℕ}, ks.length = L → C04EvenLoops.IsValidPattern ks → ¬C04EvenLoops.IsUnimodular ks",
+      "C04EvenLoops.unimodular_L12_classification": "∀ {ks : List ℕ}, ks.length = 12 → C04EvenLoops.IsValidPattern ks → C04EvenLoops.IsUnimodular ks → C04EvenLoops.IsCyclicShift ks C04EvenLoops.k12 ∨ C04EvenLoops.IsCyclicShift ks C04EvenLoops.k12Rev",
+      "C04EvenLoops.unimodular_cycles_L12_exact": "∀ {p : ℕ × ℕ}, C04EvenLoops.IsCycle 12 p → C04EvenLoops.IsUnimodular (C04EvenLoops.halvingPatternOf true p 12) → (∃ r < 12, C04EvenLoops.step^[r] p = (768247, 3121313)) ∨ ∃ r < 12, C04EvenLoops.step^[r] p = (1102001, 4297121)",
+      "C04EvenLoops.orbits_disjoint_of_ne_min_or_len": "∀ {L₁ L₂ : ℕ} {p₁ p₂ : ℕ × ℕ}, C04EvenLoops.IsPrimitiveCycle L₁ p₁ → (∀ j < L₁, p₁.1 ≤ (C04EvenLoops.step^[j] p₁).1) → C04EvenLoops.IsPrimitiveCycle L₂ p₂ → (∀ j < L₂, p₂.1 ≤ (C04EvenLoops.step^[j] p₂).1) → L₁ ≠ L₂ ∨ p₁.1 ≠ p₂.1 → ¬C04EvenLoops.SameOrbit p₁ p₂",
+      "C04EvenLoops.all_333_loops_verified": "C04EvenLoops.loopsAll333.length = 333 ∧ ∀ w ∈ C04EvenLoops.loopsAll333, C04EvenLoops.IsVerifiedUnimodularLoop w",
+      "C04EvenLoops.all_333_loops_pairwise_disjoint": "List.Pairwise (fun (w₁ w₂ : C04EvenLoops.LoopWitness) => ¬C04EvenLoops.SameOrbit (w₁.a, w₁.b) (w₂.a, w₂.b)) C04EvenLoops.loopsAll333",
+      "C04EvenLoops.exists_primitive_unimodular_cycle_even_12_to_36": "∀ {L : ℕ}, Even L → 12 ≤ L → L ≤ 36 → ∃ (a : ℕ) (b : ℕ) (ks : List ℕ), ks.length = L ∧ C04EvenLoops.IsPrimitiveCycle L (a, b) ∧ C04EvenLoops.halvingPatternOf true (a, b) L = ks ∧ C04EvenLoops.IsUnimodular ks ∧ C04EvenLoops.denomD ks = 1",
+      "C04EvenLoops.headline_L36_cycle": "C04EvenLoops.IsPrimitiveCycle 36 (1460685166063904419, 2328020849736368435) ∧ C04EvenLoops.halvingPatternOf true (1460685166063904419, 2328020849736368435) 36 = C04EvenLoops.k36 ∧ C04EvenLoops.k36.sum = 59 ∧ C04EvenLoops.IsUnimodular C04EvenLoops.k36 ∧ C04EvenLoops.denomD C04EvenLoops.k36 = 1 ∧ 3 ^ 36 < 2 ^ 59 ∧ ∀ j < 36, 1460685166063904419 ≤ (C04EvenLoops.step^[j] (1460685166063904419, 2328020849736368435)).1",
+      "C04EvenLoops.table1_verified_counts_and_mins": "[C04EvenLoops.loops12.length, C04EvenLoops.loops14.length, C04EvenLoops.loops16.length, C04EvenLoops.loops18.length, C04EvenLoops.loops20.length, C04EvenLoops.loops22.length, C04EvenLoops.loops24.length, C04EvenLoops.loops26.length, C04EvenLoops.loops28.length, C04EvenLoops.loops30.length, C04EvenLoops.loops32.length, C04EvenLoops.loops34.length, C04EvenLoops.loops36.length] = [2, 6, 30, 52, 46, 172, 4, 3, 2, 1, 10, 4, 1] ∧ [Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops12.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops14.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops16.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops18.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops20.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops22.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops24.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops26.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops28.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops30.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops32.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops34.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops36.head?] = [some 768247, some 7051559, some 73102551, some 729551789, some 7177273775, some 62398364703, some 918725920319, some 10991570958047, some 148176299432591, some 2042530046742771, some 8934629109185893, some 57655742904218627, some 1460685166063904419]",
+      "C04EvenLoops.reversal_closure_12_to_22": "C04EvenLoops.loops12.length + C04EvenLoops.loops14.length + C04EvenLoops.loops16.length + C04EvenLoops.loops18.length + C04EvenLoops.loops20.length + C04EvenLoops.loops22.length = 308 ∧ (∀ w ∈ C04EvenLoops.loops12, ∃ u ∈ C04EvenLoops.loops12, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ C04EvenLoops.loops14, ∃ u ∈ C04EvenLoops.loops14, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ C04EvenLoops.loops16, ∃ u ∈ C04EvenLoops.loops16, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ C04EvenLoops.loops18, ∃ u ∈ C04EvenLoops.loops18, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ C04EvenLoops.loops20, ∃ u ∈ C04EvenLoops.loops20, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks) ∧ ∀ w ∈ C04EvenLoops.loops22, ∃ u ∈ C04EvenLoops.loops22, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks",
+      "C04EvenLoops.unimodular_odd_neg_rat_fixed_point": "∀ {ks : List ℕ}, 3 ≤ ks.length → Odd ks.length → C04EvenLoops.IsUnimodular ks → ∀ {v : Fin 2 → ℚ}, C04EvenLoops.forwardWalkQ ks 1 v = v → v 0 < 0 ∧ v 1 < 0",
+      "C04EvenLoops.loopsAll333_per_length_bounds": "(∀ w ∈ C04EvenLoops.loops12, w.len = 12 ∧ 768247 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops14, w.len = 14 ∧ 7051559 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops16, w.len = 16 ∧ 73102551 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops18, w.len = 18 ∧ 729551789 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops20, w.len = 20 ∧ 7177273775 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops22, w.len = 22 ∧ 62398364703 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops24, w.len = 24 ∧ 918725920319 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops26, w.len = 26 ∧ 10991570958047 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops28, w.len = 28 ∧ 148176299432591 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops30, w.len = 30 ∧ 2042530046742771 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops32, w.len = 32 ∧ 8934629109185893 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops34, w.len = 34 ∧ 57655742904218627 ≤ w.a) ∧ ∀ w ∈ C04EvenLoops.loops36, w.len = 36 ∧ 1460685166063904419 ≤ w.a",
+      "C04EvenLoops.paper_thm1_criterion": "(∀ {L : ℕ}, 2 ≤ L → ∀ (k : Fin L → ℕ), (∀ (j : Fin L), 1 ≤ k j) → (C04EvenLoops.matQ (List.ofFn k)).trace = ↑(C04EvenLoops.indepSetSum L k) ∧ (C04EvenLoops.indepSetsCycle L).card = C04EvenLoops.lucas L ∧ 2 ^ ((L + 1) / 2) ∣ C04EvenLoops.indepSetSum L k ∧ (C04EvenLoops.indepSetSum L fun (j : Fin L) => k j.rev) = C04EvenLoops.indepSetSum L k) ∧ (∀ {ks : List ℕ}, 2 ≤ ks.length → C04EvenLoops.IsValidPattern ks → 2 ^ ((ks.length + 1) / 2) ∣ (C04EvenLoops.matQ ks).trace ∧ 2 ^ ((ks.length + 1) / 2) ∣ C04EvenLoops.denomD ks - (-1) ^ ks.length ∧ (∀ (r : ℕ), (C04EvenLoops.matQ (ks.rotate r)).trace = (C04EvenLoops.matQ ks).trace) ∧ (C04EvenLoops.matQ ks.reverse).trace = (C04EvenLoops.matQ ks).trace) ∧ ∀ {ks : List ℕ}, 2 ≤ ks.length → C04EvenLoops.IsValidPattern ks → C04EvenLoops.IsPrimitivePattern ks → C04EvenLoops.IsUnimodular ks → (Even ks.length → ∃! p : ℕ × ℕ, C04EvenLoops.IsPrimitiveCycle ks.length p ∧ C04EvenLoops.halvingPatternOf true p ks.length = ks) ∧ (Odd ks.length → (∃! p : ℕ × ℕ, C04EvenLoops.IsPrimitiveMirrorCycle ks.length p ∧ C04EvenLoops.halvingPatternOf false p ks.length = ks) ∧ (∀ {v : Fin 2 → ℚ}, C04EvenLoops.forwardWalkQ ks 1 v = v → v 0 < 0 ∧ v 1 < 0) ∧ ∀ {p : ℕ × ℕ}, C04EvenLoops.IsCycle ks.length p → C04EvenLoops.halvingPatternOf true p ks.length ≠ ks)",
+      "C04EvenLoops.paper_thm2_finiteness": "(∀ {L : ℕ} {p : ℕ × ℕ}, C04EvenLoops.IsCycle L p → 0 < C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf true p L) ∧ 3 ^ L < 2 ^ (C04EvenLoops.halvingPatternOf true p L).sum) ∧ (∀ {L : ℕ} {p : ℕ × ℕ}, C04EvenLoops.IsMirrorCycle L p → C04EvenLoops.denomD (C04EvenLoops.halvingPatternOf false p L) < 0) ∧ (∀ (L : ℕ), 1 ≤ L → {p : ℕ × ℕ | C04EvenLoops.IsCycle L p}.Finite) ∧ ∀ {ks : List ℕ}, 2 ≤ ks.length → C04EvenLoops.IsUnimodular ks → ks.sum ≤ ks.length + C04EvenLoops.lucas ks.length - 1",
+      "C04EvenLoops.paper_prop3_mirror_contrast": "(∀ {K : ℕ},\n    11 ≤ K →\n      K % 10 = 1 →\n        have x := C04EvenLoops.mirrorParam K;\n        have p0 := (2 * x - 1, 1);\n        11 ∣ 2 ^ (K + 1) + 7 ∧ 11 * x = 2 ^ (K + 1) + 7 ∧ x % 8 = 5 ∧ C04EvenLoops.IsPrimitiveMirrorCycle 5 p0 ∧ C04EvenLoops.halvingPatternOf false p0 5 = [1, 1, 1, 1, K] ∧ C04EvenLoops.denomD [1, 1, 1, 1, K] = -121 ∧ C04EvenLoops.mirrorStep p0 = (1, x) ∧ C04EvenLoops.mirrorStep^[2] p0 = (x, x) ∧ C04EvenLoops.mirrorStep^[3] p0 = (x, (3 * x - 1) / 2) ∧ C04EvenLoops.mirrorStep^[4] p0 = ((3 * x - 1) / 2, 2 * x - 1) ∧ C04EvenLoops.mirrorStep^[5] p0 = p0) ∧\n  {p : ℕ × ℕ | C04EvenLoops.IsPrimitiveMirrorCycle 5 p}.Infinite",
+      "C04EvenLoops.paper_prop4_witness_12_and_census_le_12": "(C04EvenLoops.IsPrimitiveCycle 12 (768247, 3121313) ∧ C04EvenLoops.halvingPatternOf true (768247, 3121313) 12 = C04EvenLoops.k12 ∧ C04EvenLoops.k12.sum = 20 ∧ (C04EvenLoops.matQ C04EvenLoops.k12).trace = 1048576 ∧ C04EvenLoops.IsUnimodular C04EvenLoops.k12 ∧ C04EvenLoops.denomD C04EvenLoops.k12 = 1 ∧ ∀ j < 12, 768247 ≤ (C04EvenLoops.step^[j] (768247, 3121313)).1) ∧ ((C04EvenLoops.indepSetsCycle 12).card = 322 ∧ C04EvenLoops.lucas 12 = 322 ∧ C04EvenLoops.indepSetSum 12 C04EvenLoops.k12Fn = 2 ^ 20) ∧ (2 + C04EvenLoops.lucas 2 - 1 = 4 ∧ 4 + C04EvenLoops.lucas 4 - 1 = 10 ∧ 6 + C04EvenLoops.lucas 6 - 1 = 23 ∧ 8 + C04EvenLoops.lucas 8 - 1 = 54 ∧ 10 + C04EvenLoops.lucas 10 - 1 = 132 ∧ 12 + C04EvenLoops.lucas 12 - 1 = 333) ∧ (∀ {L : ℕ}, Even L → 2 ≤ L → L ≤ 10 → ∀ {ks : List ℕ}, ks.length = L → C04EvenLoops.IsValidPattern ks → ¬C04EvenLoops.IsUnimodular ks) ∧ (C04EvenLoops.IsPrimitiveCycle 12 (1102001, 4297121) ∧ C04EvenLoops.halvingPatternOf true (1102001, 4297121) 12 = C04EvenLoops.k12Rev ∧ C04EvenLoops.k12Rev.sum = 20 ∧ C04EvenLoops.IsUnimodular C04EvenLoops.k12Rev ∧ C04EvenLoops.denomD C04EvenLoops.k12Rev = 1 ∧ C04EvenLoops.IsCyclicShift C04EvenLoops.k12.reverse C04EvenLoops.k12Rev ∧ ¬C04EvenLoops.IsCyclicShift C04EvenLoops.k12 C04EvenLoops.k12Rev ∧ (∀ j < 12, 1102001 ≤ (C04EvenLoops.step^[j] (1102001, 4297121)).1) ∧ ¬C04EvenLoops.SameOrbit (768247, 3121313) (1102001, 4297121)) ∧ ∀ {p : ℕ × ℕ}, C04EvenLoops.IsCycle 12 p → C04EvenLoops.IsUnimodular (C04EvenLoops.halvingPatternOf true p 12) → (∃ r < 12, C04EvenLoops.step^[r] p = (768247, 3121313)) ∨ ∃ r < 12, C04EvenLoops.step^[r] p = (1102001, 4297121)",
+      "C04EvenLoops.paper_prop5_census_36": "(C04EvenLoops.loopsAll333.length = 333 ∧ (∀ w ∈ C04EvenLoops.loopsAll333, C04EvenLoops.IsVerifiedUnimodularLoop w) ∧ List.Pairwise (fun (w₁ w₂ : C04EvenLoops.LoopWitness) => ¬C04EvenLoops.SameOrbit (w₁.a, w₁.b) (w₂.a, w₂.b)) C04EvenLoops.loopsAll333) ∧ (∀ {L : ℕ}, Even L → 12 ≤ L → L ≤ 36 → ∃ (a : ℕ) (b : ℕ) (ks : List ℕ), ks.length = L ∧ C04EvenLoops.IsPrimitiveCycle L (a, b) ∧ C04EvenLoops.halvingPatternOf true (a, b) L = ks ∧ C04EvenLoops.IsUnimodular ks ∧ C04EvenLoops.denomD ks = 1) ∧ ([C04EvenLoops.loops12.length, C04EvenLoops.loops14.length, C04EvenLoops.loops16.length, C04EvenLoops.loops18.length, C04EvenLoops.loops20.length, C04EvenLoops.loops22.length, C04EvenLoops.loops24.length, C04EvenLoops.loops26.length, C04EvenLoops.loops28.length, C04EvenLoops.loops30.length, C04EvenLoops.loops32.length, C04EvenLoops.loops34.length, C04EvenLoops.loops36.length] = [2, 6, 30, 52, 46, 172, 4, 3, 2, 1, 10, 4, 1] ∧ [Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops12.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops14.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops16.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops18.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops20.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops22.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops24.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops26.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops28.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops30.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops32.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops34.head?, Option.map (fun (x : C04EvenLoops.LoopWitness) => x.a) C04EvenLoops.loops36.head?] = [some 768247, some 7051559, some 73102551, some 729551789, some 7177273775, some 62398364703, some 918725920319, some 10991570958047, some 148176299432591, some 2042530046742771, some 8934629109185893, some 57655742904218627, some 1460685166063904419] ∧ (∀ w ∈ C04EvenLoops.loops12, w.len = 12 ∧ 768247 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops14, w.len = 14 ∧ 7051559 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops16, w.len = 16 ∧ 73102551 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops18, w.len = 18 ∧ 729551789 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops20, w.len = 20 ∧ 7177273775 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops22, w.len = 22 ∧ 62398364703 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops24, w.len = 24 ∧ 918725920319 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops26, w.len = 26 ∧ 10991570958047 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops28, w.len = 28 ∧ 148176299432591 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops30, w.len = 30 ∧ 2042530046742771 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops32, w.len = 32 ∧ 8934629109185893 ≤ w.a) ∧ (∀ w ∈ C04EvenLoops.loops34, w.len = 34 ∧ 57655742904218627 ≤ w.a) ∧ ∀ w ∈ C04EvenLoops.loops36, w.len = 36 ∧ 1460685166063904419 ≤ w.a) ∧ (C04EvenLoops.IsPrimitiveCycle 36 (1460685166063904419, 2328020849736368435) ∧ C04EvenLoops.halvingPatternOf true (1460685166063904419, 2328020849736368435) 36 = C04EvenLoops.k36 ∧ C04EvenLoops.k36.sum = 59 ∧ C04EvenLoops.IsUnimodular C04EvenLoops.k36 ∧ C04EvenLoops.denomD C04EvenLoops.k36 = 1 ∧ 3 ^ 36 < 2 ^ 59 ∧ ∀ j < 36, 1460685166063904419 ≤ (C04EvenLoops.step^[j] (1460685166063904419, 2328020849736368435)).1) ∧ C04EvenLoops.loops12.length + C04EvenLoops.loops14.length + C04EvenLoops.loops16.length + C04EvenLoops.loops18.length + C04EvenLoops.loops20.length + C04EvenLoops.loops22.length = 308 ∧ (∀ w ∈ C04EvenLoops.loops12, ∃ u ∈ C04EvenLoops.loops12, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ C04EvenLoops.loops14, ∃ u ∈ C04EvenLoops.loops14, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ C04EvenLoops.loops16, ∃ u ∈ C04EvenLoops.loops16, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ C04EvenLoops.loops18, ∃ u ∈ C04EvenLoops.loops18, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ C04EvenLoops.loops20, ∃ u ∈ C04EvenLoops.loops20, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks) ∧ ∀ w ∈ C04EvenLoops.loops22, ∃ u ∈ C04EvenLoops.loops22, C04EvenLoops.IsCyclicShift w.ks.reverse u.ks"
+    },
+    "statement_sha256": {
+      "C04EvenLoops.main_thm1_trace_formula": "6582797e8dee567f266815de24661531e568804df2937bb1d10fe4ff109847ff",
+      "C04EvenLoops.main_thm1_unimodular_criterion": "98f3dde809a5b18a1f66eb33fa545b482c34479273c6908f7ec15620919e069d",
+      "C04EvenLoops.main_thm2_sign_law_and_jensen": "1dd383a3a6f6f1c98257a8bb72619b8e7cb647a47da32fda8f4ed365c32f1bfd",
+      "C04EvenLoops.main_thm2_per_length_finiteness": "ccc65f50dd06523922f9ec519e1f7e0a60434a753790265d20bceb772a1c7670",
+      "C04EvenLoops.main_thm2_unimodular_sum_cap": "e1edbd01835b2709127ca0a483b21e6715f6deda269af50845cd87e2ca7e78ad",
+      "C04EvenLoops.main_prop3_mirror_five_cycles": "49b5b62dc4ca42d58a730774021da3ff3f2ecdbc4a4cb95360c09b63cf9ff0a8",
+      "C04EvenLoops.main_four_small_loops": "18589ff09b2be90f0ee323ad71491e0ff0977d155411267417284b69e16b1539",
+      "C04EvenLoops.main_prop4_witness_12_and_census_le_12": "6c756c3db6cf01493c29608de18dcaaeed3955a062725f19d09b6d6724e9a6b8",
+      "C04EvenLoops.main_prop5_all_333_even_cycles_through_36": "4cbe363181b46889d402883c4fa8b34c4736c90815f481a4d6273013e7ddbc4e",
+      "C04EvenLoops.trace_matQ_eq_indepSetSum": "d3fddde738c333aaf42c6af4284b07c1ff57831ca043a00482ae1e30fcd88d17",
+      "C04EvenLoops.card_indepSetsCycle_eq_lucas": "03d37014750d4d51286e6699eb6a3713bba1e932b6992081faa3f8db6368dc35",
+      "C04EvenLoops.two_pow_div_indepSetSum": "f0e288380e04b35cc3ac827ef5bbbf3e716a32f3622df8aa4b86fcd8c487dbf5",
+      "C04EvenLoops.indepSetSum_reverse": "167f60b62c39b76939b889083a74f5f15f08d288a52642b036404c897743654c",
+      "C04EvenLoops.two_pow_div_trace_matQ": "df619ecffd7163d7b0e4dd462bb335943ecebc247f0800b20414c2eefb7f3cdf",
+      "C04EvenLoops.denomD_mod_two_pow": "68c8a769faa7a78e68a41112ae160fc7c460a48e79a07a395f2b51ca2d26bc23",
+      "C04EvenLoops.trace_matQ_rotate": "a3abb477ac6c0cfaa5bd9829b69d562985fcd33c4a9756f42a379bd2c0600be2",
+      "C04EvenLoops.trace_matQ_reverse": "794eb6a18792108c6eb3fceab34ba36a47126427b49b7bbe528a56f190521484",
+      "C04EvenLoops.unimodular_criterion": "98f3dde809a5b18a1f66eb33fa545b482c34479273c6908f7ec15620919e069d",
+      "C04EvenLoops.unimodular_criterion_even": "04708b552ce42f318082a6c6a78d6e75909adc513c45c2cc87ebd1172c5308b1",
+      "C04EvenLoops.unimodular_criterion_odd": "0cbfefa4ea042613a7a31abf8f0eee8d8403ae85888f110cc3ad2f724e17e4f5",
+      "C04EvenLoops.unimodular_odd_no_pos_cycle": "7422c2fae116e9d6fd267afa7a5e4c8ecface169753aa7e661b5ccf5c886e7e2",
+      "C04EvenLoops.combinatorial_implies_even_loops": "59f76697eb0d9d716c910d94a863eb42d873fa2f92b99e7cd3cf96a8df271e24",
+      "C04EvenLoops.even_loops_implies_infinite_cycles": "252032fd58689ee0b2394f9e47b54d6ccf14e08aab0b32443ca5822538c73562",
+      "C04EvenLoops.sign_law_pos": "abcbd55a5fd5351ba29a527c45ac03e5f6f4afa30fadfd31821c46bc2d829df5",
+      "C04EvenLoops.sign_law_neg": "0fc977242f56451c3a0fef43205aa2b34de9eaa74b9e03258b03ac7ad95228bd",
+      "C04EvenLoops.two_pow_sum_gt_three_pow": "2aabfe50783d47732db7936450218ebff9e5aea97c4eb23d8dcd5ee439fab6db",
+      "C04EvenLoops.finite_cycles_of_length": "ccc65f50dd06523922f9ec519e1f7e0a60434a753790265d20bceb772a1c7670",
+      "C04EvenLoops.unimodular_sum_le": "e1edbd01835b2709127ca0a483b21e6715f6deda269af50845cd87e2ca7e78ad",
+      "C04EvenLoops.eleven_dvd_two_pow_add_seven": "460b0a66c0ab8959a5aecb4c6d38fe1eca4be2c19ec3e01527cd803412b0229a",
+      "C04EvenLoops.eleven_mul_mirrorParam": "2402d55cdb86faa4ff1ab371e64faf03e5414789c874e4978a24a585403cda37",
+      "C04EvenLoops.denomD_mirror_five": "61cf39909d879584d792b9c18ec9c28758db187f45190c856af0f1cdfab76ce3",
+      "C04EvenLoops.mirror_five_cycle": "3644a119258b0b15ae4ad8a923eb845d9236dd7f66dbf99f9b1af389a566cf4e",
+      "C04EvenLoops.mirror_infinite_five_cycles": "9266369fbf6b18818ec6b8d33007608c615f3b851c0f3773cebeee742b1749eb",
+      "C04EvenLoops.small_loop_1": "f916f85ad898419b3923bcbb4964969e47c3df7507955c1a6e3ee78c336c4cc2",
+      "C04EvenLoops.small_loop_2": "74fe1255c2ae32d23c3c197cfa5bc90acc352cf133efb0863f2d733b1dc44beb",
+      "C04EvenLoops.small_loop_54": "383d9cb6eb20d594470f5f1dd83ee89c95270780dd4cca903b7b55cd58c9d2ab",
+      "C04EvenLoops.small_loop_29": "f0115c92f1907f65ec4296b310d676955cd6d9e96cbb638e5230d3417dd8e407",
+      "C04EvenLoops.smallest_12_cycle": "42a154bb65db254767c603453f107a418129937e7e67bbcc93042440834c7c6f",
+      "C04EvenLoops.reversal_twin_12_cycle": "da88f544d38e3803c8f412d6247d103dface7a13ef07ff4232fb73aa293960c1",
+      "C04EvenLoops.indepSet_12_exact": "8611a10589d26e9349a134695be5bbaa33c347581e01b963e2c590a4cc4aa689",
+      "C04EvenLoops.no_unimodular_even_le_10": "17c8e6f4e507626b46a18e9c1b076ad1dde747be488bbe4496a81306ee448af4",
+      "C04EvenLoops.unimodular_L12_classification": "7b27f1913379f1feac1bc60770b9a56d608ed167158b8bbe7cc66914b2da4cc0",
+      "C04EvenLoops.unimodular_cycles_L12_exact": "311c1ec089245b520c9b4599ebc7c2803e1babbf4b45a422a21de686a95449a6",
+      "C04EvenLoops.orbits_disjoint_of_ne_min_or_len": "fde8c3de7efb03827536aefff8f3439de0d9dfa79512a13268c789bd96fce6ff",
+      "C04EvenLoops.all_333_loops_verified": "e63056afdb4ef3130df0a6b8a20031b3f6938aead9a92b75b4178a5d73bdfcef",
+      "C04EvenLoops.all_333_loops_pairwise_disjoint": "bbf5603a546e5c4d048bd2d1b227e31e4d692390a91e89bfe99b5fcc4fa9d1fd",
+      "C04EvenLoops.exists_primitive_unimodular_cycle_even_12_to_36": "0683676b3b3e681ded0d7493e0d7ce0dcf4702cea1e7e7ee0013c369b3bfeee6",
+      "C04EvenLoops.headline_L36_cycle": "1de1712cbd5ed365cffff164afbb53e36ec5676afd3ff05267291d680bae7962",
+      "C04EvenLoops.table1_verified_counts_and_mins": "a6afcf13efc1e98c431c89da448b9fb7abd66485a36aab3ed50ef085c9f4fc14",
+      "C04EvenLoops.reversal_closure_12_to_22": "60ddc8100472d1a6df724ff0be60649e86e56341dfdf1741b2fb5a9db7c6f735",
+      "C04EvenLoops.unimodular_odd_neg_rat_fixed_point": "c81d74baee9e0d0df0031082ecbcb2767031704c495fea87112f4d4253be127a",
+      "C04EvenLoops.loopsAll333_per_length_bounds": "965ca4dea3545e304ab8746193137e37f1e0e02fec9bc9ecb1d8051be8800ee9",
+      "C04EvenLoops.paper_thm1_criterion": "00b8c8feaa92832b538540b7686b3fe72238482b03fa573657ac22b91a20b577",
+      "C04EvenLoops.paper_thm2_finiteness": "9ec4dcf6a7189563c96ac897dd1204f35f18972770d0e0b5768c59e05927cf86",
+      "C04EvenLoops.paper_prop3_mirror_contrast": "64089cbf929b803083483becd69366054ed30992b37fc31358e5438b4c7c6547",
+      "C04EvenLoops.paper_prop4_witness_12_and_census_le_12": "14abd6432430abd2f5beefb6431f823718e641e4c687ff296ff94cf3db7b5895",
+      "C04EvenLoops.paper_prop5_census_36": "2e542776a8f4cb081c9d7ac1a15f08dd33e0cf52f31e8780887c82a2fccafe8b"
+    },
+    "binders": {
+      "C04EvenLoops.main_thm1_trace_formula": 4,
+      "C04EvenLoops.main_thm1_unimodular_criterion": 5,
+      "C04EvenLoops.main_thm2_sign_law_and_jensen": 0,
+      "C04EvenLoops.main_thm2_per_length_finiteness": 2,
+      "C04EvenLoops.main_thm2_unimodular_sum_cap": 3,
+      "C04EvenLoops.main_prop3_mirror_five_cycles": 0,
+      "C04EvenLoops.main_four_small_loops": 0,
+      "C04EvenLoops.main_prop4_witness_12_and_census_le_12": 0,
+      "C04EvenLoops.main_prop5_all_333_even_cycles_through_36": 0,
+      "C04EvenLoops.trace_matQ_eq_indepSetSum": 3,
+      "C04EvenLoops.card_indepSetsCycle_eq_lucas": 2,
+      "C04EvenLoops.two_pow_div_indepSetSum": 4,
+      "C04EvenLoops.indepSetSum_reverse": 3,
+      "C04EvenLoops.two_pow_div_trace_matQ": 3,
+      "C04EvenLoops.denomD_mod_two_pow": 3,
+      "C04EvenLoops.trace_matQ_rotate": 2,
+      "C04EvenLoops.trace_matQ_reverse": 1,
+      "C04EvenLoops.unimodular_criterion": 5,
+      "C04EvenLoops.unimodular_criterion_even": 6,
+      "C04EvenLoops.unimodular_criterion_odd": 6,
+      "C04EvenLoops.unimodular_odd_no_pos_cycle": 6,
+      "C04EvenLoops.combinatorial_implies_even_loops": 4,
+      "C04EvenLoops.even_loops_implies_infinite_cycles": 1,
+      "C04EvenLoops.sign_law_pos": 3,
+      "C04EvenLoops.sign_law_neg": 3,
+      "C04EvenLoops.two_pow_sum_gt_three_pow": 3,
+      "C04EvenLoops.finite_cycles_of_length": 2,
+      "C04EvenLoops.unimodular_sum_le": 3,
+      "C04EvenLoops.eleven_dvd_two_pow_add_seven": 2,
+      "C04EvenLoops.eleven_mul_mirrorParam": 2,
+      "C04EvenLoops.denomD_mirror_five": 1,
+      "C04EvenLoops.mirror_five_cycle": 3,
+      "C04EvenLoops.mirror_infinite_five_cycles": 0,
+      "C04EvenLoops.small_loop_1": 0,
+      "C04EvenLoops.small_loop_2": 0,
+      "C04EvenLoops.small_loop_54": 0,
+      "C04EvenLoops.small_loop_29": 0,
+      "C04EvenLoops.smallest_12_cycle": 0,
+      "C04EvenLoops.reversal_twin_12_cycle": 0,
+      "C04EvenLoops.indepSet_12_exact": 0,
+      "C04EvenLoops.no_unimodular_even_le_10": 7,
+      "C04EvenLoops.unimodular_L12_classification": 4,
+      "C04EvenLoops.unimodular_cycles_L12_exact": 3,
+      "C04EvenLoops.orbits_disjoint_of_ne_min_or_len": 9,
+      "C04EvenLoops.all_333_loops_verified": 0,
+      "C04EvenLoops.all_333_loops_pairwise_disjoint": 0,
+      "C04EvenLoops.exists_primitive_unimodular_cycle_even_12_to_36": 4,
+      "C04EvenLoops.headline_L36_cycle": 0,
+      "C04EvenLoops.table1_verified_counts_and_mins": 0,
+      "C04EvenLoops.reversal_closure_12_to_22": 0,
+      "C04EvenLoops.unimodular_odd_neg_rat_fixed_point": 6,
+      "C04EvenLoops.loopsAll333_per_length_bounds": 0,
+      "C04EvenLoops.paper_thm1_criterion": 0,
+      "C04EvenLoops.paper_thm2_finiteness": 0,
+      "C04EvenLoops.paper_prop3_mirror_contrast": 0,
+      "C04EvenLoops.paper_prop4_witness_12_and_census_le_12": 0,
+      "C04EvenLoops.paper_prop5_census_36": 0
+    },
+    "nonvacuity": {
+      "C04EvenLoops.main_thm1_trace_formula": "∃ (L : ℕ) (_ : 2 ≤ L) (k : Fin L → ℕ) (_ : ∀ (j : Fin L), 1 ≤ k j), True",
+      "C04EvenLoops.main_thm1_unimodular_criterion": "∃ (ks : List ℕ) (_ : 2 ≤ ks.length) (_ : C04EvenLoops.IsValidPattern ks) (_ : C04EvenLoops.IsPrimitivePattern ks) (_ : C04EvenLoops.IsUnimodular ks), True",
+      "C04EvenLoops.main_thm2_sign_law_and_jensen": "True",
+      "C04EvenLoops.main_thm2_per_length_finiteness": "∃ (L : ℕ) (_ : 1 ≤ L), True",
+      "C04EvenLoops.main_thm2_unimodular_sum_cap": "∃ (ks : List ℕ) (_ : 2 ≤ ks.length) (_ : C04EvenLoops.IsUnimodular ks), True",
+      "C04EvenLoops.main_prop3_mirror_five_cycles": "True",
+      "C04EvenLoops.main_four_small_loops": "True",
+      "C04EvenLoops.main_prop4_witness_12_and_census_le_12": "True",
+      "C04EvenLoops.main_prop5_all_333_even_cycles_through_36": "True",
+      "C04EvenLoops.trace_matQ_eq_indepSetSum": "∃ (L : ℕ) (_ : 2 ≤ L) (k : Fin L → ℕ), True",
+      "C04EvenLoops.card_indepSetsCycle_eq_lucas": "∃ (L : ℕ) (_ : 2 ≤ L), True",
+      "C04EvenLoops.two_pow_div_indepSetSum": "∃ (L : ℕ) (_ : 2 ≤ L) (k : Fin L → ℕ) (_ : ∀ (j : Fin L), 1 ≤ k j), True",
+      "C04EvenLoops.indepSetSum_reverse": "∃ (L : ℕ) (_ : 2 ≤ L) (k : Fin L → ℕ), True",
+      "C04EvenLoops.two_pow_div_trace_matQ": "∃ (ks : List ℕ) (_ : 2 ≤ ks.length) (_ : C04EvenLoops.IsValidPattern ks), True",
+      "C04EvenLoops.denomD_mod_two_pow": "∃ (ks : List ℕ) (_ : 2 ≤ ks.length) (_ : C04EvenLoops.IsValidPattern ks), True",
+      "C04EvenLoops.trace_matQ_rotate": "∃ (ks : List ℕ) (r : ℕ), True",
+      "C04EvenLoops.trace_matQ_reverse": "∃ (ks : List ℕ), True",
+      "C04EvenLoops.unimodular_criterion": "∃ (ks : List ℕ) (_ : 2 ≤ ks.length) (_ : C04EvenLoops.IsValidPattern ks) (_ : C04EvenLoops.IsPrimitivePattern ks) (_ : C04EvenLoops.IsUnimodular ks), True",
+      "C04EvenLoops.unimodular_criterion_even": "∃ (ks : List ℕ) (_ : 2 ≤ ks.length) (_ : Even ks.length) (_ : C04EvenLoops.IsValidPattern ks) (_ : C04EvenLoops.IsPrimitivePattern ks) (_ : C04EvenLoops.IsUnimodular ks), True",
+      "C04EvenLoops.unimodular_criterion_odd": "∃ (ks : List ℕ) (_ : 3 ≤ ks.length) (_ : Odd ks.length) (_ : C04EvenLoops.IsValidPattern ks) (_ : C04EvenLoops.IsPrimitivePattern ks) (_ : C04EvenLoops.IsUnimodular ks), True",
+      "C04EvenLoops.unimodular_odd_no_pos_cycle": "∃ (ks : List ℕ) (_ : 3 ≤ ks.length) (_ : Odd ks.length) (_ : C04EvenLoops.IsUnimodular ks) (p : ℕ × ℕ) (_ : C04EvenLoops.IsCycle ks.length p), True",
+      "C04EvenLoops.combinatorial_implies_even_loops": "∃ (_ : C04EvenLoops.C04CombinatorialConjecture) (L : ℕ) (_ : Even L) (_ : 12 ≤ L), True",
+      "C04EvenLoops.even_loops_implies_infinite_cycles": "∃ (_ : C04EvenLoops.C04EvenLoopsConjecture), True",
+      "C04EvenLoops.sign_law_pos": "∃ (L : ℕ) (p : ℕ × ℕ) (_ : C04EvenLoops.IsCycle L p), True",
+      "C04EvenLoops.sign_law_neg": "∃ (L : ℕ) (p : ℕ × ℕ) (_ : C04EvenLoops.IsMirrorCycle L p), True",
+      "C04EvenLoops.two_pow_sum_gt_three_pow": "∃ (L : ℕ) (p : ℕ × ℕ) (_ : C04EvenLoops.IsCycle L p), True",
+      "C04EvenLoops.finite_cycles_of_length": "∃ (L : ℕ) (_ : 1 ≤ L), True",
+      "C04EvenLoops.unimodular_sum_le": "∃ (ks : List ℕ) (_ : 2 ≤ ks.length) (_ : C04EvenLoops.IsUnimodular ks), True",
+      "C04EvenLoops.eleven_dvd_two_pow_add_seven": "∃ (K : ℕ) (_ : K % 10 = 1), True",
+      "C04EvenLoops.eleven_mul_mirrorParam": "∃ (K : ℕ) (_ : K % 10 = 1), True",
+      "C04EvenLoops.denomD_mirror_five": "∃ (K : ℕ), True",
+      "C04EvenLoops.mirror_five_cycle": "∃ (K : ℕ) (_ : 11 ≤ K) (_ : K % 10 = 1), True",
+      "C04EvenLoops.mirror_infinite_five_cycles": "True",
+      "C04EvenLoops.small_loop_1": "True",
+      "C04EvenLoops.small_loop_2": "True",
+      "C04EvenLoops.small_loop_54": "True",
+      "C04EvenLoops.small_loop_29": "True",
+      "C04EvenLoops.smallest_12_cycle": "True",
+      "C04EvenLoops.reversal_twin_12_cycle": "True",
+      "C04EvenLoops.indepSet_12_exact": "True",
+      "C04EvenLoops.no_unimodular_even_le_10": "∃ (L : ℕ) (_ : Even L) (_ : 2 ≤ L) (_ : L ≤ 10) (ks : List ℕ) (_ : ks.length = L) (_ : C04EvenLoops.IsValidPattern ks), True",
+      "C04EvenLoops.unimodular_L12_classification": "∃ (ks : List ℕ) (_ : ks.length = 12) (_ : C04EvenLoops.IsValidPattern ks) (_ : C04EvenLoops.IsUnimodular ks), True",
+      "C04EvenLoops.unimodular_cycles_L12_exact": "∃ (p : ℕ × ℕ) (_ : C04EvenLoops.IsCycle 12 p) (_ : C04EvenLoops.IsUnimodular (C04EvenLoops.halvingPatternOf true p 12)), True",
+      "C04EvenLoops.orbits_disjoint_of_ne_min_or_len": "∃ (L₁ : ℕ) (L₂ : ℕ) (p₁ : ℕ × ℕ) (p₂ : ℕ × ℕ) (_ : C04EvenLoops.IsPrimitiveCycle L₁ p₁) (_ : ∀ j < L₁, p₁.1 ≤ (C04EvenLoops.step^[j] p₁).1) (_ : C04EvenLoops.IsPrimitiveCycle L₂ p₂) (_ : ∀ j < L₂, p₂.1 ≤ (C04EvenLoops.step^[j] p₂).1) (_ : L₁ ≠ L₂ ∨ p₁.1 ≠ p₂.1), True",
+      "C04EvenLoops.all_333_loops_verified": "True",
+      "C04EvenLoops.all_333_loops_pairwise_disjoint": "True",
+      "C04EvenLoops.exists_primitive_unimodular_cycle_even_12_to_36": "∃ (L : ℕ) (_ : Even L) (_ : 12 ≤ L) (_ : L ≤ 36), True",
+      "C04EvenLoops.headline_L36_cycle": "True",
+      "C04EvenLoops.table1_verified_counts_and_mins": "True",
+      "C04EvenLoops.reversal_closure_12_to_22": "True",
+      "C04EvenLoops.unimodular_odd_neg_rat_fixed_point": "∃ (ks : List ℕ) (_ : 3 ≤ ks.length) (_ : Odd ks.length) (_ : C04EvenLoops.IsUnimodular ks) (v : Fin 2 → ℚ) (_ : C04EvenLoops.forwardWalkQ ks 1 v = v), True",
+      "C04EvenLoops.loopsAll333_per_length_bounds": "True",
+      "C04EvenLoops.paper_thm1_criterion": "True",
+      "C04EvenLoops.paper_thm2_finiteness": "True",
+      "C04EvenLoops.paper_prop3_mirror_contrast": "True",
+      "C04EvenLoops.paper_prop4_witness_12_and_census_le_12": "True",
+      "C04EvenLoops.paper_prop5_census_36": "True"
+    },
+    "witnesses": {},
+    "surface": [
+      "C04EvenLoops.lucas",
+      "C04EvenLoops.indepSetsCycle",
+      "C04EvenLoops.instDecidableIsIndepSetCycle",
+      "C04EvenLoops.IsIndepSetCycle",
+      "C04EvenLoops.indepSetSum",
+      "C04EvenLoops.matQ",
+      "C04EvenLoops.matN",
+      "C04EvenLoops.halvingPatternOf",
+      "C04EvenLoops.stepOf",
+      "C04EvenLoops.mirrorStep",
+      "C04EvenLoops.oddPart",
+      "C04EvenLoops.v2",
+      "C04EvenLoops.step",
+      "C04EvenLoops.stepExpOf",
+      "C04EvenLoops.stepNumOf",
+      "C04EvenLoops.IsPrimitiveCycleOf",
+      "C04EvenLoops.IsCycleOf",
+      "C04EvenLoops.IsOddPair",
+      "C04EvenLoops.IsUnimodular",
+      "C04EvenLoops.IsPrimitivePattern",
+      "C04EvenLoops.IsValidPattern",
+      "C04EvenLoops.IsMirrorCycle",
+      "C04EvenLoops.denomD",
+      "C04EvenLoops.IsCycle",
+      "C04EvenLoops.mirrorParam",
+      "C04EvenLoops.IsPrimitiveMirrorCycle",
+      "C04EvenLoops.IsPrimitiveCycle",
+      "C04EvenLoops.k12Fn",
+      "C04EvenLoops.k12",
+      "C04EvenLoops.LoopWitness",
+      "C04EvenLoops.LoopWitness.mk",
+      "C04EvenLoops.SameOrbit",
+      "C04EvenLoops.IsVerifiedUnimodularLoop",
+      "C04EvenLoops.loopsAll333",
+      "C04EvenLoops.loops36",
+      "C04EvenLoops.loops34",
+      "C04EvenLoops.loops32",
+      "C04EvenLoops.loops30",
+      "C04EvenLoops.loops28",
+      "C04EvenLoops.loops26",
+      "C04EvenLoops.loops24",
+      "C04EvenLoops.loops22",
+      "C04EvenLoops.loops22_18",
+      "C04EvenLoops.loops22_17",
+      "C04EvenLoops.loops22_16",
+      "C04EvenLoops.loops22_15",
+      "C04EvenLoops.loops22_14",
+      "C04EvenLoops.loops22_13",
+      "C04EvenLoops.loops22_12",
+      "C04EvenLoops.loops22_11",
+      "C04EvenLoops.loops22_10",
+      "C04EvenLoops.loops22_9",
+      "C04EvenLoops.loops22_8",
+      "C04EvenLoops.loops22_7",
+      "C04EvenLoops.loops22_6",
+      "C04EvenLoops.loops22_5",
+      "C04EvenLoops.loops22_4",
+      "C04EvenLoops.loops22_3",
+      "C04EvenLoops.loops22_2",
+      "C04EvenLoops.loops22_1",
+      "C04EvenLoops.loops20",
+      "C04EvenLoops.loops20_5",
+      "C04EvenLoops.loops20_4",
+      "C04EvenLoops.loops20_3",
+      "C04EvenLoops.loops20_2",
+      "C04EvenLoops.loops20_1",
+      "C04EvenLoops.loops18",
+      "C04EvenLoops.loops18_6",
+      "C04EvenLoops.loops18_5",
+      "C04EvenLoops.loops18_4",
+      "C04EvenLoops.loops18_3",
+      "C04EvenLoops.loops18_2",
+      "C04EvenLoops.loops18_1",
+      "C04EvenLoops.loops16",
+      "C04EvenLoops.loops16_3",
+      "C04EvenLoops.loops16_2",
+      "C04EvenLoops.loops16_1",
+      "C04EvenLoops.loops14",
+      "C04EvenLoops.loops12",
+      "C04EvenLoops.C04EvenLoopsConjecture",
+      "C04EvenLoops.C04CombinatorialConjecture",
+      "C04EvenLoops.kSmall54",
+      "C04EvenLoops.kSmall29",
+      "C04EvenLoops.IsCyclicShift",
+      "C04EvenLoops.k12Rev",
+      "C04EvenLoops.Hist9.mk",
+      "C04EvenLoops.Hist9",
+      "C04EvenLoops.indepHist12",
+      "C04EvenLoops.indepHistTree",
+      "C04EvenLoops.Hist9.add",
+      "C04EvenLoops.k36",
+      "C04EvenLoops.forwardWalkQ",
+      "C04EvenLoops.forwardStepQ",
+      "C04EvenLoops.matNQ"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "C04EvenLoops.IsIndepSetCycle",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "C04EvenLoops.IsOddPair",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.denomD_mod_two_pow",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "C04EvenLoops.eleven_dvd_two_pow_add_seven",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "C04EvenLoops.eleven_mul_mirrorParam",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.forwardStepQ",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Rat",
+          "Inv.inv",
+          "Inv.inv at Rat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "C04EvenLoops.indepSetSum",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "C04EvenLoops.instDecidableIsIndepSetCycle",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "C04EvenLoops.main_prop3_mirror_five_cycles",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "C04EvenLoops.main_prop3_mirror_five_cycles",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.main_thm1_trace_formula",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "C04EvenLoops.main_thm2_unimodular_sum_cap",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.mirrorParam",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "C04EvenLoops.mirrorStep",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.mirror_five_cycle",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "C04EvenLoops.mirror_five_cycle",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "C04EvenLoops.mirror_five_cycle",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.oddPart",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.paper_prop3_mirror_contrast",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "C04EvenLoops.paper_prop3_mirror_contrast",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "C04EvenLoops.paper_prop3_mirror_contrast",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "C04EvenLoops.paper_prop4_witness_12_and_census_le_12",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.paper_thm1_criterion",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "C04EvenLoops.paper_thm2_finiteness",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "C04EvenLoops.stepNumOf",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.two_pow_div_indepSetSum",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.two_pow_div_trace_matQ",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "C04EvenLoops.unimodular_sum_le",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.v2",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "C04EvenLoops.v2",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "division_operator",
+        "declaration": "C04EvenLoops.v2.eq_def",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "C04EvenLoops.v2.eq_def",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": []
+  },
+  "target": "C04EvenLoops",
+  "spec_file": "Challenge.lean",
+  "sanity_file": null,
+  "source_doc": null,
+  "source_files": 13,
+  "sources_sha256": "512aafb62ce7913277e13898c67538a38bc93e03b5abaa79fb7a4778b8d06515",
+  "per_file_sha256": {
+    "C04EvenLoops.lean": "a4066c63c69af926cddd6f593c174b67b03930e91a1c441559968d697a2a4467",
     "C04EvenLoops/Census36.lean": "1e2cb45ef4e270540ed6e61397d2515a7ad44399e5ef00b975be6fe50efb11fc",
+    "C04EvenLoops/Census36Data.lean": "4e39a44760221873afded4b06aa8b2bc319562b651d2048f8612b4c634be8a09",
+    "C04EvenLoops/Criterion.lean": "04b785aea9d03e8d423870b1bb84339d6fccda8a3f7932147a34605b160719a7",
+    "C04EvenLoops/Defs.lean": "0eaca99357d1ec26fb8f2d946187e55a65e16aa03b9ca6c7f3a8f23b6c5adc14",
+    "C04EvenLoops/Finiteness.lean": "b310c9ba60f79f1377069ce07138ff49208e486292594ba3a10e8d34cd463b08",
     "C04EvenLoops/Main.lean": "5337ff8adbbe5ba72acf2564fb3ab2bbf985afd49fff05d61bbef71541c72e72",
-    "C04EvenLoops/PaperDraft3.lean": "2e3f2f44b7936da155b9ab8c873685632fe2d6a96ac149338510d43a0fc497a9",
-    "C04EvenLoops/VerifyDraft3.lean": "ca19af4e819831173d0e3a009262a1f1f6f1eb98d45ec77c0953c38329d53ae8",
+    "C04EvenLoops/MirrorContrast.lean": "d910f9593e32d8cd5bbac6ea7acbf721075a02f20abdeba0e658445d2c87cad7",
+    "C04EvenLoops/PaperDraft3.lean": "35370926784f5945835d3e7abed70187b16d2b016cedf321d445b34164b5318d",
+    "C04EvenLoops/UnimodularCensus12.lean": "8ba2218455438bf16c0802295f0fe020e1d53927f2af8b530231a914896c3d22",
+    "C04EvenLoops/Verify.lean": "0892073610ae19a627ca459a6825e5f9014d51e17694efdfd7554e167bdb39d3",
+    "C04EvenLoops/VerifyDraft3.lean": "7a4a7785fa22f4626abf36f5294d7af30b8ebfada4eba175ae9362ed0d9110b1",
+    "C04EvenLoops/Witness12AndSmall.lean": "974b13598fc43500144d69811ab76f6f10e2f5edcb09d91646f0a38fedcf2721"
+  },
+  "inputs_sha256": {
+    "C04EvenLoops/VerifyDraft3.lean": "7a4a7785fa22f4626abf36f5294d7af30b8ebfada4eba175ae9362ed0d9110b1",
+    "C04EvenLoops.lean": "a4066c63c69af926cddd6f593c174b67b03930e91a1c441559968d697a2a4467",
+    "C04EvenLoops/Census36.lean": "1e2cb45ef4e270540ed6e61397d2515a7ad44399e5ef00b975be6fe50efb11fc",
+    "C04EvenLoops/Census36Data.lean": "4e39a44760221873afded4b06aa8b2bc319562b651d2048f8612b4c634be8a09",
+    "C04EvenLoops/Criterion.lean": "04b785aea9d03e8d423870b1bb84339d6fccda8a3f7932147a34605b160719a7",
+    "C04EvenLoops/Defs.lean": "0eaca99357d1ec26fb8f2d946187e55a65e16aa03b9ca6c7f3a8f23b6c5adc14",
+    "C04EvenLoops/Finiteness.lean": "b310c9ba60f79f1377069ce07138ff49208e486292594ba3a10e8d34cd463b08",
+    "C04EvenLoops/Main.lean": "5337ff8adbbe5ba72acf2564fb3ab2bbf985afd49fff05d61bbef71541c72e72",
+    "C04EvenLoops/MirrorContrast.lean": "d910f9593e32d8cd5bbac6ea7acbf721075a02f20abdeba0e658445d2c87cad7",
+    "C04EvenLoops/PaperDraft3.lean": "35370926784f5945835d3e7abed70187b16d2b016cedf321d445b34164b5318d",
+    "C04EvenLoops/UnimodularCensus12.lean": "8ba2218455438bf16c0802295f0fe020e1d53927f2af8b530231a914896c3d22",
+    "C04EvenLoops/Witness12AndSmall.lean": "974b13598fc43500144d69811ab76f6f10e2f5edcb09d91646f0a38fedcf2721",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8"
+    "lake-manifest.json": "787d199fb3d0a52c5b1b559697f6792917b2d644efa6c8d768c7ea441319d750"
+  },
+  "per_file_code_signatures": {
+    "C04EvenLoops.lean": {
+      "code_sha256": "378b67343f7173c50c1e698f4ddbd81b42325a01c179cafef5444dad11f0c78d",
+      "code_lines": 11,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/Census36.lean": {
+      "code_sha256": "4d2672e16882b101acf210523edfc634853d4485245857cc85b40786883737a2",
+      "code_lines": 549,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          176,
+          false,
+          "mod_doc"
+        ],
+        [
+          176,
+          false,
+          "decl_doc"
+        ],
+        [
+          251,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          283,
+          false,
+          "mod_doc"
+        ],
+        [
+          283,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          321,
+          false,
+          "decl_doc"
+        ],
+        [
+          339,
+          false,
+          "decl_doc"
+        ],
+        [
+          361,
+          false,
+          "mod_doc"
+        ],
+        [
+          361,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          416,
+          false,
+          "decl_doc"
+        ],
+        [
+          467,
+          false,
+          "decl_doc"
+        ],
+        [
+          503,
+          false,
+          "mod_doc"
+        ],
+        [
+          503,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/Census36Data.lean": {
+      "code_sha256": "72e6ede51e0e2ce4cd77fed1622610ed0d8a973de37fe6bd4bf6a51061cba1a0",
+      "code_lines": 521,
+      "doc_slots": [
+        [
+          1,
+          false,
+          "mod_doc"
+        ],
+        [
+          3,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          108,
+          false,
+          "decl_doc"
+        ],
+        [
+          120,
+          false,
+          "decl_doc"
+        ],
+        [
+          124,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          138,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          174,
+          false,
+          "decl_doc"
+        ],
+        [
+          182,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          196,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          220,
+          false,
+          "decl_doc"
+        ],
+        [
+          232,
+          false,
+          "decl_doc"
+        ],
+        [
+          244,
+          false,
+          "decl_doc"
+        ],
+        [
+          256,
+          false,
+          "decl_doc"
+        ],
+        [
+          268,
+          false,
+          "decl_doc"
+        ],
+        [
+          280,
+          false,
+          "decl_doc"
+        ],
+        [
+          292,
+          false,
+          "decl_doc"
+        ],
+        [
+          304,
+          false,
+          "decl_doc"
+        ],
+        [
+          316,
+          false,
+          "decl_doc"
+        ],
+        [
+          328,
+          false,
+          "decl_doc"
+        ],
+        [
+          340,
+          false,
+          "decl_doc"
+        ],
+        [
+          352,
+          false,
+          "decl_doc"
+        ],
+        [
+          364,
+          false,
+          "decl_doc"
+        ],
+        [
+          376,
+          false,
+          "decl_doc"
+        ],
+        [
+          388,
+          false,
+          "decl_doc"
+        ],
+        [
+          392,
+          false,
+          "decl_doc"
+        ],
+        [
+          394,
+          false,
+          "decl_doc"
+        ],
+        [
+          400,
+          false,
+          "decl_doc"
+        ],
+        [
+          405,
+          false,
+          "decl_doc"
+        ],
+        [
+          409,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          424,
+          false,
+          "decl_doc"
+        ],
+        [
+          430,
+          false,
+          "decl_doc"
+        ],
+        [
+          433,
+          false,
+          "decl_doc"
+        ],
+        [
+          447,
+          false,
+          "decl_doc"
+        ],
+        [
+          450,
+          false,
+          "decl_doc"
+        ],
+        [
+          453,
+          false,
+          "decl_doc"
+        ],
+        [
+          459,
+          false,
+          "decl_doc"
+        ],
+        [
+          465,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          472,
+          false,
+          "decl_doc"
+        ],
+        [
+          478,
+          false,
+          "decl_doc"
+        ],
+        [
+          482,
+          false,
+          "decl_doc"
+        ],
+        [
+          484,
+          false,
+          "decl_doc"
+        ],
+        [
+          486,
+          false,
+          "decl_doc"
+        ],
+        [
+          488,
+          false,
+          "decl_doc"
+        ],
+        [
+          490,
+          false,
+          "decl_doc"
+        ],
+        [
+          492,
+          false,
+          "decl_doc"
+        ],
+        [
+          494,
+          false,
+          "decl_doc"
+        ],
+        [
+          496,
+          false,
+          "decl_doc"
+        ],
+        [
+          498,
+          false,
+          "decl_doc"
+        ],
+        [
+          500,
+          false,
+          "decl_doc"
+        ],
+        [
+          502,
+          false,
+          "decl_doc"
+        ],
+        [
+          504,
+          false,
+          "decl_doc"
+        ],
+        [
+          506,
+          false,
+          "decl_doc"
+        ],
+        [
+          508,
+          false,
+          "decl_doc"
+        ],
+        [
+          510,
+          false,
+          "decl_doc"
+        ],
+        [
+          512,
+          false,
+          "decl_doc"
+        ],
+        [
+          514,
+          false,
+          "decl_doc"
+        ],
+        [
+          516,
+          false,
+          "decl_doc"
+        ],
+        [
+          518,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/Criterion.lean": {
+      "code_sha256": "f06ef7e9dd3bc59aa7ab16e929c22d3cbc55e5dbf201536c8a929b5947009f65",
+      "code_lines": 1332,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          173,
+          false,
+          "decl_doc"
+        ],
+        [
+          282,
+          false,
+          "decl_doc"
+        ],
+        [
+          293,
+          false,
+          "decl_doc"
+        ],
+        [
+          311,
+          false,
+          "decl_doc"
+        ],
+        [
+          322,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          396,
+          false,
+          "decl_doc"
+        ],
+        [
+          421,
+          false,
+          "decl_doc"
+        ],
+        [
+          429,
+          false,
+          "mod_doc"
+        ],
+        [
+          429,
+          false,
+          "decl_doc"
+        ],
+        [
+          434,
+          false,
+          "decl_doc"
+        ],
+        [
+          549,
+          false,
+          "decl_doc"
+        ],
+        [
+          695,
+          false,
+          "mod_doc"
+        ],
+        [
+          695,
+          false,
+          "decl_doc"
+        ],
+        [
+          697,
+          false,
+          "decl_doc"
+        ],
+        [
+          722,
+          false,
+          "decl_doc"
+        ],
+        [
+          738,
+          false,
+          "decl_doc"
+        ],
+        [
+          749,
+          false,
+          "decl_doc"
+        ],
+        [
+          751,
+          false,
+          "decl_doc"
+        ],
+        [
+          754,
+          false,
+          "decl_doc"
+        ],
+        [
+          779,
+          false,
+          "decl_doc"
+        ],
+        [
+          789,
+          false,
+          "decl_doc"
+        ],
+        [
+          806,
+          false,
+          "decl_doc"
+        ],
+        [
+          811,
+          false,
+          "decl_doc"
+        ],
+        [
+          823,
+          false,
+          "decl_doc"
+        ],
+        [
+          845,
+          false,
+          "decl_doc"
+        ],
+        [
+          847,
+          false,
+          "decl_doc"
+        ],
+        [
+          850,
+          false,
+          "decl_doc"
+        ],
+        [
+          852,
+          false,
+          "decl_doc"
+        ],
+        [
+          855,
+          false,
+          "decl_doc"
+        ],
+        [
+          904,
+          false,
+          "decl_doc"
+        ],
+        [
+          928,
+          false,
+          "decl_doc"
+        ],
+        [
+          958,
+          false,
+          "decl_doc"
+        ],
+        [
+          997,
+          false,
+          "decl_doc"
+        ],
+        [
+          1012,
+          false,
+          "decl_doc"
+        ],
+        [
+          1054,
+          false,
+          "decl_doc"
+        ],
+        [
+          1142,
+          false,
+          "decl_doc"
+        ],
+        [
+          1269,
+          false,
+          "decl_doc"
+        ],
+        [
+          1273,
+          false,
+          "decl_doc"
+        ],
+        [
+          1279,
+          false,
+          "decl_doc"
+        ],
+        [
+          1309,
+          false,
+          "mod_doc"
+        ],
+        [
+          1309,
+          false,
+          "decl_doc"
+        ],
+        [
+          1316,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/Defs.lean": {
+      "code_sha256": "c1b3a8d0da068f1f047bd0679e0531114647a2b9dfb8d86beb8ec93a01b11175",
+      "code_lines": 285,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          97,
+          false,
+          "mod_doc"
+        ],
+        [
+          97,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          154,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "decl_doc"
+        ],
+        [
+          157,
+          false,
+          "decl_doc"
+        ],
+        [
+          158,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "mod_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "decl_doc"
+        ],
+        [
+          185,
+          false,
+          "decl_doc"
+        ],
+        [
+          193,
+          false,
+          "decl_doc"
+        ],
+        [
+          195,
+          false,
+          "decl_doc"
+        ],
+        [
+          197,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          216,
+          false,
+          "mod_doc"
+        ],
+        [
+          216,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          223,
+          false,
+          "decl_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ],
+        [
+          276,
+          false,
+          "mod_doc"
+        ],
+        [
+          276,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/Finiteness.lean": {
+      "code_sha256": "d69386291ffabc5b55b8d3cbfd9eb1b980d14bef4a47f2126e60c1ae05ebf755",
+      "code_lines": 1026,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ],
+        [
+          242,
+          false,
+          "mod_doc"
+        ],
+        [
+          249,
+          false,
+          "decl_doc"
+        ],
+        [
+          345,
+          false,
+          "mod_doc"
+        ],
+        [
+          345,
+          false,
+          "decl_doc"
+        ],
+        [
+          374,
+          false,
+          "decl_doc"
+        ],
+        [
+          433,
+          false,
+          "decl_doc"
+        ],
+        [
+          470,
+          false,
+          "decl_doc"
+        ],
+        [
+          493,
+          false,
+          "decl_doc"
+        ],
+        [
+          526,
+          false,
+          "decl_doc"
+        ],
+        [
+          543,
+          false,
+          "decl_doc"
+        ],
+        [
+          868,
+          false,
+          "decl_doc"
+        ],
+        [
+          871,
+          false,
+          "mod_doc"
+        ],
+        [
+          891,
+          false,
+          "decl_doc"
+        ],
+        [
+          966,
+          false,
+          "decl_doc"
+        ],
+        [
+          993,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/Main.lean": {
+      "code_sha256": "c006fbf821718d5666ab4fce9de704b6a11f4dfbcf29a6415c0c2e88ff905005",
+      "code_lines": 69,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/MirrorContrast.lean": {
+      "code_sha256": "963d85b02cca10b7e4997f37bf069dd424cf04e3fd12d1f0ad347abda56d04eb",
+      "code_lines": 146,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/PaperDraft3.lean": {
+      "code_sha256": "e07e801c4c2c66b363e7d79dd71af2344dbf7b662838d009b411f48c12271d82",
+      "code_lines": 276,
+      "doc_slots": [
+        [
+          11,
+          false,
+          "mod_doc"
+        ],
+        [
+          13,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "mod_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "mod_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ],
+        [
+          87,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          118,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          220,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/UnimodularCensus12.lean": {
+      "code_sha256": "842d2b9fc5c78fc5e91aad29f9068232dca07376970016cc529d7c1a7ab7396e",
+      "code_lines": 791,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "mod_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          150,
+          false,
+          "decl_doc"
+        ],
+        [
+          159,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          255,
+          false,
+          "decl_doc"
+        ],
+        [
+          259,
+          false,
+          "decl_doc"
+        ],
+        [
+          357,
+          false,
+          "decl_doc"
+        ],
+        [
+          417,
+          false,
+          "decl_doc"
+        ],
+        [
+          455,
+          false,
+          "decl_doc"
+        ],
+        [
+          491,
+          false,
+          "decl_doc"
+        ],
+        [
+          516,
+          false,
+          "mod_doc"
+        ],
+        [
+          546,
+          false,
+          "decl_doc"
+        ],
+        [
+          557,
+          false,
+          "mod_doc"
+        ],
+        [
+          557,
+          false,
+          "decl_doc"
+        ],
+        [
+          560,
+          false,
+          "decl_doc"
+        ],
+        [
+          602,
+          false,
+          "decl_doc"
+        ],
+        [
+          646,
+          false,
+          "decl_doc"
+        ],
+        [
+          744,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/Verify.lean": {
+      "code_sha256": "06cf4dac8c765a39fb22e02174dab0522bbf23055db0af21878bf5218a7d5389",
+      "code_lines": 195,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/VerifyDraft3.lean": {
+      "code_sha256": "a7a2dfc9b4f0b541924dfaedcf3c72b201f403aac660aa46aab8ba05c6d646db",
+      "code_lines": 195,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "C04EvenLoops/Witness12AndSmall.lean": {
+      "code_sha256": "372f212a2ddda28832547f13c9103e58836c73addd864bbba95ad4ff03d4afaf",
+      "code_lines": 451,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          73,
+          false,
+          "mod_doc"
+        ],
+        [
+          73,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          107,
+          false,
+          "decl_doc"
+        ],
+        [
+          168,
+          false,
+          "decl_doc"
+        ],
+        [
+          184,
+          false,
+          "decl_doc"
+        ],
+        [
+          203,
+          false,
+          "decl_doc"
+        ],
+        [
+          225,
+          false,
+          "mod_doc"
+        ],
+        [
+          225,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          248,
+          false,
+          "decl_doc"
+        ],
+        [
+          258,
+          false,
+          "decl_doc"
+        ],
+        [
+          268,
+          false,
+          "mod_doc"
+        ],
+        [
+          268,
+          false,
+          "decl_doc"
+        ],
+        [
+          278,
+          false,
+          "decl_doc"
+        ],
+        [
+          284,
+          false,
+          "mod_doc"
+        ],
+        [
+          284,
+          false,
+          "decl_doc"
+        ],
+        [
+          285,
+          false,
+          "decl_doc"
+        ],
+        [
+          286,
+          false,
+          "decl_doc"
+        ],
+        [
+          289,
+          false,
+          "decl_doc"
+        ],
+        [
+          303,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "decl_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ],
+        [
+          350,
+          false,
+          "mod_doc"
+        ],
+        [
+          350,
+          false,
+          "decl_doc"
+        ],
+        [
+          351,
+          false,
+          "decl_doc"
+        ],
+        [
+          362,
+          false,
+          "decl_doc"
+        ],
+        [
+          365,
+          false,
+          "decl_doc"
+        ],
+        [
+          385,
+          false,
+          "decl_doc"
+        ],
+        [
+          387,
+          false,
+          "decl_doc"
+        ],
+        [
+          389,
+          false,
+          "decl_doc"
+        ],
+        [
+          406,
+          false,
+          "mod_doc"
+        ],
+        [
+          406,
+          false,
+          "decl_doc"
+        ],
+        [
+          423,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "787d199fb3d0a52c5b1b559697f6792917b2d644efa6c8d768c7ea441319d750",
+    "lakefile.toml": "8896cd314b5b97655ae9da4ce5d1b1acf7297e07b1b59b4ec952333319a6b087"
+  },
+  "allow_native_decide": false,
+  "audit": null,
+  "sanity": null,
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "reader_sha256": "787d199fb3d0a52c5b1b559697f6792917b2d644efa6c8d768c7ea441319d750",
+      "reason": "manifest-name-sync"
+    }
   }
 }
