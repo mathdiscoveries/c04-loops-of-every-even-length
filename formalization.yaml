@@ -181,3 +181,5 @@ alignment:
       informal: "Formalized theorem `loopsAll333_per_length_bounds`: proves for every even length L = 12, 14, ..., 36 and every archived witness w in loopsL that w.len = L and min_L <= w.a, establishing attained per-length minimality of Table 1's least elements across all 333 archived witnesses."
     - name: "reversal_closure_12_to_22"
       informal: "Formalized theorem `reversal_closure_12_to_22` (: (loops12.length + loops14.length + loops16.length + loops18.length + loops20.length + loops22.length = 308) ∧ (∀ w ∈ loops12, ∃ u ∈ loops12, IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ loops14, ∃ u ∈ loops14, IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ loops16, ∃ u ∈ loops16, IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ loops18, ∃ u ∈ loops18, IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ loops20, ∃ u ∈ loops20, IsCyclicShift w.ks.reverse u.ks) ∧ (∀ w ∈ loops22, ∃ u ∈ loops22, IsCyclicShift w.ks.reverse u.ks))."
+
+acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to Richard K. Guy and cited authors in sources."

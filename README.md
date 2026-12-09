@@ -17,7 +17,7 @@ lake build
 
 ## Prior Work and Antecedents
 
-- **Richard K. Guy**, *"Unsolved Problems in Number Theory"* (`https://doi.org/10.1007/978-0-387-26677-0`) — Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Standard reference compendium on unsolved Collatz-type and recurrence problems.
+- **Richard K. Guy**, *"Unsolved Problems in Number Theory"* ([doi:10.1007/978-0-387-26677-0](https://doi.org/10.1007/978-0-387-26677-0)) — Background source that poses the problem or supplies definitions used in this formalization (distinct from the companion paper presenting the proof). Standard reference compendium on unsolved Collatz-type and recurrence problems.
 
 ## Provenance and Review Status
 
