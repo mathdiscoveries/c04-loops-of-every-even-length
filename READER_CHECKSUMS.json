@@ -1,7 +1,15 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its source digest and exact shipped bytes; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged.",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
   "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "91e413289cd840797c6c6d705e3cc35138c6ea2fe3d59613bd6491c7669b0e8c",
+      "source_lines": 33,
+      "reader_sha256": "0b917a7b82ac227c915a15547569a7626339d6cda332b6cbc76d31b6fd1f5564",
+      "reader_lines": 63,
+      "summary": "standalone reader metadata export"
+    },
     {
       "path": "C04EvenLoops/receipt-draft3.json",
       "source_sha256": "d7ec211c104dea24a78f3df02f841d185c8b9800ca78f707e8cf40e0440801b0",
@@ -12,10 +20,10 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "89426bffefd5bc11fdd37a666d38b57180acfd6d61b2cc2486f55accee49eed0",
-      "source_lines": 24,
-      "reader_sha256": "ed2b8ce056d3a69ac82c92a115e9db22c8cdc712d1d9e90341026777321ab61a",
-      "reader_lines": 26,
+      "source_sha256": "f787849b71d6d5667115d15a41ac89162abeb553372e790030a8db12a448e4cd",
+      "source_lines": 33,
+      "reader_sha256": "baca034c4624b7ea65baef349416345aeeff3b7f00982e44635096a8a8d3766f",
+      "reader_lines": 35,
       "summary": "reader checksum note added"
     },
     {
