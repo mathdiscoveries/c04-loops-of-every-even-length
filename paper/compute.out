@@ -1,0 +1,5 @@
+Section 1: 200 random trace checks (L=2..12), 0 mismatches; 63001-pair census (13787 to (1,1), 49214 to (1,3))
+Section 2: 4 small loops verified; L=12 witness (768247, 3121313) S=20 tr=1048576 D=1 + twin (1102001, 4297121)
+Section 3: complete unimodular DFS L=2..10 (0 found) and L=12 (2 orbits, 66241 nodes); 322 independent sets sum to 2^20
+Section 4: all 333 unimodular loops (L=12..36) + 20 mirror 5-cycles + 18/18 exponent mutations + 4/4 neighbor collapses + Box 1
+ALL CHECKS PASSED
