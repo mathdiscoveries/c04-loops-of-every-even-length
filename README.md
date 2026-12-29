@@ -27,6 +27,9 @@ lake build
 - **Brandon Avila and Tanya Khovanova**, *"Free Fibonacci sequences"*, Preprint (2014), `arXiv:1403.4614` — $n$-free Fibonacci sequences dividing sums by maximal powers of $n$ (abstract only).
 - **Candace M. Kent**, *"A modified second-order Collatz equation as a mathematical model of bipolar disorder"*, *Springer Proc. Math. Stat.* (2020), 153–166 (`https://doi.org/10.1007/978-3-030-56323-3_13`) — Modified Amleh–Grove–Kent–Ladas second-order Collatz equation (abstract only).
 - **John L. Simons**, *"Cycles of higher-order Collatz sequences"*, *Notes Number Theory Discrete Math.* 28 (2022), no. 1, 48–63 (`https://doi.org/10.7546/nntdm.2022.28.1.48-63`) — Higher-order Collatz recurrence $x_{n+1} = (x_n + 2x_{n-1} + q)/2$ (abstract and landing page only).
+- Steffen Kionke, "A geometric approach to divergent points of higher dimensional Collatz mappings" ([arXiv:1511.05893](https://arxiv.org/abs/1511.05893)).
+- Danylo Radchenko, Fernando Rodriguez Villegas, "Independence Polynomials and Hypergeometric Series" ([arXiv:1908.11231](https://arxiv.org/abs/1908.11231)).
+- Todd Hildebrant, "Transfer Operators and Independence Polynomials for Strong Powers of Circulant Graphs" ([arXiv:2604.14416](https://arxiv.org/abs/2604.14416)).
 
 ## Provenance and Review Status
 

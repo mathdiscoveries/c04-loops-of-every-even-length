@@ -120,6 +120,34 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Higher-order Collatz recurrence x_{n+1} = (x_n + 2x_{n-1} + q)/2 (abstract and landing page only)."
+  - title: "A geometric approach to divergent points of higher dimensional Collatz mappings"
+    authors:
+      - "Steffen Kionke"
+    id: "arXiv:1511.05893"
+    type: paper
+    location: "https://arxiv.org/abs/1511.05893"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Independence Polynomials and Hypergeometric Series"
+    authors:
+      - "Danylo Radchenko"
+      - "Fernando Rodriguez Villegas"
+    id: "arXiv:1908.11231"
+    type: paper
+    location: "https://arxiv.org/abs/1908.11231"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Transfer Operators and Independence Polynomials for Strong Powers of Circulant Graphs"
+    authors:
+      - "Todd Hildebrant"
+    id: "arXiv:2604.14416"
+    type: paper
+    location: "https://arxiv.org/abs/2604.14416"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
